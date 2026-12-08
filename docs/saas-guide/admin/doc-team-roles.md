@@ -1,6 +1,6 @@
 # Configure Roles
 
-*In Public docs. For administrators.*
+*In Public docs. For administrators. Team docs: [Roles in Team docs](../team/admin/roles.md).*
 
 Every documentation draft SudoDocs produces - whether you started it yourself in **Author mode** (the ticket tool) or it arrived automatically through **Docflows** - passes through three roles before a human ever sees it:
 

@@ -4,7 +4,7 @@ sidebar_label: "Changelog"
 
 # Changelog tool
 
-*In Public docs.*
+*In Public docs. Team docs: [Changelog in Team docs](../team/user/changelog.md).*
 
 Every release has a **release notes queue**: the list of what goes into its notes. Items reach it from:
 

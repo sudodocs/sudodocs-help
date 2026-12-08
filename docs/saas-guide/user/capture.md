@@ -1,6 +1,6 @@
 # Capture
 
-*In Public docs.*
+*In Public docs. Team docs: [Captures in Team docs](../team/user/captures-and-tools.md#captures).*
 
 Capture is the **SudoDocs Capture** Chrome extension plus its dashboard - a way to turn what you actually do in a live product into something you can share with a link. It supports four different modes, each producing a different kind of result:
 

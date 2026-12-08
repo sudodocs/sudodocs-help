@@ -1,6 +1,6 @@
 # Configure the Knowledge Base
 
-*In Public docs. For administrators.*
+*In Public docs. For administrators. Team drafts follow it too when **Follow the knowledge base** is on: see [Team settings](../team/admin/settings.md).*
 
 Configure how the SudoDocs AI understands your product terminology, tone, and structure. Open **Admin > Knowledge Base**: it is four numbered cards - **Learn from your docs** (Auto-Learn), **Start from a style guide**, **Your own rules** and **Screenshot style** - and the **Product categories** list. See [CLI Tasks → Knowledge Base](../../cli-guide/admin/kb-config.md) for the command-line equivalent of everything on this page.
 

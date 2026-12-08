@@ -1,6 +1,6 @@
 # Manage Docflows
 
-*In Public docs.*
+*In Public docs. Team docs checks documents against code instead: see [Drift and Triage](../team/user/drift-and-triage.md).*
 
 Docflows allows technical writers to review, edit, and assign automated documentation suggestions generated directly from engineering activity - either a Pull Request being opened or updated, or a Jira ticket moving to **Done**, **Resolved**, or **Closed**.
 

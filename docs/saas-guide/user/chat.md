@@ -1,6 +1,6 @@
 # Doc Assistant
 
-*In Public docs.*
+*In Public docs. Team docs: [Doc Assistant in Team docs](../team/user/captures-and-tools.md#doc-assistant).*
 
 The Doc Assistant is your global Retrieval-Augmented Generation (RAG) workspace. Query your codebase, draft new topics, enforce style guides, generate release notes, or find documentation gaps.
 

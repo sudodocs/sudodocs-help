@@ -5,7 +5,7 @@ description: Turn a documentation repository into a hosted docs site with search
 
 # Publish your docs
 
-*In Public docs.*
+*In Public docs. Team docs publishes to Confluence and SharePoint: see [Publish to Confluence and SharePoint](../team/user/publishing.md).*
 
 **Publish** turns the documentation in your GitHub repository into a fast, searchable docs site at an address like `your-docs.sudodocs.app`, or on your own domain. You keep your docs where they are; SudoDocs builds the site, keeps it up to date, and gives your team a place to write, check and review changes before they go live.
 

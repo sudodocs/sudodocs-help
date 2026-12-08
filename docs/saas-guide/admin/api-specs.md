@@ -1,6 +1,6 @@
 # API Specs
 
-*In Public docs. For administrators.*
+*In Public docs. For administrators. Team docs: [API Specs in Team docs](../team/user/api-specs.md).*
 
 **API Specs** in the left menu is one page for everyone: it lists your OpenAPI specs, runs the checks and shows the results. Administrators register specs and set how they are checked; Writers run the checks. Under the page title, a switch chooses **API specs** or [Helm charts](../publish/helm-charts.md). It works the same whether you keep one large spec, many smaller specs that different teams own (in one repository or many), or both. The [check](../user/api-readiness.md) covers every spec on the list, and [Changelog](../user/release-composer.md#incoming-api-changes) turns merged API changes into Developer Release Notes. Writers don't need repository access or tokens of their own.
 

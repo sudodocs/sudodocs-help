@@ -5,7 +5,7 @@ description: Write and edit your documentation pages in SudoDocs, with a live pr
 
 # Author mode
 
-*In Public docs.*
+*In Public docs. Team docs uses the same editor: see [Write and review in Author](../team/user/writing.md).*
 
 **Author** (left menu) is where you write and edit the pages of your docs. Everything you do happens on a **work branch** of your repository: every save is a commit, review happens on a pull request, and publishing merges it. Your published site does not change until then.
 

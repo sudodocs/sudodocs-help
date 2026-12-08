@@ -1,6 +1,6 @@
 # Dashboards
 
-*In Public docs.*
+*In Public docs. Team docs: [Releases](../team/user/releases.md).*
 
 Dashboards show all of your team's documentation work in one place: what's done, what's in progress, who's working on what, and what needs attention. They read from every tool - Changelog, Docflows, Capture, Mermaid diagrams, API Readiness and the Universal Converter. Doc Assistant chats aren't included.
 

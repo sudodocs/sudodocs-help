@@ -5,7 +5,7 @@ description: Ask colleagues and outside reviewers to review diagrams, captures, 
 
 # Reviews
 
-*In Public docs.*
+*In Public docs. Team docs reviews documents in Author: see [Write and review in Author](../team/user/writing.md#reviews-and-merge-stay-in-sudodocs).*
 
 Five tools share the same review experience, so what you learn once works everywhere:
 

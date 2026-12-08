@@ -1,6 +1,6 @@
 # Universal Converter
 
-*Both modes.*
+*Both modes. In Team docs, see also [Converter in Team docs](../team/user/captures-and-tools.md#converter).*
 
 The Universal Converter translates documentation between markup languages, and drafts reference pages from an API spec. Open **Converter** in the left menu. A switch at the top chooses the tool: **Convert file** or **Draft from spec**.
 

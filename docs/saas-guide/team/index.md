@@ -29,4 +29,9 @@ An administrator decides who gets each mode, and at which level: see [Users](../
 
 ## Move work between modes
 
-A document, diagram, capture, chat, API spec or Helm chart can move from one mode to the other with **Change mode**. Moving something out of Public docs takes it off every published site at once.
+A document, diagram, capture, chat, API spec or Helm chart can move from one mode to the other with **Change mode**. Moving something out of Public docs takes it off every published site at once. See [Change mode](user/change-mode.md).
+
+## Where to start
+
+- Administrators: [Admin Tasks in Team docs](admin/index.md).
+- Everyone else: [User Tasks in Team docs](user/index.md).
