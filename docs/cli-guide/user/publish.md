@@ -130,4 +130,5 @@ sudodocs publish feedback acme-docs
 sudodocs publish validate acme-docs --strict # exit 1 on errors or warnings (for CI); blockers exit 2
 sudodocs publish validate acme-docs --json -o report.json
 sudodocs publish stats acme-docs --days 30
+sudodocs publish stats acme-docs --csv > stats.csv  # paid plans and the trial
 ```

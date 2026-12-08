@@ -44,10 +44,6 @@ New settings that change what is built (the repository, branch, folders, the API
 
 With previews on (trial and paid plans), every pull request gets a preview site at its own address, marked as not for search engines, and the pull request gets a status and a comment with the link. Pull requests from forks need an approval first (**Approve** in **History > Previews**). Closing the pull request removes the preview.
 
-## Your own build
-
-Publishing your docs tool's own build output as it is is not in the current plans. Where it is offered, you can publish that output as it is (**Build mode: your own build**), for sites that depend on custom plugins. Most sites should keep **SudoDocs renders it**, which gives you every feature on these pages. If your own build fails, SudoDocs publishes its own rendering of the site instead, so the site still goes live; open the latest build in **History** to see which one you got. Pages written as React code are covered in [Supported docs tools](supported-tools.md#pages-built-by-your-own-react-code).
-
 ## Things that are not published
 
 Files named in `.sudoignore` (or `.mintignore`, or `exclude` in `sudodocs.json`), and pages marked as drafts, stay out of the site, the search, the sitemap and the AI files. See [Navigation and hidden files](navigation.md#keep-files-out-of-the-site).

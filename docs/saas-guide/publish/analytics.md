@@ -27,6 +27,8 @@ Analytics is part of every plan. Basic keeps 7 days of history; the trial and th
 
 Choose **All versions** or one version, and **All languages** or one language, to narrow every count except searches and feedback (which are site-wide, and the tab says so).
 
+On a paid plan or the trial, **Export CSV** downloads what the tab shows, for the period, version and language you chose.
+
 ## How traffic is labelled
 
 Requests are sorted by what they say about themselves and how they behave:
@@ -45,5 +47,5 @@ Sites on a paid plan can also load **Plausible** or **Google Analytics 4** on ev
 
 ```
 sudodocs publish stats SITE --days 30
-sudodocs publish stats SITE --csv > stats.csv
+sudodocs publish stats SITE --csv > stats.csv   # paid plans and the trial
 ```

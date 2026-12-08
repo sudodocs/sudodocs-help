@@ -19,6 +19,7 @@ Ask AI is available on the trial and the paid plans (up to 300 answers a day for
 |---|---|
 | **Let readers ask questions in the docs** | Turns the button on. The site is updated as soon as you save. |
 | **Answers per month** | A cap for this site (default 300). When it is reached readers see search results instead. |
+| **Instructions** (optional, paid plans and the trial) | Tone and topics for the answers, up to 1,000 characters; for example, "Answer in a friendly, concise tone. Do not discuss pricing; point to the pricing page." SudoDocs' own rules still apply: answers still come only from your pages. |
 
 ## Credits
 
