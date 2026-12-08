@@ -115,6 +115,7 @@ const config = {
           // while you're anywhere inside it.
           {type: 'docSidebar', sidebarId: 'saasSidebar', label: 'Guides', position: 'left'},
           {type: 'docSidebar', sidebarId: 'cliSidebar', label: 'CLI & API', position: 'left'},
+          {type: 'docSidebar', sidebarId: 'deploySidebar', label: 'Deployment Guide', position: 'left'},
           {type: 'doc', docId: 'changelog', label: 'Changelog', position: 'left'},
           {type: 'search', position: 'right'},
           {href: 'https://app.sudodocs.com', label: 'Go to App', position: 'right'},

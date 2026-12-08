@@ -2,6 +2,10 @@
 
 *Both modes.*
 
+:::note[On-premises]
+On an on-premises installation there is no SudoDocs AI: connect your provider before using any AI tool. See the [Deployment Guide](../../deployment-guide/install.md#6-connect-your-ai-provider-then-github).
+:::
+
 Every paid plan runs its AI on your organization's own provider and key, so your content is only ever sent to the vendor you chose, and the vendor bills you directly. Basic and the trial use SudoDocs' AI through [AI credits](plans.md#ai-credits-basic-and-the-trial-only) and cannot add a provider. Connect your provider first: on a paid plan, AI tools do not run until it is set up.
 
 The **AI provider** page (**Admin > AI provider**) has two independent settings - configuring one does not configure the other:

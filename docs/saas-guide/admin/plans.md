@@ -20,7 +20,7 @@ This page covers the tasks: starting, changing and ending a plan. What each plan
 
 Every paid plan comes monthly or yearly, includes a number of seats, and can add more. Every paid plan uses your organization's [own AI provider](llm-provider.md) and includes single sign-on, SAML, SCIM, audit export, the CLI and the API.
 
-An on-premises installation has no plans or billing: its licence sets the seats and the modes. See the Deployment Guide.
+An on-premises installation has no plans or billing: its licence sets the seats and the modes. See the [Deployment Guide](../../deployment-guide/index.md).
 
 ## The free trial
 

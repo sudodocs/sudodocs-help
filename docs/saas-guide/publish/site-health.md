@@ -7,6 +7,10 @@ description: Check any public docs site for how well it works for people and for
 
 *In Public docs.*
 
+:::note[On-premises]
+On an on-premises installation, checking any public site by its address is not available; your own sites' health checks work. See the [Deployment Guide](../../deployment-guide/index.md).
+:::
+
 A health check reads a public docs site the way a reader and an AI agent would, and tells you what to fix. It works for any docs site, not only ones published with SudoDocs. When the docs source of a site is connected to SudoDocs, it can also [fix what it finds](site-health-healing.md) in a pull request.
 
 ## Run a check

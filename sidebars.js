@@ -140,6 +140,18 @@ const sidebars = {
     },
   ],
 
+  // Deployment Guide: the on-premises package. Feature pages stay in the Guides and are shared with SudoDocs Cloud.
+  deploySidebar: [
+    'deployment-guide/index',
+    'deployment-guide/requirements',
+    'deployment-guide/install',
+    'deployment-guide/storage-and-databases',
+    'deployment-guide/mail-and-network',
+    'deployment-guide/licence',
+    'deployment-guide/operate',
+    'deployment-guide/troubleshooting',
+  ],
+
   cliSidebar: [
     'cli-guide/getting-started',
     {

@@ -2,6 +2,10 @@
 
 *In Public docs. Team docs: [Captures in Team docs](../team/user/captures-and-tools.md#captures).*
 
+:::note[On-premises]
+On an on-premises installation, load the Chrome extension unpacked and point it at your installation's address. See the [Deployment Guide](../../deployment-guide/index.md).
+:::
+
 Capture is the **SudoDocs Capture** Chrome extension plus its dashboard - a way to turn what you actually do in a live product into something you can share with a link. It supports four different modes, each producing a different kind of result:
 
 * **Interactive**: click through a workflow yourself; SudoDocs turns each click into a captioned step with an on-image hotspot.

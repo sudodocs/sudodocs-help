@@ -7,6 +7,10 @@ description: Serve your docs on your own domain, such as docs.company.com.
 
 *In Public docs.*
 
+:::note[On-premises]
+On an on-premises installation, sites are served at `name.<your sites domain>`; connecting a customer's own domain is not automated. See the [Deployment Guide](../../deployment-guide/index.md).
+:::
+
 Sites on the trial or a paid plan can be served on your own domain. In **Publish** > your site > **Settings**, under **Custom domain**:
 
 1. Enter the domain (for example `docs.company.com`) and press **Add**.

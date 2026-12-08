@@ -2,6 +2,10 @@
 
 *Both modes. For administrators.*
 
+:::note[On-premises]
+On an on-premises installation the licence sets the number of seats; there are no seats to buy. See [Licence](../../deployment-guide/licence.md).
+:::
+
 Manage team access and role-based permissions for your SudoDocs organization.
 
 ## User Roles

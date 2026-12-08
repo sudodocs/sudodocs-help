@@ -7,6 +7,10 @@ description: See who reads your docs, what they search for and which pages fail 
 
 *In Public docs.*
 
+:::note[On-premises]
+Site analytics are not in the on-premises package. See the [Deployment Guide](../../deployment-guide/index.md).
+:::
+
 **Publish** > your site > **Analytics** shows how your site is used. SudoDocs counts every request at the edge of the network, so pages that were served from a cache are counted too. **No cookies are set, no IP addresses are stored, and readers are not tracked across visits.**
 
 Analytics is part of every plan. Basic keeps 7 days of history; the trial and the paid plans keep 90 days.
