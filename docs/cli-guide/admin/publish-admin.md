@@ -5,6 +5,8 @@ description: Control who may edit and publish, embeds, reviewer invitations and 
 
 # Publishing policy commands
 
+*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+
 The scriptable side of [Publishing policy](../../saas-guide/admin/publish-admin.md). All of these need a System Administrator key.
 
 ## Who may change site settings and edit

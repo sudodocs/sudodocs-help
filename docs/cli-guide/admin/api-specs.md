@@ -4,6 +4,8 @@ sidebar_label: "API Specs"
 
 # API Specs in the CLI
 
+*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+
 CLI equivalents of [Admin Tasks → API Specs](../../saas-guide/admin/api-specs.md): your spec list, dependency locations, and the settings for every spec. All commands are admin-only, same as the API Specs tab.
 
 > **Note**: These commands need `sudodocs-cli` 1.4.0 or later. Upgrade with `pip install --upgrade sudodocs-cli`.

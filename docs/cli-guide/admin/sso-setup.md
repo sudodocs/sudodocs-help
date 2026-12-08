@@ -1,6 +1,8 @@
 # Security & SSO
 
-CLI equivalent of [Admin Tasks → Security & SSO](../../saas-guide/admin/sso-setup.md). Admin-only, and Enterprise-only - the same plan restriction the SSO tab enforces.
+*Both modes. For administrators.*
+
+CLI equivalent of [Admin Tasks → Security & SSO](../../saas-guide/admin/sso-setup.md). Admin-only, and on a paid plan - the same restriction the Single sign-on page has.
 
 ## Show Current Configuration
 

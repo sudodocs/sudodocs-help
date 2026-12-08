@@ -1,5 +1,7 @@
 # CLI User Tasks
 
+*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
+
 Command-line equivalents of the [SaaS Guide → User Tasks](../../saas-guide/user/index.md) that already have one. Available to any doc-team member (Writer or System Administrator), same as the dashboard tools they mirror. See [Getting Started](../getting-started.md) first if you haven't installed or logged in to the CLI yet.
 
 | Dashboard page | CLI equivalent |

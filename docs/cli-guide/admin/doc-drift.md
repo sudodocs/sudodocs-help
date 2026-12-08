@@ -1,5 +1,7 @@
 # Docflows
 
+*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+
 CLI equivalents of two dashboard pages: [Admin Tasks → Configure Docflows Webhook](../../saas-guide/admin/doc-drift.md) (admin-only setup) and [User Tasks → Manage Docflows](../../saas-guide/user/doc-drift.md) (triggering a suggestion). Follow the two linked pages above for the concepts (what a webhook does, how a suggestion gets reviewed) - this page covers the equivalent commands.
 
 ## Get Webhook Credentials

@@ -1,5 +1,7 @@
 # Compose Release Notes
 
+*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
+
 CLI equivalent of [User Tasks → Compose Release Notes](../../saas-guide/user/release-composer.md): a release's release notes queue, drafting from it, pushing the notes to your docs, and the optional settings (Deployment Tags and CSV Column Mappings). Available to any doc-team member.
 
 ## Release Notes Queue
@@ -34,7 +36,7 @@ sudodocs release-notes draft --release 7
 sudodocs release-notes draft --release 7 --update-latest
 ```
 
-Drafts the release notes from the queue and waits for it (10 credits). `--update-latest` adds only the newly queued items to the latest draft, keeping its edits (5 credits). `--title`, `--format md|rst|adoc` and `--writer` are optional. Automatic drafting is set per release - see [Edit a Release](releases.md#edit-a-release).
+Drafts the release notes from the queue and waits for it. `--update-latest` adds only the newly queued items to the latest draft, keeping its edits. `--title`, `--format md|rst|adoc` and `--writer` are optional. Automatic drafting is set per release - see [Edit a Release](releases.md#edit-a-release).
 
 ## Push Release Notes to Your Docs
 

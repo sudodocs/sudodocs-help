@@ -1,5 +1,7 @@
 # Tool Items and Tags
 
+*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
+
 CLI equivalent of the history list in each tool, and of [tagging work with a release and a writer](../../saas-guide/user/releases.md#tag-work-with-a-release-and-a-writer). Available to any doc-team member (Writer or System Administrator). Requires `sudodocs-cli` 1.2.0 or later.
 
 Every command takes a **tool** name:

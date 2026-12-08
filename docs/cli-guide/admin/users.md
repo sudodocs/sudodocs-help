@@ -1,5 +1,7 @@
 # Users
 
+*Both modes. For administrators.*
+
 CLI equivalents of [Admin Tasks → Users](../../saas-guide/admin/users.md). All commands are admin-only, same as the Users tab.
 
 ## List Users

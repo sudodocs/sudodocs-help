@@ -1,11 +1,13 @@
 # Roles
 
+*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+
 CLI equivalent of [Admin Tasks → Roles](../../saas-guide/admin/doc-team-roles.md). Admin-only, same as the Roles page.
 
 ## Show Current Instructions
 
 ```bash
-sudodocs admin doc-team-roles get
+sudodocs admin roles get
 ```
 
 Prints the org's current instructions for all three roles as JSON. A missing or empty field means no text is set this way: the role uses the skill files uploaded on the **Roles** page if there are any, otherwise the built-in default - see [What to Write for Each Role](../../saas-guide/admin/doc-team-roles.md#what-to-write-for-each-role) for good examples of each.
@@ -13,7 +15,7 @@ Prints the org's current instructions for all three roles as JSON. A missing or 
 ## Set Role Instructions
 
 ```bash
-sudodocs admin doc-team-roles set \
+sudodocs admin roles set \
   --information-architect "Place all API reference content under docs/api-reference/, grouped by resource name." \
   --technical-writer "Every procedure must end with a Verify step." \
   --editor "Treat a missing rate-limit note on any API endpoint as blocking."
@@ -27,5 +29,5 @@ Text set this way is used instead of any skill files uploaded on the **Roles** p
 
 | Endpoint | Method | Purpose |
 |---|---|---|
-| `/admin/doc-team-roles` | GET | `{"information_architect", "technical_writer", "editor"}`. Wrapped by `sudodocs admin doc-team-roles get`. |
-| `/admin/doc-team-roles` | POST | Same shape. Wrapped by `sudodocs admin doc-team-roles set`. |
+| `/admin/doc-team-roles` | GET | `{"information_architect", "technical_writer", "editor"}`. Wrapped by `sudodocs admin roles get`. |
+| `/admin/doc-team-roles` | POST | Same shape. Wrapped by `sudodocs admin roles set`. |

@@ -1,5 +1,7 @@
 # Knowledge Base
 
+*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+
 CLI equivalents of [Admin Tasks → Knowledge Base](../../saas-guide/admin/kb-config.md). All commands are admin-only, same as the Knowledge Base tab.
 
 > Looking for Roles, Deployment Tags, or CSV Column Mappings? Those are separate pages: [Roles](doc-team-roles.md) and [Changelog](../user/release-composer.md) - see [Configure the Knowledge Base](../../saas-guide/admin/kb-config.md#product-categories) for why they live where they do.
