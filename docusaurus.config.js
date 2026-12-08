@@ -79,6 +79,10 @@ const config = {
           {from: '/saas-guide', to: '/docs/saas-guide/overview'},
           {from: '/cli-guide', to: '/docs/cli-guide/getting-started'},
           {from: '/docs/whats-new', to: '/docs/changelog'},
+          // Pages retired in December 2026: the tools they described moved or were renamed.
+          {from: '/docs/saas-guide/user/feature-author', to: '/docs/saas-guide/user/author-mode'},
+          {from: '/docs/saas-guide/user/feature-author-vs-docflows', to: '/docs/saas-guide/user/doc-drift'},
+          {from: '/docs/saas-guide/user/diagram-gen', to: '/docs/saas-guide/user/diagrams'},
         ],
       },
     ],
@@ -111,6 +115,7 @@ const config = {
           // while you're anywhere inside it.
           {type: 'docSidebar', sidebarId: 'saasSidebar', label: 'Guides', position: 'left'},
           {type: 'docSidebar', sidebarId: 'cliSidebar', label: 'CLI & API', position: 'left'},
+          {type: 'docSidebar', sidebarId: 'deploySidebar', label: 'Deployment Guide', position: 'left'},
           {type: 'doc', docId: 'changelog', label: 'Changelog', position: 'left'},
           {type: 'search', position: 'right'},
           {href: 'https://app.sudodocs.com', label: 'Go to App', position: 'right'},

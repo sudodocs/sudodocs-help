@@ -1,10 +1,12 @@
 # Configure Single Sign-On (SSO)
 
-Enterprise organizations can enforce authentication through identity providers like Okta, Microsoft Entra ID or Auth0 using OpenID Connect (OIDC). Single Sign-On is strictly an Enterprise feature. For SAML 2.0 and automatic user provisioning (SCIM), see [SAML and SCIM](sso-saml-scim.md). To protect your published documentation with your identity provider, see [Protected docs](../publish/protected-docs.md).
+*Both modes.*
+
+Organizations on a paid plan can enforce authentication through identity providers like Okta, Microsoft Entra ID or Auth0 using OpenID Connect (OIDC). Single sign-on is not in Basic or the trial. For SAML 2.0 and automatic user provisioning (SCIM), see [SAML and SCIM](sso-saml-scim.md). To protect your published documentation with your identity provider, see [Protected docs](../publish/protected-docs.md).
 
 ## Prerequisites
 
-* An active SudoDocs Enterprise subscription.
+* A paid plan (Public, Team or Professional), or an on-premises installation.
 * System Administrator privileges.
 
 ## Configure your Identity Provider (IdP)

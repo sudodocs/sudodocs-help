@@ -1,5 +1,7 @@
 # Check your API specs (API Readiness)
 
+*In Public docs.*
+
 The API checks on the **API Specs** page validate your OpenAPI Specifications (OAS) against industry standards and your own style guide. It supports Swagger and Redocly workflows, and leverages AI to automatically repair technical syntax errors and improve content descriptions.
 
 ## Before You Start
@@ -38,9 +40,9 @@ A scan of **All specs** shows a tab for each spec with its error count. For the 
 
 The AI fixes each file that has a problem (and, with the content audit, each file with descriptions), and changes nothing else: every file keeps its name and path, every `$ref` stays as written, and content doesn't move between files. It doesn't invent facts the spec doesn't give - server URLs, licenses, security schemes or requirements, or behaviour. A problem that needs those is left for you, and the summary shows how many errors are left.
 
-When the AI fix writes or changes descriptions, summaries or titles, SudoDocs' Technical Writer writes them following your [Doc Team Roles](../admin/doc-team-roles.md) instructions (when your API Specs settings apply your style guide), and its Editor reviews just that text against the original - for example, a description that promises something the spec doesn't state. If the Editor finds a blocking issue, the Writer rewrites only the flagged fields, once. The summary then shows **Descriptions reviewed by SudoDocs' Editor**, or **The Editor still has open issues with the descriptions this fix wrote** with what's left.
+When the AI fix writes or changes descriptions, summaries or titles, SudoDocs' Technical Writer writes them following your [Roles](../admin/doc-team-roles.md) instructions (when your API Specs settings apply your style guide), and its Editor reviews just that text against the original - for example, a description that promises something the spec doesn't state. If the Editor finds a blocking issue, the Writer rewrites only the flagged fields, once. The summary then shows **Descriptions reviewed by SudoDocs' Editor**, or **The Editor still has open issues with the descriptions this fix wrote** with what's left.
 
-**Credits.** The checks are free. For each spec, a scan reserves 5 credits for the AI fix and 3 for the content audit when it starts. The fix costs 5 credits for every 15,000 characters of the files it fixes (at least 5); for bigger files SudoDocs reserves the rest once it has read them. If there aren't enough credits, that spec gets the free checks only and its log says so; the other specs still run.
+**Credits.** The checks are free. On Basic and the trial, the AI fix and the content audit use [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only), in proportion to the size of the files. If there aren't enough credits, that spec gets the free checks only and its log says so; the other specs still run.
 
 ## Scan History
 

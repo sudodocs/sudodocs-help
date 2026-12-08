@@ -5,6 +5,8 @@ description: Every published site comes with llms.txt, a Markdown copy of every 
 
 # AI-ready docs
 
+*In Public docs.*
+
 AI tools read documentation more and more. Every site Publish builds is ready for them, on every plan, with nothing to set up.
 
 ## `llms.txt` and Markdown copies

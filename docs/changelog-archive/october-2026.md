@@ -11,7 +11,7 @@ What's new in SudoDocs in **October 2026**, newest release first. SudoDocs updat
 
 ### Release notes
 
-- **Feature Author drafts join the queue.** When you accept a feature draft, decide whether it goes in the release notes - SudoDocs suggests the answer and the line - and it joins that release's queue like Docflows items do. See [Decide on Release Notes](../saas-guide/user/feature-author.md).
+- **Feature Author drafts join the queue.** When you accept a feature draft, decide whether it goes in the release notes - SudoDocs suggests the answer and the line - and it joins that release's queue like Docflows items do. See [Decide on Release Notes](../saas-guide/user/author-mode.md).
 - **Choose where release notes go.** Pick the release notes file in your docs repository, or create one, and give **Developer Release Notes** their own file or folder if your API changelog lives apart. SudoDocs remembers your choice for each repository. See [Choose Where Release Notes Go](../saas-guide/user/release-composer.md#choose-where-release-notes-go).
 
 ### Doc Team Roles
@@ -21,7 +21,7 @@ What's new in SudoDocs in **October 2026**, newest release first. SudoDocs updat
 ### For administrators
 
 - **A tidier Repositories tab.** Each repository is a card with its sync, access and settings at a glance; **Sync now** and a **Manage** menu hold the rest. See [Ingest Repositories](../saas-guide/admin/connect-repos.md).
-- **AI credit costs, listed.** See what each AI action costs, including the Converter and API Readiness AI fix, which are now priced by the size of the file. See [What AI Actions Cost](../saas-guide/admin/plans.md#what-ai-actions-cost).
+- **AI credit costs, listed.** See what each AI action costs, including the Converter and API Readiness AI fix, which are now priced by the size of the file. See [What AI Actions Cost](../saas-guide/admin/plans.md).
 
 ### CLI
 
@@ -57,7 +57,7 @@ What's new in SudoDocs in **October 2026**, newest release first. SudoDocs updat
 ### Repositories stay in sync
 
 - **Keep in sync.** Choose for each repository when SudoDocs re-reads it: when it changes (after merges and pushes - the default for docs), on a schedule (the default for code), or only when you click Sync. See [Keep in Sync](../saas-guide/admin/connect-repos.md#keep-in-sync).
-- **Syncs cost what they read.** A sync is free when nothing changed and costs 1 credit per 10 changed files, up to 20. See [What a Sync Costs](../saas-guide/admin/connect-repos.md#what-a-sync-costs).
+- **Syncs cost what they read.** A sync is free when nothing changed and costs 1 credit per 10 changed files, up to 20. See [What a Sync Costs](../saas-guide/admin/connect-repos.md).
 - **Know when a repository is behind.** Repositories show whether SudoDocs' copy is up to date; writers see a notice on Docflows and the Release Dashboard and can let admins know in one click. See [When a Repository Needs a Sync](../saas-guide/user/doc-drift.md#when-a-repository-needs-a-sync).
 - **Docs branch.** Work on a branch other than `main`? Set it once, and syncing, checks and every pull request SudoDocs opens use it. See [Docs Branch](../saas-guide/admin/connect-repos.md#docs-branch).
 - **Earlier versions of a suggestion.** Review history keeps each version of a Docflows suggestion's text, to view or restore. See [Earlier Versions](../saas-guide/user/doc-drift.md#earlier-versions).
@@ -84,7 +84,7 @@ What's new in SudoDocs in **October 2026**, newest release first. SudoDocs updat
 ### For administrators
 
 - **Admin Overview.** A new **Overview** tab shows your setup progress, what's left to configure, and usage at a glance. See [Admin Overview](../saas-guide/admin/overview.md).
-- **Add-ons.** Pro and Enterprise organizations can add seats and AI credit packs. See [Add-ons](../saas-guide/admin/plans.md#add-ons); prices are on [sudodocs.com/#pricing](https://sudodocs.com/#pricing).
+- **Add-ons.** Pro and Enterprise organizations can add seats and AI credit packs. See [Add-ons](../saas-guide/admin/plans.md); prices are on [sudodocs.com/#pricing](https://sudodocs.com/#pricing).
 
 ### CLI
 

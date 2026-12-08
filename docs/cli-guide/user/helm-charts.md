@@ -6,6 +6,8 @@ description: Register, check, describe and publish Helm charts from the terminal
 
 # Helm charts in the CLI
 
+*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
+
 CLI equivalent of [Helm charts](../../saas-guide/publish/helm-charts.md). Registering and publishing charts needs the **System Administrator** role (`sudodocs admin charts`); running checks is open to Writers (`sudodocs chart-scan`).
 
 ## Register and publish charts
@@ -22,7 +24,7 @@ sudodocs admin charts unpublish "Ledger chart"
 sudodocs admin charts remove "Ledger chart"
 ```
 
-`--repo` is the id of a repository connected under **Admin > Repositories**. Leave out `--path` for the top folder, and use `--no-validate` to keep a chart out of the checks. Run `sudodocs admin charts COMMAND --help` for each command's options. Publishing a chart rebuilds the sites that have the **Helm reference tab** turned on.
+`--repo` is the id of a repository connected under **Admin > Connections**. Leave out `--path` for the top folder, and use `--no-validate` to keep a chart out of the checks. Run `sudodocs admin charts COMMAND --help` for each command's options. Publishing a chart rebuilds the sites that have the **Helm reference tab** turned on.
 
 ## Check a chart and fix its descriptions
 
@@ -35,7 +37,7 @@ sudodocs chart-scan suggest 42                           # AI descriptions for u
 sudodocs chart-scan open-pr 42 --only image.tag          # a pull request that adds the proposals (repeat --only, or leave it out for all)
 ```
 
-`chart-scan suggest` uses credits: one for each value that gets a description, up to 25. Checks are free.
+`chart-scan suggest` uses AI: up to 25 values get a description in one run. On Basic and the trial it uses credits. Checks are free.
 
 ## Converting a values file
 

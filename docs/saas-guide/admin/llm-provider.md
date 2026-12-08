@@ -1,6 +1,12 @@
-# Bring Your Own LLM Key (BYOK)
+# AI provider
 
-Enterprise organizations can bring their own API keys instead of using SudoDocs' platform Gemini key. Bring Your Own Key (BYOK) exists for data trust and residency: with BYOK configured, your organization's content is only ever sent to the vendor you chose, not to SudoDocs' own key.
+*Both modes.*
+
+:::note[On-premises]
+On an on-premises installation there is no SudoDocs AI: connect your provider before using any AI tool. See the [Deployment Guide](../../deployment-guide/install.md#6-connect-your-ai-provider-then-github).
+:::
+
+Every paid plan runs its AI on your organization's own provider and key, so your content is only ever sent to the vendor you chose, and the vendor bills you directly. Basic and the trial use SudoDocs' AI through [AI credits](plans.md#ai-credits-basic-and-the-trial-only) and cannot add a provider. Connect your provider first: on a paid plan, AI tools do not run until it is set up.
 
 The **AI provider** page (**Admin > AI provider**) has two independent settings - configuring one does not configure the other:
 
@@ -9,7 +15,7 @@ The **AI provider** page (**Admin > AI provider**) has two independent settings 
 
 ## Prerequisites
 
-* An active SudoDocs Enterprise subscription.
+* A paid plan (Public, Team or Professional), or an on-premises installation.
 * System Administrator privileges.
 * An API key from your chosen provider(s).
 
@@ -35,9 +41,9 @@ The **AI provider** page (**Admin > AI provider**) has two independent settings 
 
 ## How the two settings interact
 
-* Until you configure **Text Generation**, your organization runs on the platform Gemini key for documentation generation, metered the same as the Pro plan. Once you save a configuration, generation switches to your key immediately and is no longer subject to the Pro credit limit.
-* Until you configure **Embeddings & Search**, it independently runs on the platform Gemini key too - configuring Text Generation alone does not change this, and vice versa.
-* If a configured key becomes invalid, rate-limited, or unreachable, the affected job fails with a clear error rather than silently falling back to the platform Gemini key - this is intentional, so your organization's trust boundary is never crossed without your knowledge.
+* **Save Configuration** tests the key with one small request first. If the test fails, nothing is saved and the page shows the provider's error.
+* Configure both settings: text generation and embeddings are separate, and saving one does not set the other.
+* If a configured key becomes invalid, rate-limited, or unreachable, the affected job fails with a clear error and never falls back to SudoDocs' own key, so your content never goes to a vendor you did not choose.
 * **Configure both settings before connecting your first repository.** Content is embedded for search the moment it's synced, using whatever's configured for Embeddings & Search at that time - repositories synced before you configure it will need to be re-synced afterward to pick up your chosen provider.
 
 ## Multi-modal Attachments

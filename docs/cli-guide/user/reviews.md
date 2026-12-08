@@ -5,6 +5,8 @@ description: Ask for reviews, comment, resolve and give verdicts on diagrams, ca
 
 # Review commands
 
+*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
+
 `sudodocs review` works on any item that can be [reviewed](../../saas-guide/user/reviews.md). The first argument is the tool: `diagram`, `capture`, `release_note`, `docflow` or `api_scan`; then the item id.
 
 ```bash

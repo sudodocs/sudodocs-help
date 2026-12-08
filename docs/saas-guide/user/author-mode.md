@@ -5,6 +5,8 @@ description: Write and edit your documentation pages in SudoDocs, with a live pr
 
 # Author mode
 
+*In Public docs. Team docs uses the same editor: see [Write and review in Author](../team/user/writing.md).*
+
 **Author** (left menu) is where you write and edit the pages of your docs. Everything you do happens on a **work branch** of your repository: every save is a commit, review happens on a pull request, and publishing merges it. Your published site does not change until then.
 
 You need the **Writer** or **System Administrator** role. [Reviewers](reviews.md) see the changes they are asked to review, read-only.
@@ -80,8 +82,8 @@ The **Tools** tab lists what applies to the file you have open. Anything that co
 
 | Tool | What it does |
 |---|---|
-| **AI assist** | Rewrites a selection or the page (2 credits per 5,000 characters) and shows before and after. |
-| **Mermaid diagram** | Creates or picks a [diagram](diagram-gen.md) from your library and inserts it. |
+| **AI assist** | Rewrites a selection or the page and shows before and after. |
+| **Mermaid diagram** | Creates or picks a [diagram](diagrams.md) from your library and inserts it. |
 | **Doc Assistant** | Chat about your code and docs, in the context of the open page. |
 | **Converter** | Converts pasted text into the page's format. |
 | **Draft from a ticket or pull request** | Fetches a Jira ticket or a GitHub pull request and drafts the changes it needs into the affected files; you pick the files. It shows any existing Docflow for the same ticket and lets you edit it here. |
@@ -95,6 +97,22 @@ The **Tools** tab lists what applies to the file you have open. Anything that co
 When you are ready, **Request review** (or **Open pull request**) saves everything, opens the pull request and asks the people you choose. See [Reviews](reviews.md). Reviewers can be people outside SudoDocs: invite them by email from the same dialog, within your organization's approved domains.
 
 If another change touches a file you are editing, you see a notice. An administrator can turn editing off for a repository at any time; the editor becomes read-only with a banner.
+
+## Comments
+
+Comments from reviewers, from Self review and from the AI roles appear in the review panel, on the lines they are about. On each open comment:
+
+- **Reply** answers in the thread.
+- **Resolve** closes it as done.
+- **Defer** closes it without acting. It stays in the list, marked **Deferred**, so the decision is recorded.
+
+Reply, Resolve and Defer take effect at once. **Show resolved** lists the closed comments with their outcome. When the lines a comment is about change, it is marked **Outdated** and closes by itself.
+
+If you merge while comments are still open, SudoDocs asks first (**Merge with open comments?**). Merging defers them, recorded as deferred by you.
+
+## Keep up with the base branch
+
+When the base branch moves on while you work, click **Update from** *branch* to bring its newer commits into your change. It works before a pull request exists too. If the base branch and your change edited the same lines, a compare view opens: the base branch on the left, what will be saved on the right, with your text kept on the right. Check it, then save.
 
 ## From the command line
 

@@ -1,5 +1,7 @@
 # Manage Releases
 
+*In Public docs. Team docs: [Releases](../team/user/releases.md).*
+
 A release groups the work for one version of your product. Anything any tool produces - feature drafts, release notes, captures, conversions, Assistant chats, API scans, diagrams and Docflows - can be tagged with a release, and with the writer responsible for it.
 
 ## Create a Release

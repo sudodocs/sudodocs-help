@@ -1,5 +1,7 @@
 # API Readiness
 
+*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
+
 CLI equivalent of [User Tasks → API Readiness](../../saas-guide/user/api-readiness.md): check your API specs, see the problems by file and line, fix them, download the files and open pull requests. Available to any doc-team member.
 
 > **Note**: These commands need `sudodocs-cli` 1.4.0 or later. Upgrade with `pip install --upgrade sudodocs-cli`.

@@ -1,40 +1,44 @@
-# Connect Services
+---
+title: Connect Jira and Slack
+description: Connect Jira to draft docs and changelog items from tickets, and Slack to send review notices, from Admin > Connections.
+---
 
-Connect external tools to fetch data and push notifications. Open **Admin > Services**: **Connected** lists what you have connected (each with **Manage**), and **Available to connect** offers Jira, Slack and the SudoDocs GitHub App. Services are part of the Pro plan.
+# Connect Jira and Slack
+
+*In Public docs. For administrators. Team docs connects Jira, Confluence and SharePoint: see [Team docs](../team/index.md).*
+
+Jira and Slack are under **Services** on **Admin > Connections**. Each shows whether it is connected, with **Connect** or **Manage**. GitHub is connected in the same page: see [Connections](connect-repos.md).
 
 ## Connect Jira
 
-Connecting Jira allows you to import tickets directly into the Changelog.
+Jira lets SudoDocs create docs from tickets: Docflows suggestions from tickets moved to Done, and Jira items in the [Changelog](../user/release-composer.md).
 
-1.  Go to **Admin > Services**.
-2.  Click **Connect a service**.
-3.  Choose **Jira**.
-4.  Enter a **Name** (e.g., "Corporate Jira").
-5.  Fill in your Jira details:
-    * **Jira address**: Your full URL (e.g., `https://company.atlassian.net`).
-    * **Email**: The email address of the service account.
-    * **API token**: An Atlassian API token (not your password).
-6.  Click **Connect**.
+1. On **Admin > Connections**, under **Services**, click **Connect** next to Jira.
+2. Enter a **Name** (for example "Company Jira").
+3. Fill in the Jira details:
+   * **Jira address**: your full address, for example `https://company.atlassian.net`.
+   * **Account email**: the email of the account SudoDocs uses. A service account is best.
+   * **API token**: an Atlassian API token, not a password.
+4. Optional: enter the date the token ends in **Expires on**. SudoDocs reminds you before it does.
+5. Click **Connect**.
 
-**Manage** on the connected service shows the webhook address and secret to add in Jira so ticket events reach SudoDocs (select **Pull requests** and **Issue comments** where the webhook asks for events), and **Disconnect**.
+Then add the webhook in Jira so ticket events reach SudoDocs:
+
+1. Click **Manage** on Jira and copy the **Webhook URL** and the **Webhook secret**.
+2. In Jira, create a webhook with that address and enter the secret. SudoDocs refuses Jira events that do not carry the secret.
 
 ## Connect Slack
 
-Connecting Slack allows users to push draft notes directly from Slack conversations.
+Slack lets SudoDocs send review notices to a channel, and lets people send draft notes to the Changelog from a conversation.
 
-1.  Go to **Admin > Services**.
-2.  Click **Connect a service**.
-3.  Choose **Slack**.
-4.  Enter the required credentials from your Slack App:
-    * **Bot User OAuth Token**: Starts with `xoxb-`.
-    * **Signing secret**: Found in your App Credentials.
-5.  Click **Connect**.
+1. On **Admin > Connections**, under **Services**, click **Connect** next to Slack.
+2. Enter the credentials from your Slack app:
+   * **Bot user OAuth token**: starts with `xoxb-`.
+   * **Signing secret**: in your app's credentials.
+3. Optional: enter **Expires on**.
+4. Click **Connect**.
 
-> **Verification**: Once connected, the service appears under **Connected**.
-
-## GitHub
-
-The SudoDocs GitHub App is connected from **Admin > Repositories** (see [Connect repositories](connect-repos.md)). Its row on **Services** shows the account and the number of repositories, and **Manage** takes you to **Repositories**.
+Once connected, the service shows **Connected**.
 
 ## Disconnect a service
 
@@ -42,4 +46,4 @@ The SudoDocs GitHub App is connected from **Admin > Repositories** (see [Connect
 
 ## See Also
 
-* [CLI Tasks → Connect Services](../../cli-guide/admin/integrations.md) - connect Jira or Slack from a script.
+* [CLI Tasks → Connect Services](../../cli-guide/admin/integrations.md): connect Jira or Slack from a script.

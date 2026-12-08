@@ -1,5 +1,11 @@
 # Manage Users and Roles
 
+*Both modes. For administrators.*
+
+:::note[On-premises]
+On an on-premises installation the licence sets the number of seats; there are no seats to buy. See [Licence](../../deployment-guide/licence.md).
+:::
+
 Manage team access and role-based permissions for your SudoDocs organization.
 
 ## User Roles
@@ -12,13 +18,17 @@ SudoDocs utilizes Role-Based Access Control (RBAC) to secure your documentation 
 * **Reviewer**: Reads and comments on the items they are invited to; not a seat. Writers invite reviewers from an item (see [Reviews](../user/reviews.md)).
 * **Pending**: The default state for new users awaiting admin approval.
 
+## Access to each mode
+
+Besides their role, each person has a level in **Public docs** and in **Team docs**: **Writer**, **Reviewer** or **None**. Set it when you invite them, or later with **Change access** on the **Team** tab. See [Give people access to Team docs](../team/admin/access.md).
+
 ## Invite a Team Member
 
 Seat limits are determined by your active subscription plan.
 
 1. Open **Admin** in the left menu, then **Users**.
 2. Click **Invite User** (the **Invite New Member** dialog).
-3. Enter the user's email address and assign a role (Writer, Walkthrough Auditor, or System Administrator).
+3. Enter the user's email address, assign a role (Writer, Walkthrough Auditor, or System Administrator), and choose their level in **Public docs** and **Team docs** (Reviewer or Writer in at least one mode).
 4. Click **Invite**.
 
 The invitee gets an email with a link. They can join with **Continue with Google** or by creating a SudoDocs password - see [Accept an Invitation](../user/sign-in.md#accept-an-invitation).
@@ -69,10 +79,10 @@ Save the policy.
 
 ## Expand Seat Limits
 
-If your organization requires additional writers on a Pro, Annual or Enterprise plan, you can purchase seat add-ons dynamically. Enterprise includes 25 seats and can add more, up to 100 in total.
+Each paid plan includes a number of seats and can add more, up to 100 in total. Basic has one seat and cannot add seats. See [Plan and billing](plans.md#add-seats).
 
 1. Open **Admin > Users**.
-2. Under **Team seats and credits**, click **Add seat**, choose how many, and continue.
+2. Under **Team seats and credits**, click **Add seats**, choose how many, and continue.
 3. Complete the checkout process via Paddle to immediately increase your user limit.
 
 ## Cancel a Pending Invitation
@@ -94,6 +104,6 @@ To revoke access, remove the user from your organization directly - no need to c
 
 The user keeps their SudoDocs account (so re-inviting the same email later works normally) but immediately loses access to your organization - including in any browser where they're signed in, and any API keys they'd generated. You can't remove yourself this way - sign out instead, or have another administrator remove you.
 
-If Enterprise SSO is enabled for your domain, also remove the user from your identity provider to prevent them from being re-provisioned automatically the next time they sign in.
+If single sign-on is enabled for your domain, also remove the user from your identity provider to prevent them from being re-provisioned automatically the next time they sign in.
 
 See [CLI Tasks → Users](../../cli-guide/admin/users.md) for the command-line equivalent of every action on this page.

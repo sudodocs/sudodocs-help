@@ -1,4 +1,6 @@
-# Configure Doc Team Roles
+# Configure Roles
+
+*In Public docs. For administrators. Team docs: [Roles in Team docs](../team/admin/roles.md).*
 
 Every documentation draft SudoDocs produces - whether you started it yourself in **Author mode** (the ticket tool) or it arrived automatically through **Docflows** - passes through three roles before a human ever sees it:
 
@@ -6,7 +8,7 @@ Every documentation draft SudoDocs produces - whether you started it yourself in
 * **Technical Writer**: Drafts the content against that outline.
 * **Editor**: Reviews the Writer's draft with fresh eyes - it never sees the Writer's own instructions, only the finished draft, the outline it should match, and the same source material the Writer had. It decides whether an issue is **blocking** (sends the draft back to the Writer for one more pass) or a **suggestion** (recorded, doesn't hold up the draft).
 
-Each role's judgment is configurable per organization (as skill files), separately from your [Knowledge Base](kb-config.md) style guide and terminology - the Knowledge Base controls *how things are worded*, Doc Team Roles controls *what each role prioritizes and checks for*.
+Each role's judgment is configurable per organization (as skill files), separately from your [Knowledge Base](kb-config.md) style guide and terminology - the Knowledge Base controls *how things are worded*, Roles controls *what each role prioritizes and checks for*.
 
 ## Give a Role Its Skill
 
@@ -54,7 +56,7 @@ These are SudoDocs' own built-in roles, not people on your team. Your writers an
 | [Mentioning SudoDocs on a docs pull request](../user/assign-pr.md#ask-sudodocs-to-revise-a-docs-pull-request) | - | Makes the change | Reviews it; nothing is pushed while it has blocking issues |
 | [Start from code](../user/start-from-code.md) | Plans the pages of a documentation type | Drafts every page | Reviews every page against the facts |
 | [Changelog](../user/release-composer.md#draft-the-release-notes) | - | Writes every entry | Checks every queued item is there once, in its section, with nothing invented |
-| [Universal Converter](../user/converter.md#generate-ai-reference-docs-pro) reference pages | - | Writes the page | Checks it against your spec or values file: nothing invented, nothing missing |
+| [Universal Converter](../user/converter.md#generate-ai-reference-docs) reference pages | - | Writes the page | Checks it against your spec or values file: nothing invented, nothing missing |
 | [API Readiness](../user/api-readiness.md#review-results) AI fixes | - | Writes the descriptions and summaries | Reviews only the text the fix wrote or changed |
 | [Doc Assistant](../user/chat.md#chat-modes) Author, Rewrite and Release Note | - | Writes the draft | Checks it against your request and the docs it found |
 
@@ -118,4 +120,4 @@ Skill files apply the next time a draft is generated - editing them doesn't retr
 * [Author mode](../user/author-mode.md) - the manually-initiated path through this same pipeline.
 * [Manage Docflows](../user/doc-drift.md) - the automatically-initiated path through this same pipeline.
 * [Changelog](../user/release-composer.md) - release notes written by the Technical Writer and checked by the Editor.
-* [CLI Tasks → Doc Team Roles](../../cli-guide/admin/doc-team-roles.md) - script role instruction changes.
+* [CLI Tasks → Roles](../../cli-guide/admin/doc-team-roles.md) - script role instruction changes.

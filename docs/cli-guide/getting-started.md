@@ -2,7 +2,9 @@
 
 The `sudodocs` CLI and its underlying Headless API let you do everything in the [Admin Tasks](admin/index.md) and [User Tasks](user/index.md) sections of this guide from a terminal, a script, or a CI/CD pipeline instead of the dashboard. This page covers the setup that applies no matter which of those tasks you're scripting.
 
-**The CLI is an Enterprise-plan feature.** This is where an Enterprise subscription earns its keep for automation-minded teams: force a repository sync right after a deploy finishes, rotate an integration's token from a secrets-rotation job, invite a new hire the moment they're added to your HR system, or keep your Knowledge Base's style guide in version control and push changes to it as part of a normal PR review - none of it requires anyone to open a browser.
+*Both modes.* Public docs commands are under [Public Docs](admin/index.md); Team docs commands start with `sudodocs team` and are under [Team Docs](team/admin.md).
+
+**The CLI and the API come with every paid plan** (see [Plan and billing](../saas-guide/admin/plans.md)). Use them to force a repository sync right after a deploy, replace a token from a secrets-rotation job, invite a new hire from your HR system, keep your style guide in version control, or stop a release in CI while a Team document is outdated, without opening a browser.
 
 ## Install the CLI
 

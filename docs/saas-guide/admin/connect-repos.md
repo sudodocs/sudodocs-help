@@ -1,78 +1,101 @@
-# Ingest Repositories
+---
+title: Connections
+description: Connect GitHub once, with the SudoDocs GitHub App or a token, then pick the repositories SudoDocs works with. Jira and Slack, expiry reminders and Reconnect.
+---
 
-SudoDocs ingests content from your repositories to power its AI features. You can connect Documentation repositories (for auditing and chat) and Source Code repositories (for technical drift detection).
+# Connections
 
-Open **Admin > Repositories**. Each repository is a row with its type, its sync state, **Used by** (the sites built from it), a **Writers may edit** switch, a **Sync now** button and **Manage**. **Manage** opens a dialog with the repository's sync, access, webhook, token and screenshot settings, and a confirmed **Remove**.
+*In Public docs. For administrators. Team docs has its own connections: see [Team docs](../team/index.md).*
 
-## Connect with GitHub (Recommended)
+**Admin > Connections** holds the outside accounts SudoDocs works with, and the repositories picked from them. Connections are kept per mode: what you connect in Public docs is not used by Team docs, and the other way round.
 
-The quickest way to add GitHub repositories is the SudoDocs GitHub App. There's nothing to copy, and its access doesn't expire.
+The page has three parts:
 
-1. On **Admin > Repositories**, click **Connect GitHub**.
+1. **GitHub**: the GitHub accounts SudoDocs can reach, each one a connection.
+2. **Services**: Jira and Slack. See [Connect Jira and Slack](integrations.md).
+3. **Connected repositories**: the repositories and websites SudoDocs reads, each with its type, sync state, **Used by** (the sites built from it), a **Writers may edit** switch, **Sync now** and **Manage**.
+
+You connect an account once, then add as many of its repositories as you need. A repository holds no token of its own: it uses its connection's.
+
+## Connect GitHub (recommended)
+
+The SudoDocs GitHub App is the quickest way. There is nothing to copy, and its access does not expire.
+
+1. On **Admin > Connections**, under **GitHub**, click **Connect GitHub**.
 2. On GitHub, choose the account or organization, select which repositories SudoDocs can access, and install the app.
-3. Back in SudoDocs, under **Choose repositories**, select the repositories to add and set the **Repository type** for each one separately (**Documentation** or **Source code**). A short tag after the name shows the type: **Docs** or **Code**.
-4. Click **Add selected repositories**.
-
-To change a type later, open **Manage** on the repository and use **Repository type**.
-
-To write documentation from scratch with [Start from code](../user/start-from-code.md), connect your code repository as **Source code** and a new, empty repository as **Documentation**. Start from code lists only repositories of the right type, and it reads the code without a sync. A repository with no files yet has nothing to sync, so it shows no **Sync now** button.
+3. Back in SudoDocs, **Choose repositories** opens: see [Add repositories](#add-repositories).
 
 To give SudoDocs access to more repositories later, change the installation's repository list on GitHub, then click **Connect GitHub** again.
 
-## Add a Git Repository with a Token
+## Add a GitHub token
 
-If you can't install the GitHub App, add a repository with a token:
+If you can't install the GitHub App, connect with a token instead:
 
-1.  Open **Admin > Repositories** and click **Connect a repository**.
-2.  In **Name**, enter a recognizable name (e.g., "Main API Docs").
-3.  In **Repository type**, select one of the following:
-    * **Documentation (Git)**: For Markdown, MDX, reStructuredText, AsciiDoc, HTML, DITA XML (`.dita`/`.ditamap`), or plain text files.
-    * **Source code (Git)**: For programming languages (Python, JS, Go, etc.). Available on every plan, including Free.
-4.  In **Git URL (HTTPS)**, enter the HTTPS clone URL (e.g., `https://github.com/org/repo.git`).
-5.  Under **Authentication**, select one of the following:
-    * **GitHub token**: Paste a token. SudoDocs recognizes its type as you paste - see the table below.
-    * **Own GitHub App (Enterprise)**: Enter your own app's **App ID**, **Installation ID** and **Private key (PEM)**.
-6.  Click **Verify** to check the token against the repository before saving. The result shows the GitHub account it belongs to and any missing access.
-7.  Click **Connect a repository** to save it.
+1. Under **GitHub**, click **Add token**.
+2. Enter a **Name** you will recognize (for example "Docs bot").
+3. Paste the token. SudoDocs recognizes its type as you paste: see the table below.
+4. Optional: enter the date the token ends in **Expires on**. SudoDocs reminds you before it does (see [Expiry and Reconnect](#expiry-and-reconnect)).
+5. Click **Verify**. The result shows the GitHub account the token belongs to and any missing access. Then save.
 
 | Token | Starts with | Notes |
 |---|---|---|
-| Fine-grained token | `github_pat_` | Recommended. Give it **Contents** and **Pull requests** read & write on the repository. |
+| Fine-grained token | `github_pat_` | Recommended. Give it **Contents** and **Pull requests** read & write on the repositories. |
 | Classic token | `ghp_` | Needs the `repo` scope for private repositories. |
-| GitHub CLI token | `gho_` | The output of `gh auth token`. It's tied to your personal `gh` login and stops working if you run `gh auth logout`. |
+| GitHub CLI token | `gho_` | The output of `gh auth token`. It is tied to your personal `gh` login and stops working after `gh auth logout`. |
 
-If a token is valid but lacks write access, SudoDocs warns you. You can still save it with **Save anyway**, but features that open pull requests won't work with it.
+If a token is valid but lacks write access, SudoDocs warns you. You can still save it, but features that open pull requests won't work with it.
 
-## Check a Repository's Credentials
+## Add repositories
 
-Each GitHub repository on **Admin > Repositories** shows a tag for its credentials:
+1. Under a connection, click **Add repository** (or, in **Connected repositories**, click **Add repository** and pick the connection).
+2. **Choose repositories** lists what that connection can see, marked **Private** or **Public**, and **Already added** for repositories you have. Use **Search repositories** to find one.
+3. Tick the repositories to add. For each, set the **Repository type**: **Docs** (Markdown, MDX, reStructuredText, AsciiDoc, HTML, DITA XML or plain text), **Code**, or **API specs**. If your team works on another branch than the default, enter the **Branch**.
+4. Click **Add selected**.
+
+You never type a repository address or a token here. A public GitHub repository is added the same way, through a connection.
+
+To change a type later, open **Manage** on the repository and use **Repository type**.
+
+To write documentation from scratch with [Start from code](../user/start-from-code.md), add your code repository as **Code** and a new, empty repository as **Docs**. Start from code lists only repositories of the right type, and it reads the code without a sync. A repository with no files yet has nothing to sync, so it shows no **Sync now** button.
+
+## Check a connection
+
+Each connection shows its kind (**SudoDocs GitHub App** or **GitHub token**), its status and how many repositories use it. **Manage** on a connection lets you:
+
+- **Check again**: test it with GitHub now.
+- **Update token** (token connections): paste a **New token**. It is checked with GitHub before it replaces the current one; every repository on the connection uses the new token at once.
+- **Remove**: deletes the saved credential. Nothing on GitHub changes. A connection that repositories still use cannot be removed: remove those repositories first.
+
+Each repository also shows a tag for its access through the connection:
 
 | Status | Meaning |
 |---|---|
-| **Working** | The token or app access works. |
+| **Working** | The access works. |
 | **Limited access** | It works, but is missing permissions some features need. |
-| **Invalid** or **Revoked** | GitHub rejects it. Replace it with **Manage** > **Update token**, or reconnect with GitHub. |
+| **Invalid** or **Revoked** | GitHub refuses it. Update the connection's token, or connect with GitHub again. |
 | **Not checked** | SudoDocs has not checked it yet. |
 
-Hover over the tag to see when it was last checked and any error. In **Manage**, click **Check again** to check it now. SudoDocs also re-checks credentials that are more than a day old when an administrator opens Admin. Expiring tokens show their expiry date.
+Hover over the tag to see when it was last checked and any error. SudoDocs also re-checks access that is more than a day old when an administrator opens Admin.
 
-To replace a token, click **Manage** > **Update token** on the repository, paste the new token, and save. It is checked with GitHub before it replaces the current one.
+## Expiry and Reconnect
 
-## Add a Public Website
+A token connection (GitHub, Jira, Slack) can carry the date it expires. From 14 days before that date until 14 days after it, **Admin > Connections** shows a notice ("sign-in valid until ...") and the administrators get one email.
 
-To ingest a public documentation site:
+When GitHub refuses a connection (a revoked token, or the GitHub App removed from the account), the connection shows **Reconnect**. Click it to connect again or give a new token; the repositories keep their settings.
 
-1.  On **Admin > Repositories**, click **Connect a repository**.
-2.  Set **Repository type** to **Public website**.
-3.  In the website address box, enter the root URL (e.g., `https://docs.example.com`).
-    * **Note**: SudoDocs automatically looks for an `/llms.txt` file or a `sitemap.xml` to discover pages.
-4.  Click **Connect a repository** to save it.
+## Add a public website
+
+To read a public documentation site:
+
+1. In **Connected repositories**, click **Add website**.
+2. Enter the root address in **Website URL (root)** (for example `https://docs.example.com`). SudoDocs looks for an `/llms.txt` file or a `sitemap.xml` to discover the pages.
+3. Save.
 
 ## Sync a Repository (RAG)
 
 After adding a repository, you must sync it to index the content into the Vector Database. This creates a RAG pipeline.
 
-1.  Find the repository on **Admin > Repositories**.
+1.  Find the repository on **Admin > Connections**.
 2.  Click **Sync now**.
     * The button shows the state: **Queued**, **Syncing 40%** with a progress bar, then **Synced** (or **Sync failed**, with the reason). If you reload the page, it reconnects to a sync that is still running.
 3.  Wait for it to say **Synced**.
@@ -115,7 +138,7 @@ To see it, look under **Docs layout** on the repository: for example **Docusauru
 
 ## Cancel a Running Sync
 
-If a sync is taking longer than expected or was started by mistake, click **Stop sync** while the repository is syncing on **Admin > Repositories**, and confirm. Progress is saved. If a sync is stuck, for example after a worker stopped, open **Manage** and click **Reset sync** to release it, then start again. A failed sync does not keep the repository locked. This works for any in-progress job, not just syncs - see [CLI Tasks → Organization](../../cli-guide/admin/settings.md#cancel-a-running-job) for the command-line equivalent.
+If a sync is taking longer than expected or was started by mistake, click **Stop sync** while the repository is syncing on **Admin > Connections**, and confirm. Progress is saved. If a sync is stuck, for example after a worker stopped, open **Manage** and click **Reset sync** to release it, then start again. A failed sync does not keep the repository locked. This works for any in-progress job, not just syncs - see [CLI Tasks → Organization](../../cli-guide/admin/settings.md#cancel-a-running-job) for the command-line equivalent.
 
 ## Keep in Sync
 
@@ -125,7 +148,7 @@ Each repository has a **Keep in sync** setting that decides when SudoDocs re-rea
 * **On a schedule** (the default for code repositories: daily): every day, week, month, or a number of hours you choose - and only when the repository has new commits.
 * **Only when I click Sync now**: nothing happens on its own.
 
-Repositories you connected before this setting existed sync when they change, as they did before. Websites can sync on a schedule or by hand.
+Websites can sync on a schedule or by hand.
 
 > **Note**: Keep in sync isn't shown for spec/OpenAPI repositories - API Readiness reads the spec directly, so they don't need syncing.
 
@@ -143,16 +166,7 @@ Writers see a notice on **Docflows** and the **Release Dashboard** when a docume
 
 ### What a Sync Costs
 
-A sync only reads what changed since the last one:
-
-| What changed | AI credits |
-|---|---|
-| Nothing (already up to date) | Free |
-| Some files | 1 credit for every 10 changed files (1-10 files: 1 credit, 11-20: 2 credits, and so on), up to 20 |
-| A first sync, a change of branch, or a very large change (more than 200 files) | 20 |
-| A website | 20 |
-
-Removed files are free. The sync's result says what it read and what it cost, for example **Synced 7 changed files (1 credit)**.
+A sync only reads what changed since the last one. A sync with nothing new is free. On Basic and the trial, a sync uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only) in proportion to the files it reads, with a cap; a first sync, a change of branch and a website read everything. The sync's result says what it read and what it cost.
 
 ### Docs Branch
 
@@ -162,7 +176,7 @@ By default SudoDocs works with a documentation repository's default branch on Gi
 * Docflows' [Check against your docs](../user/doc-drift.md#which-version-of-your-docs-is-checked),
 * and every pull request it opens - Docflows, Author mode, release notes and API Readiness pull requests to this repository.
 
-Leave it blank to go back to the default branch. After you change the branch, the next sync reads the whole repository (20 credits).
+Leave it blank to go back to the default branch. After you change the branch, the next sync reads the whole repository.
 
 ## Remove a Repository
 
@@ -170,7 +184,7 @@ Click **Manage** > **Remove** on the repository and confirm. SudoDocs deletes it
 
 ## See Also
 
-* [CLI Tasks → Repositories](../../cli-guide/admin/connect-repos.md) - script every action on this page.
+* [CLI Tasks → Connections](../../cli-guide/admin/connect-repos.md) - script every action on this page.
 * [Configure Webhooks and Screenshot Settings for Docflows](doc-drift.md) - the other repository-level configuration, for automated documentation suggestions rather than search/RAG.
 
 ## Track Pull Request Reviews
@@ -179,7 +193,7 @@ SudoDocs follows the pull requests it opens in your documentation repositories -
 
 For updates within seconds on a token-connected documentation repository, add a webhook to it:
 
-1. In SudoDocs, open **Admin > Repositories** and copy the repository's **Payload URL** and **Secret** (the same webhook dialog Docflows uses).
+1. In SudoDocs, open **Admin > Connections**, click **Manage** on the repository, then **Show webhook**, and copy the **Webhook URL** and **Webhook secret**.
 2. In GitHub, open the documentation repository's **Settings** > **Webhooks** > **Add webhook**, paste both, and set **Content type** to `application/json`.
-3. Choose **Let me select individual events**, deselect **Pushes**, and select **Pull requests** and **Pull request reviews**.
+3. Choose **Let me select individual events**, deselect **Pushes**, and select **Pull requests** and **Issue comments**.
 4. Click **Add webhook**.

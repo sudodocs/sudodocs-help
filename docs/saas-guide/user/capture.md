@@ -1,5 +1,11 @@
 # Capture
 
+*In Public docs. Team docs: [Captures in Team docs](../team/user/captures-and-tools.md#captures).*
+
+:::note[On-premises]
+On an on-premises installation, load the Chrome extension unpacked and point it at your installation's address. See the [Deployment Guide](../../deployment-guide/index.md).
+:::
+
 Capture is the **SudoDocs Capture** Chrome extension plus its dashboard - a way to turn what you actually do in a live product into something you can share with a link. It supports four different modes, each producing a different kind of result:
 
 * **Interactive**: click through a workflow yourself; SudoDocs turns each click into a captioned step with an on-image hotspot.
@@ -21,7 +27,7 @@ Open a card and every kind of capture opens in the same editor: a **Library** li
 
 - **Interactive**: a rail of **slides** on the left (drag to reorder, arrow keys to move), one step at a time in the middle and a **properties** panel on the right (caption, hotspot, redaction). Voice-over and **Export video** are in the bar. You can add a **note slide**. Deleted steps stay for 7 days under **Deleted steps** and can be restored with their caption, hotspot, redactions and voice-over. Most edits can be undone (not redactions, which are permanent by design).
 - **Screenshot**: the annotation editor with a tool rail, including a **Redact** tool that is burned into the image when you save.
-- **Recording**: a small timeline. **Split**, **delete** and **trim** pieces, set the **volume** or mute, then **Export edits**. Edits are non-destructive: the original is kept and nothing is rendered until you export, which creates a new video (5 credits). The anonymous embed plays the last export, or the original if you have not exported.
+- **Recording**: a small timeline. **Split**, **delete** and **trim** pieces, set the **volume** or mute, then **Export edits**. Edits are non-destructive: the original is kept and nothing is rendered until you export, which creates a new video. The anonymous embed plays the last export, or the original if you have not exported.
 - **Audio**: a waveform, trimming and the embed. If a recording has separate **microphone** and **tab sound** tracks, each shows as a lane with its own mute and volume, and the export mixes them.
 
 With extension version 1.2.0 or later, the popup shows icons for each mode, and microphone and tab audio are recorded as separate tracks. Update from the Chrome Web Store to get it; older versions keep working.
@@ -99,7 +105,7 @@ Choose how it works for the whole capture with **Zoom on clicks** next to the em
 
 To change one step, use its **Zoom** setting: **Walkthrough setting**, **Zoom in on the hotspot**, or **Show the whole screen**. Steps without a hotspot always show the whole screen.
 
-The exported video zooms the same way. To override the setting on one embed, add `zoom=auto`, `zoom=always` or `zoom=off` to the embed URL, for example `/embed/capture/42?zoom=off`. From the CLI or API, see [Zoom on Clicks for a Capture](../../cli-guide/user/items.md#zoom-on-clicks-for-a-capture).
+The exported video zooms the same way. To override the setting on one embed, add `zoom=auto`, `zoom=always` or `zoom=off` to the embed URL, for example `/embed/capture/42?k=<key>&zoom=off`. From the CLI or API, see [Zoom on Clicks for a Capture](../../cli-guide/user/items.md#zoom-on-clicks-for-a-capture).
 
 ## Recording: Narrated Screen Recordings
 
@@ -109,7 +115,7 @@ The exported video zooms the same way. To override the setting on one embed, add
 4. Click **Record**, narrate and act normally (if you granted mic access). **Pause**/**Resume** are available throughout.
 5. Click **Stop**. The video uploads directly and is shareable the moment the upload finishes.
 
-Recording length is capped by your plan: **5 minutes** on Basic, **10 minutes** on Pro (and Trial), **30 minutes** on Enterprise. A recording longer than your plan's limit is rejected at upload - stay under the cap, or upgrade for longer recordings. Uploaded recordings also have a flat 300MB file size cap.
+Recording length is capped by your plan: **5 minutes** on Basic, **10 minutes** on the trial and the paid plans. A recording longer than your plan's limit is rejected at upload. Uploaded recordings also have a flat 300MB file size cap.
 
 ## Audio: Voice Recordings
 
@@ -140,7 +146,7 @@ A finished Recording-mode capture opens in the editor with a small **timeline**,
 
 * **Split, delete and trim**: split the recording at the playhead, delete the pieces you do not want and trim the ends. **Undo**, **Redo** and **Reset edits** are in the editor, and edits save by themselves.
 * **Volume and mute**: set the volume or mute the audio. If the recording has separate **microphone** and **tab sound** tracks (extension 1.2.0 and later), each shows as a lane with its own mute and volume.
-* **Export edits**: renders your edits into a new video. It costs a flat 5 credits, and the original is not changed. The embed and the sharing link use the latest export; until you export they show the original.
+* **Export edits**: renders your edits into a new video. The original is not changed. The embed and the sharing link use the latest export; until you export they show the original.
 * **Replace audio**: swaps out the *entire* audio track with new audio, either typed as a script (up to 5,000 characters) and narrated with AI voiceover, or a direct audio file upload. This one **changes the original** recording, and the editor asks you to confirm. There's no way to replace just the narration and keep the tab's original sound.
 * **Export for Resolve/Premiere/Final Cut (FCPXML) / Export for Kdenlive**: the same editable-timeline export offered for Interactive mode (see above), for finishing in a real video editor.
 
@@ -173,26 +179,25 @@ A click inside an `<iframe>` embedded in the page you're capturing is handled ba
 Every capture, shareable the moment it finishes for every mode, gets the same **Copy embed code** button, producing:
 
 ```html
-<iframe src="https://<your-instance>/embed/capture/<id>" width="800" height="600" frameborder="0"></iframe>
+<iframe src="https://app.sudodocs.com/embed/capture/<id>?k=<key>" width="800" height="600" frameborder="0"></iframe>
 ```
 
-Paste this into any page that allows iframes. The embed itself needs no login - it's a public link scoped to that one capture, and renders the right player automatically (the interactive click-through player for Interactive mode, a plain video player for Recording, a plain image for Screenshot). Use **Preview embed** on the dashboard to see exactly what that snippet renders before copying it anywhere.
+Paste this into any page that allows iframes. The embed needs no sign-in, and renders the right player automatically (the interactive click-through player for Interactive mode, a plain video player for Recording, a plain image for Screenshot). Use **Preview embed** to see exactly what that snippet renders before copying it anywhere.
+
+The address carries a key (`k=`) that belongs to that one capture. Without the right key the embed does not open. Always copy the embed code from SudoDocs rather than typing the address.
+
+### Replace the embed link
+
+If an embed address was shared somewhere it should not be, click **Replace embed link** in the editor and confirm. SudoDocs makes a new key at once. Pages that already embed the capture stop showing it until you paste the new embed code, so copy it again and update those pages.
+
+### Captures in Team docs
+
+A capture in Team docs has no public address: it opens only for signed-in members of your organization. Inside a Team document it plays as an embed. See [Team docs](../team/index.md).
 
 ## AI Credit Costs
 
-| Mode | Cost |
-|---|---|
-| Interactive | 1 credit per step (AI captioning + PII flag) |
-| Interactive - Generate/Regenerate Voiceover | 5 credits, flat |
-| Interactive - Export Video | 10 credits, flat |
-| Interactive/Recording - Export for editor (FCPXML/Kdenlive) | Free |
-| Recording | 3 credits, flat |
-| Recording - Trim | 5 credits, flat |
-| Recording - Replace Audio | 5 credits, flat |
-| Screenshot | 3 credits, flat (upload) + 1 credit (AI PII flag) |
-
-The base Recording charge is purely a usage throttle, not a pass-through AI cost - narration in a raw recording is your own real voice, with no AI work involved. Trim and Replace Audio are flat charges too, regardless of whether Replace Audio's new narration comes from an AI voiceover or an uploaded file. Screenshot mode's annotations are drawn locally in the editor too (no AI there either); the one extra credit is for the automatic PII flag described above.
+On Basic and the trial, AI work in Capture (captions and the personal-data check for each step, voiceovers, exported videos, recordings and their edits, screenshots) uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only). The cost is shown before it runs. Exports for a video editor (FCPXML, Kdenlive) are free. On a paid plan, AI runs on your own provider and uses no credits.
 
 ## Availability
 
-Capture is available on every plan, including the free Basic tier - it's not an Enterprise-exclusive feature. Recording is browser-first by design (a Chrome extension plus a review dashboard) - a screen recording or an annotated screenshot has no terminal equivalent. A few things can be done from the CLI: list, rename, tag or delete captures (`sudodocs items ... captures`) and set an interactive capture's zoom (`sudodocs capture zoom`) - see [CLI Tasks](../../cli-guide/user/items.md).
+Capture is available on every plan, including Basic. Recording is browser-first by design (a Chrome extension plus a review dashboard) - a screen recording or an annotated screenshot has no terminal equivalent. A few things can be done from the CLI: list, rename, tag or delete captures (`sudodocs items ... captures`) and set an interactive capture's zoom (`sudodocs capture zoom`) - see [CLI Tasks](../../cli-guide/user/items.md).

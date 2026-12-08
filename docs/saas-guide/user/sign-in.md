@@ -1,10 +1,12 @@
 # Sign In and Create an Account
 
+*Both modes.*
+
 SudoDocs offers three ways to sign in, all from the same page at [app.sudodocs.com/login](https://app.sudodocs.com/login):
 
 * **Email and password**: a SudoDocs password.
 * **Continue with Google**: your Google account.
-* **Sign in with company SSO**: your company's identity provider, on Enterprise plans where an administrator has [set up SSO](../admin/sso-setup.md).
+* **Sign in with company SSO**: your company's identity provider, on a paid plan where an administrator has [set up SSO](../admin/sso-setup.md).
 
 Your organization's administrators choose which of these members can use - see [Sign-in Policy](../admin/users.md#set-the-sign-in-policy). After you sign in, System Administrators land on **Admin**, Walkthrough Auditors on [Capture](capture.md), Reviewers on **Reviews**, and everyone else on **Home**.
 

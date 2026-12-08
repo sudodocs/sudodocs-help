@@ -4,7 +4,9 @@ sidebar_label: "Universal Converter"
 
 # Universal Converter in the CLI
 
-CLI equivalent of [User Tasks → Universal Doc Converter](../../saas-guide/user/converter.md#generate-ai-reference-docs-pro) - specifically the **API spec to docs** tool. Not admin-only - available to any doc-team member, matching the underlying dashboard page. The plain format-to-format converter (Markdown ↔ RST ↔ AsciiDoc ↔ HTML ↔ Word) has no CLI equivalent yet.
+*Both modes.*
+
+CLI equivalent of [User Tasks → Universal Doc Converter](../../saas-guide/user/converter.md#generate-ai-reference-docs) - specifically the **API spec to docs** tool. Not admin-only - available to any doc-team member, matching the underlying dashboard page. The plain format-to-format converter (Markdown ↔ RST ↔ AsciiDoc ↔ HTML ↔ Word) has no CLI equivalent yet.
 
 ## Convert a Spec to Docs
 
@@ -21,13 +23,13 @@ sudodocs convert values.yaml --type helm --target sphinx -o docs/config-referenc
 | `--target` | No | Output format: `docusaurus` (Markdown), `sphinx` (reStructuredText), or the raw formats `md` / `rst` / `adoc`. Defaults to `docusaurus`. |
 | `-o`, `--output` | No | Local file path to write the result to. Defaults to the input filename with the target's extension. |
 
-Applies the same anti-hallucination rules as the web tool - it only extracts parameters explicitly present in your file (see [Generate AI Reference Docs](../../saas-guide/user/converter.md#generate-ai-reference-docs-pro)). The generated document is also saved to your SudoDocs workspace (visible in **AI Generated Specs** history) - the command prints a link to it alongside the local file path. SudoDocs' Editor checks the page against your file first (see [Generate AI Reference Docs](../../saas-guide/user/converter.md#generate-ai-reference-docs-pro)); if it still has open issues, the command says so in yellow, with what they are. `sudodocs items list conversions` and `items list api-scans` (and the API's `GET /items/<tool>`) include an `editor` field with the verdict.
+Applies the same anti-hallucination rules as the web tool - it only extracts parameters explicitly present in your file (see [Generate AI Reference Docs](../../saas-guide/user/converter.md#generate-ai-reference-docs)). The generated document is also saved to your SudoDocs workspace (visible in **AI Generated Specs** history) - the command prints a link to it alongside the local file path. SudoDocs' Editor checks the page against your file first (see [Generate AI Reference Docs](../../saas-guide/user/converter.md#generate-ai-reference-docs)); if it still has open issues, the command says so in yellow, with what they are. `sudodocs items list conversions` and `items list api-scans` (and the API's `GET /items/<tool>`) include an `editor` field with the verdict.
 
 ## Other Automatable Dashboard Tools
 
 [API Readiness](api-readiness.md) has its own commands (`sudodocs api-scan ...`). One other tool has a Headless API endpoint but no `sudodocs` command wrapping it yet - call the API directly if you need to script it:
 
-* [Mermaid diagrams](../../saas-guide/user/diagram-gen.md) - `POST /diagram/generate`, `multipart/form-data` (not JSON) with a `description` field and an optional `image_file`.
+* [Mermaid diagrams](../../saas-guide/user/diagrams.md) - `POST /diagram/generate`, `multipart/form-data` (not JSON) with a `description` field and an optional `image_file`.
 
 ## Headless API
 

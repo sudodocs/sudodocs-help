@@ -1,5 +1,7 @@
 # Configure the Knowledge Base
 
+*In Public docs. For administrators. Team drafts follow it too when **Follow the knowledge base** is on: see [Team settings](../team/admin/settings.md).*
+
 Configure how the SudoDocs AI understands your product terminology, tone, and structure. Open **Admin > Knowledge Base**: it is four numbered cards - **Learn from your docs** (Auto-Learn), **Start from a style guide**, **Your own rules** and **Screenshot style** - and the **Product categories** list. See [CLI Tasks → Knowledge Base](../../cli-guide/admin/kb-config.md) for the command-line equivalent of everything on this page.
 
 ## Set Base Frameworks
@@ -44,7 +46,7 @@ The Auto-Learn agent scans your connected documentation and public web repositor
 2. Open **Admin > Knowledge Base**.
 3. In **Learn from your docs**, click **Run Auto-Learn**.
 
-Auto-Learn also looks at up to six screenshots already in your documentation repository and adds what it notices - annotation colour, theme, cropping, whether personal data is hidden - to your [Screenshot Style](#screenshot-style). That part costs 5 credits on top of Auto-Learn's usual cost, and only when there are screenshots to look at.
+Auto-Learn also looks at up to six screenshots already in your documentation repository and adds what it notices - annotation colour, theme, cropping, whether personal data is hidden - to your [Screenshot Style](#screenshot-style). That part uses extra AI work, and only when there are screenshots to look at.
 
 ## Screenshot Style
 

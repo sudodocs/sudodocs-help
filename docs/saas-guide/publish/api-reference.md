@@ -5,6 +5,8 @@ description: Publish your OpenAPI files as an API reference on your docs site, o
 
 # API reference
 
+*In Public docs.*
+
 Publish builds an **API Reference** tab from your OpenAPI files, drawn with the same colours as the rest of the site, with a "try it" panel, search, and pages for AI tools.
 
 It handles one large spec and many small specs from different repositories: each spec you publish becomes an API in the reference, and an **All APIs** page lists them together.

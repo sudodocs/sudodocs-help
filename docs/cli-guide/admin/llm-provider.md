@@ -4,7 +4,9 @@ sidebar_label: "Bring Your Own LLM Key (BYOK)"
 
 # Bring Your Own LLM Key (BYOK) in the CLI
 
-CLI equivalent of [Admin Tasks → Provider](../../saas-guide/admin/llm-provider.md). Admin-only, and Enterprise-only, same as the Provider tab.
+*Both modes. For administrators.*
+
+CLI equivalent of [Admin Tasks → Provider](../../saas-guide/admin/llm-provider.md). Admin-only, same as the AI provider page. Paid plans run on your own provider; Basic and the trial use SudoDocs' AI.
 
 ## Show Current Configuration
 

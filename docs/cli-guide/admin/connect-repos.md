@@ -1,52 +1,54 @@
-# Repositories
+# Connections
 
-CLI equivalents of [Admin Tasks → Repositories](../../saas-guide/admin/connect-repos.md). All commands are admin-only, same as the Repositories tab.
+*In Public docs. For administrators. Team docs: see [Team docs commands](../team/admin.md#connections).*
 
-## List Repositories
+CLI equivalents of [Connections](../../saas-guide/admin/connect-repos.md). All commands are admin-only, same as the page.
+
+## GitHub connections
+
+Connect GitHub once, then add repositories from the connection. The SudoDocs GitHub App is installed in the browser (**Connect GitHub**); a token can be added here:
+
+```bash
+sudodocs admin connections list                                  # every connection, its kind, status and repositories
+sudodocs admin connections add-token --name "Docs bot" --token github_pat_xxx --expires-on 2027-06-30
+sudodocs admin connections add-token --name "Docs bot" --from-gh  # use the token from `gh auth token`
+sudodocs admin connections repos 3                               # what connection 3 can see
+sudodocs admin connections check 3                               # ask GitHub whether it still works
+sudodocs admin connections replace-token 3 --token github_pat_yyy  # its repositories use the new token at once
+sudodocs admin connections delete 3                              # only when no repository uses it
+```
+
+`--expires-on` (YYYY-MM-DD) is optional and turns on the expiry reminders.
+
+## List repositories
 
 ```bash
 sudodocs admin integrations list
 ```
 
-## Add a Git Repository
+## Add a repository
 
 ```bash
-sudodocs admin integrations create \
-  --name "Main API Docs" \
-  --base-url "https://github.com/org/repo.git" \
-  --repo-type documentation \
-  --auth-type pat \
-  --service-pat "github_pat_xxxxxxxxxxxxxxxxxxxx"
-```
-
-Already signed in to the GitHub CLI? Use its token instead of pasting one:
-
-```bash
-sudodocs admin integrations create --name "Main API Docs" \
-  --base-url "https://github.com/org/repo.git" --repo-type documentation --from-gh
+sudodocs admin integrations create --repo-type documentation --connection 3 --repo acme/docs
+sudodocs admin integrations create --repo-type code --connection 3 --repo acme/api --branch develop
 ```
 
 | Option | Required | Description |
 |---|---|---|
-| `--name` | Yes | A recognizable name, e.g. "Main API Docs". |
-| `--base-url` | Yes | The HTTPS clone URL. |
-| `--repo-type` | Yes | `documentation`, `code` (Pro/Enterprise only), or `web`. |
-| `--auth-type` | Required unless `--repo-type web` | `pat` or `app`. |
-| `--service-pat` | For `--auth-type pat` | A GitHub token: fine-grained (`github_pat_`, with Contents and Pull requests read & write), classic (`ghp_`, with `repo` scope), or GitHub CLI (`gho_`). |
-| `--from-gh` | No | Use the output of `gh auth token` as the token (implies `--auth-type pat`). It's tied to your personal `gh` login and stops working after `gh auth logout`. |
-| `--accept-insufficient` | No | Save a valid token even if it lacks write access to the repository. |
-| `--app-id`, `--installation-id`, `--private-key` | For `--auth-type app` (Enterprise only) | GitHub App credentials. |
+| `--repo-type` | Yes | `documentation`, `code` or `web`. |
+| `--connection` | For a repository | The GitHub connection, from `admin connections list`. |
+| `--repo` | For a repository | `owner/name`, from what the connection can see. |
+| `--branch` | No | The branch to read. The default branch if left out. |
+| `--name` | No | A name to show. |
+| `--web` | For `web` | The website's address. |
 
-## Add a Public Website
+## Add a public website
 
 ```bash
-sudodocs admin integrations create \
-  --name "Public Docs Site" \
-  --base-url "https://docs.example.com" \
-  --repo-type web
+sudodocs admin integrations create --repo-type web --web https://docs.example.com
 ```
 
-SudoDocs automatically looks for an `/llms.txt` file or a `sitemap.xml` to discover pages - same as the web form, no `--auth-type` needed.
+SudoDocs looks for an `/llms.txt` file or a `sitemap.xml` to discover pages.
 
 ## Sync a Repository (RAG)
 
@@ -54,7 +56,7 @@ SudoDocs automatically looks for an `/llms.txt` file or a `sitemap.xml` to disco
 sudodocs sync --integration-id 42
 ```
 
-This is the exact same action as clicking **Sync** on the Repositories tab. The command blocks until the sync completes or fails, then prints what it read and what it cost, for example `Synced 7 changed files (1 credit).` - see [What a Sync Costs](../../saas-guide/admin/connect-repos.md#what-a-sync-costs).
+This is the same action as **Sync now** on **Admin > Connections**. The command blocks until the sync completes or fails, then prints what it read and, on Basic and the trial, what it cost.
 
 Find `--integration-id` via `sudodocs admin integrations list`.
 
@@ -90,7 +92,7 @@ Sets when SudoDocs re-reads a repository (`on-change`, `schedule` every `--every
 
 API: `POST /api/v1/admin/integrations/<id>/keep-in-sync` with `sync_mode` (`on_change`, `schedule`, `manual`), `sync_frequency_hours` and `docs_branch` (`""` for the default branch). `GET /api/v1/admin/integrations` includes a `sync` summary for each repository; `GET /api/v1/admin/status` includes each repository's `sync` state.
 
-SudoDocs checks the token with GitHub before saving and prints its type, account, and expiry, plus a warning if access is missing - see [Add a Git Repository with a Token](../../saas-guide/admin/connect-repos.md#add-a-git-repository-with-a-token).
+SudoDocs checks the token with GitHub before saving and prints its type, account, and expiry, plus a warning if access is missing - see [Add a GitHub token](../../saas-guide/admin/connect-repos.md#add-a-github-token).
 
 The one-click **Connect with GitHub** flow needs a browser - use the dashboard for it.
 
@@ -103,21 +105,22 @@ sudodocs admin integrations verify-token --from-gh
 
 Prints the token's type, the GitHub account it belongs to, its expiry, and whether it can access the repository.
 
-## Update an Integration's Token
+## Replace a Token
 
 ```bash
-sudodocs admin integrations update-token 42 --new-pat "github_pat_yyyyyyyyyyyyyyyyyyyy"
-sudodocs admin integrations update-token 42 --from-gh
+sudodocs admin connections replace-token 3 --token "github_pat_yyyyyyyyyyyyyyyyyyyy" --expires-on 2027-06-30
+sudodocs admin connections replace-token 3 --from-gh
 ```
 
-The new token is checked with GitHub first. Add `--accept-insufficient` to save a valid token that lacks write access.
+The token belongs to the connection, not to each repository: every repository on connection 3 uses the new token at once. See [Expiry and Reconnect](../../saas-guide/admin/connect-repos.md#expiry-and-reconnect).
 
-> **Note**: `--from-gh`, `--accept-insufficient`, and `verify-token` need `sudodocs-cli` 1.1.0 or later. Upgrade with `pip install --upgrade sudodocs-cli`.
+> **Note**: `--from-gh` and `verify-token` need a recent `sudodocs-cli`. Upgrade with `pip install --upgrade sudodocs-cli`.
 
-## Delete a Repository
+## Delete a Repository or a Connection
 
 ```bash
 sudodocs admin integrations delete 42
+sudodocs admin connections delete 3   # only when no repository uses it
 ```
 
 Looking for webhook credentials or Screenshot Settings? Those are covered in [Docflows](doc-drift.md), matching where [Configure Webhooks and Screenshot Settings for Docflows](../../saas-guide/admin/doc-drift.md) puts them on the dashboard.

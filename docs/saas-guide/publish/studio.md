@@ -5,6 +5,8 @@ description: Work on the look, home page, navigation, header and footer of a sit
 
 # Design your site in the Studio
 
+*In Public docs.*
+
 The **Studio** is where you shape how a site looks. It has four modes in one screen, so you do not move between pages to change a skin, a home page, the navigation and the header and footer:
 
 | Mode | What you do there |

@@ -1,5 +1,7 @@
 # Profile and Security
 
+*Both modes.*
+
 Manage your own sign-in settings from the **Profile and security** page. Every member has one, whatever their role.
 
 To open it, click your initials in the top-right corner, then **Profile and security**. The same menu shows which email and organization you're signed in to, links System Administrators to **Admin**, and has **Sign out**.

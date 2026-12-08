@@ -5,11 +5,13 @@ description: Pick a skin and colours, start from a template, set the announcemen
 
 # Skins and reader settings
 
+*In Public docs.*
+
 The look of a site is set in the [Studio](studio.md) (the site's **Studio** tab, **Skin** mode). What readers can do on the site (feedback, sharing images, the edit link, Ask AI and your own analytics) is set on the site's **Readers** tab. This page describes both.
 
 ## Skins
 
-A skin is the layout and typography of the whole site. In **Skin** mode, pick one of the cards; the preview next to them shows your own pages in that skin once the site is published, or a sample site before that. Pro and Enterprise can use all seven; Basic uses **Manual**.
+A skin is the layout and typography of the whole site. In **Skin** mode, pick one of the cards; the preview next to them shows your own pages in that skin once the site is published, or a sample site before that. The trial and the paid plans can use all seven; Basic uses **Manual**.
 
 | Skin | Feel |
 |---|---|
@@ -27,7 +29,7 @@ Press **Apply** to put the skin on the live site. It changes within a minute and
 
 ## Colours and type
 
-Under **Colours and type**, pick an **Accent colour** and one for dark mode (**Accent in dark mode**). On Pro and Enterprise you can also set the **Corner radius** and name your own **Body font** and **Heading font**. A font you name yourself must be installed on the reader's device (a system font); SudoDocs sites load no fonts from other servers. **Reset colours** goes back to the skin's own.
+Under **Colours and type**, pick an **Accent colour** and one for dark mode (**Accent in dark mode**). On the trial and the paid plans you can also set the **Corner radius** and name your own **Body font** and **Heading font**. A font you name yourself must be installed on the reader's device (a system font); SudoDocs sites load no fonts from other servers. **Reset colours** goes back to the skin's own.
 
 ## Start from a template
 
@@ -43,7 +45,7 @@ The seven skin cards are ready-made starting looks: a skin and its colours. When
 | Internal console | Console | Admin panels and runbooks |
 | Field guide | Field Guide | Knowledge bases, tutorials, how-to collections |
 
-On Basic only **Product manual** is available; the others are marked **Pro**.
+On Basic only **Product manual** is available; the others are marked **Paid plan**.
 
 ### Add the template's starter content
 
@@ -85,8 +87,8 @@ Open **Publish**, choose the site, then **Readers**. Changes here apply to the l
 
 ### The "Published with SudoDocs" badge
 
-Hide it on Pro and Enterprise with **Hide the SudoDocs badge** in **Skin** mode.
+Hide it on the trial and the paid plans with **Hide the SudoDocs badge** in **Skin** mode.
 
 ### Your own visitor analytics
 
-Pro and Enterprise sites can also load Plausible or Google Analytics 4. See [Analytics](analytics.md#your-own-analytics-tool).
+Sites on a paid plan can also load Plausible or Google Analytics 4. See [Analytics](analytics.md#your-own-analytics-tool).

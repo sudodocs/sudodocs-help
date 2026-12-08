@@ -5,17 +5,29 @@ description: Ask colleagues and outside reviewers to review diagrams, captures, 
 
 # Reviews
 
+*In Public docs. Team docs reviews documents in Author: see [Write and review in Author](../team/user/writing.md#reviews-and-merge-stay-in-sudodocs).*
+
 Five tools share the same review experience, so what you learn once works everywhere:
 
 | Item | Where you comment |
 |---|---|
-| **Mermaid diagram** | On a part of the drawing. |
+| **Diagram** | On a part of the drawing. |
 | **Capture** | On a step or a place on it (Interactive), a place or box (Screenshot), a time (Video and Audio). |
 | **Release notes draft** | On the words you select in the rendered draft. |
 | **Docflows suggestion** | On a changed line, a whole file, or the whole suggestion. |
 | **API Readiness scan** | On a finding, a line of the spec, a file, or the whole scan. |
 
 Pages in [Author mode](author-mode.md) are reviewed on their pull request, with the same comment threads, @mentions and invitations.
+
+## Your reviews
+
+**Reviews** is a tab of **Triage** in the left menu. It has three views:
+
+- **Asked of me**: everything people asked you to review, across tools and Author changes.
+- **My requests**: every review you asked for, with where it stands.
+- **Done**: reviews that are finished.
+
+Filter any view by tool with the chips above the list. Reviewers, who only review, do not see **My requests**.
 
 ## Ask for a review
 
@@ -41,9 +53,9 @@ Writers can invite people outside SudoDocs to review a single item. They get an 
 
 ## The AI helpers: @Editor, @Writer, @IA
 
-Writers and administrators can call the three [Doc Team Roles](../admin/doc-team-roles.md) inside a comment by typing **@Editor**, **@Writer** or **@IA** (the Information Architect, offered on Docflows). The answer is posted as a reply in the same thread, labelled **SudoDocs Editor (AI)** and so on.
+Writers and administrators can call the three [Roles](../admin/doc-team-roles.md) inside a comment by typing **@Editor**, **@Writer** or **@IA** (the Information Architect, offered on Docflows). The answer is posted as a reply in the same thread, labelled **SudoDocs Editor (AI)** and so on.
 
-- Credits are shown **before you post**: "@Writer will answer in this thread and use 2 AI credits when you post". The cost is 2 credits per started 5,000 characters of the text the role reads plus your comment.
+- On Basic and the trial, a role uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only); the cost is shown **before you post**, and grows with the length of the text the role reads.
 - The Writer may propose replacement text, shown as copyable text; **nothing is ever applied for you**, and a role never approves, resolves or changes anything.
 - A role's reply never calls another role.
 - Reviewers and outside invitees cannot call roles; their @Editor is plain text. If your organization is out of credits, the comment is still posted.

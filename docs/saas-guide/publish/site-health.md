@@ -5,6 +5,12 @@ description: Check any public docs site for how well it works for people and for
 
 # Site health
 
+*In Public docs.*
+
+:::note[On-premises]
+On an on-premises installation, checking any public site by its address is not available; your own sites' health checks work. See the [Deployment Guide](../../deployment-guide/index.md).
+:::
+
 A health check reads a public docs site the way a reader and an AI agent would, and tells you what to fix. It works for any docs site, not only ones published with SudoDocs. When the docs source of a site is connected to SudoDocs, it can also [fix what it finds](site-health-healing.md) in a pull request.
 
 ## Run a check
@@ -51,10 +57,10 @@ When both scores are 80 or more, the report offers the [SudoDocs score badge](he
 
 ## Monitor your sites
 
-Pro and Enterprise organizations can check their sites on a schedule: **Site health** in the left menu.
+Organizations on a paid plan or the trial can check their sites on a schedule: **Site health** in the left menu.
 
 - **Add** a site (a duplicate site address is refused), and **Check now** whenever you like.
-- Pro monitors up to **3** sites **weekly**; Enterprise up to **25** sites **daily**.
+- Up to **3** sites are monitored, **weekly**.
 - Your own published sites are monitored by themselves once they are live, as long as your plan has room. If you remove one of these monitors, it is not started again, unless you turn **Watch this site by itself** back on in the site's healing settings.
 - The page shows the average of both scores, how many sites need attention, and a chart of both scores over time for the selected site. Each site shows its two scores and whether they went up or down since the check before.
 - **History** keeps every run (ten per page) with its scores and counts; open any run to see its report, or download the history as a CSV file.

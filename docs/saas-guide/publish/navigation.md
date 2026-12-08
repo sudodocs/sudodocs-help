@@ -5,6 +5,8 @@ description: Edit the site's navigation with a preview, let sudodocs.json take o
 
 # Navigation and hidden files
 
+*In Public docs.*
+
 ## Edit the navigation
 
 the site's **Studio** > **Navigation** shows the site's sidebar next to a live preview. Drag a page or a section (use the grip at the left), or use the buttons to move it, rename it or take it out of the navigation. Pages you leave out are still published and reachable by link; the editor lists them so you can bring them back.

@@ -1,5 +1,7 @@
 # Configure Webhooks and Screenshot Settings for Docflows
 
+*In Public docs. For administrators.*
+
 > **Note:** The standalone **Technical Drift Audit** feature has been deprecated and superseded by the real-time **Docflows**.
 
 Docflows provides a proactive approach to preventing documentation drift. Instead of running periodic audits, the system automatically analyzes engineering pull requests (PRs) and Jira tickets as they happen, suggesting documentation changes directly to the writing team.
@@ -13,7 +15,7 @@ After connecting a repository or Jira instance in **Admin**, set up the correspo
 ### Step 1: Retrieve Webhook Credentials
 
 1. Open **Admin** in the left menu.
-2. On the **Repositories** tab, find the repository you want to connect.
+2. On **Admin > Connections**, find the repository you want to connect.
 3. Click **Manage** > **Webhook**.
 4. A dialog appears containing a unique **Payload URL** and a **Secret** for that specific integration. Keep this dialog open.
 
@@ -30,7 +32,7 @@ For each connected code repository, follow these steps in GitHub:
 7. Deselect **Pushes**, and select both **Pull requests** and **Issue comments** - the latter lets SudoDocs respond when someone comments `@sudodocs` on a PR to request a fix. You don't need **Pushes** to keep SudoDocs up to date: it checks every repository for new commits each hour (see [Keep in Sync](connect-repos.md#keep-in-sync)).
 8. Ensure **Active** is checked, and click **Add webhook**.
 
-Once configured, the system begins analyzing new and updated pull requests for that repository, and suggestions appear in **Docflows**. Every suggestion is generated through the same Information Architect / Technical Writer / Editor review pipeline as manually-created drafts, fully automated - see [Doc Team Roles](doc-team-roles.md) to customize what each role checks for.
+Once configured, the system begins analyzing new and updated pull requests for that repository, and suggestions appear in **Docflows**. Every suggestion is generated through the same Information Architect / Technical Writer / Editor review pipeline as manually-created drafts, fully automated - see [Roles](doc-team-roles.md) to customize what each role checks for.
 
 ### Step 3: Set up the Webhook in Jira
 
@@ -54,7 +56,7 @@ For code repositories, SudoDocs can sign in to your app and take screenshots for
 
 **1. Tell SudoDocs how to reach and sign in to your app**
 
-1. Go to **Admin > Repositories**.
+1. Go to **Admin > Connections**.
 2. Find the code repository and click **Manage** > **Screenshot settings**.
 3. *(Optional)* Enter a **Preview URL Pattern** if each pull request gets its own preview site (for example `https://pr-{pr_number}.preview.example.com`). Without one, SudoDocs uses the app address from step 2 below.
 4. Choose the **Access Method** - how SudoDocs signs in (see [Supported Access Methods](#supported-access-methods)).
@@ -115,14 +117,14 @@ Every screenshot follows your organization's [Screenshot Style](kb-config.md#scr
 3. **Checked after the shot**: AI writes the image's alt text and looks for anything personal still showing, such as names. Anything it finds is covered with a solid box, and the image is flagged **Check for personal data**.
 4. **Pointed out to match the text**: when the draft's steps name controls in bold - "Click **Refund**, then **Save changes**" - SudoDocs draws a box around each of them in the screenshot that follows (numbered 1, 2, … when the steps are a numbered list, per your [Screenshot Style](kb-config.md#screenshot-style)) and crops to that part of the page with some space around it. Writers can adjust or remove this with **Edit** in the review. This step uses no AI and no credits.
 
-The check costs 1 credit per screenshot. Pages skipped or not captured aren't charged.
+On Basic and the trial each screenshot uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only). Pages skipped or not captured aren't charged.
 
 ### When Your UI Changes
 
 When a screenshot from Docflows is pushed to your docs, SudoDocs remembers how it was made: the page, the controls it points at (by their names, not their positions), whether it was cropped or numbered, and the window it was taken in. When a later pull request makes that image out of date, SudoDocs re-takes it the same way:
 
-* **Same screen, things moved**: it finds the same controls in their new places, frames the screenshot like before, and has AI confirm it's still the same screen (1 credit). The review says **Re-shot the same way as before**, with what changed.
-* **The screen changed a lot** (the controls are gone, or it's a different screen): AI reads the docs text around the image and your page index and works out what the screenshot should show now - maybe another page - and points at the new controls (2 credits). The review says why, for example "Refunds moved into the Payments page".
+* **Same screen, things moved**: it finds the same controls in their new places, frames the screenshot like before, and has AI confirm it's still the same screen. The review says **Re-shot the same way as before**, with what changed.
+* **The screen changed a lot** (the controls are gone, or it's a different screen): AI reads the docs text around the image and your page index and works out what the screenshot should show now - maybe another page - and points at the new controls. The review says why, for example "Refunds moved into the Payments page".
 * **Not sure**: if the AI isn't confident, the screenshot is marked **Needs your eyes** and can't be pushed until a writer reviews it.
 
 SudoDocs never replaces a doc image without telling you. To see or forget what it remembers, go to **Admin > Knowledge Base > Screenshot style > Remembered screenshots**.
