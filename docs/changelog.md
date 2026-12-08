@@ -7,7 +7,7 @@ description: Product updates to SudoDocs in December 2026, newest release first.
 
 What's new in SudoDocs in **December 2026**, newest release first. SudoDocs updates for everyone at once, so there's nothing to install - except the CLI, which says how to upgrade. For earlier months, see [Past Changelogs](changelog-archive/index.md).
 
-## December DD, 2026 {#2026-12-dd}
+## December 8, 2026 {#2026-12-08}
 
 ### Team docs
 
