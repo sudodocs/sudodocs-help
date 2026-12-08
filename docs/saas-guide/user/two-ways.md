@@ -22,7 +22,7 @@ In Public docs there are two ways to start. Pick the one that matches where your
 
 ## Maintain your docs
 
-Connect your documentation repository as a **Documentation** repository (see [Connect repositories](../admin/connect-repos.md)), and your code repository as **Code**. Then:
+Connect your documentation repository as a **Docs** repository (see [Connections](../admin/connect-repos.md)), and your code repository as **Code**. Then:
 
 - **Keep pages current from code changes.** [Docflows](doc-drift.md) reads every merged pull request and Jira ticket and suggests the documentation changes, which you approve or send back.
 - **Write and fix pages yourself.** [Author mode](author-mode.md) edits Markdown, MDX, reStructuredText and AsciiDoc with a live preview in your site's skin, then opens a review pull request.
@@ -34,7 +34,7 @@ Connect your documentation repository as a **Documentation** repository (see [Co
 
 When you write documentation from scratch, SudoDocs leaves you with a normal documentation repository, and everything above applies to it:
 
-1. After you merge the pull request, **sync the documentation repository** (**Admin > Repositories > Sync now**). Docflows needs the sync to find the pages it should update.
+1. After you merge the pull request, **sync the documentation repository** (**Admin > Connections > Sync now**). Docflows needs the sync to find the pages it should update.
 2. Create the site from the same page where you merged the work. For an API run, the API file is added to **API Specs** for you.
 3. Turn on **Use the public-facing rules everywhere** in **Admin > Roles** so Docflows and the AI tools keep following the same rules as the first draft. See [Configure Roles](../admin/doc-team-roles.md#public-facing-documentation).
 4. Edit pages in Author mode whenever you like. If you run Start from code again for the same type, pages you edited are kept unless you choose to overwrite them.

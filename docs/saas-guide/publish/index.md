@@ -32,7 +32,7 @@ You do not need to migrate. Publish reads the repository you already have (see [
 
 ## Start here
 
-1. An administrator connects the repository (**Admin > Repositories**) and creates the site: [Create a site](create-a-site.md).
+1. An administrator connects the repository (**Admin > Connections**) and creates the site: [Create a site](create-a-site.md).
 2. Pick a skin in the [Studio](studio.md): [Skins and reader settings](design.md).
 3. Press **Publish**. The first build usually takes a minute or two.
 4. Check the site, then add a [custom domain](domains.md) if you want one.

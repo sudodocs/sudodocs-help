@@ -98,6 +98,22 @@ When you are ready, **Request review** (or **Open pull request**) saves everythi
 
 If another change touches a file you are editing, you see a notice. An administrator can turn editing off for a repository at any time; the editor becomes read-only with a banner.
 
+## Comments
+
+Comments from reviewers, from Self review and from the AI roles appear in the review panel, on the lines they are about. On each open comment:
+
+- **Reply** answers in the thread.
+- **Resolve** closes it as done.
+- **Defer** closes it without acting. It stays in the list, marked **Deferred**, so the decision is recorded.
+
+Reply, Resolve and Defer take effect at once. **Show resolved** lists the closed comments with their outcome. When the lines a comment is about change, it is marked **Outdated** and closes by itself.
+
+If you merge while comments are still open, SudoDocs asks first (**Merge with open comments?**). Merging defers them, recorded as deferred by you.
+
+## Keep up with the base branch
+
+When the base branch moves on while you work, click **Update from** *branch* to bring its newer commits into your change. It works before a pull request exists too. If the base branch and your change edited the same lines, a compare view opens: the base branch on the left, what will be saved on the right, with your text kept on the right. Check it, then save.
+
 ## From the command line
 
 Everything above is available as `sudodocs edit` commands: see [Author mode commands](../../cli-guide/user/edit.md).

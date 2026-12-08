@@ -11,13 +11,23 @@ Five tools share the same review experience, so what you learn once works everyw
 
 | Item | Where you comment |
 |---|---|
-| **Mermaid diagram** | On a part of the drawing. |
+| **Diagram** | On a part of the drawing. |
 | **Capture** | On a step or a place on it (Interactive), a place or box (Screenshot), a time (Video and Audio). |
 | **Release notes draft** | On the words you select in the rendered draft. |
 | **Docflows suggestion** | On a changed line, a whole file, or the whole suggestion. |
 | **API Readiness scan** | On a finding, a line of the spec, a file, or the whole scan. |
 
 Pages in [Author mode](author-mode.md) are reviewed on their pull request, with the same comment threads, @mentions and invitations.
+
+## Your reviews
+
+**Reviews** is a tab of **Triage** in the left menu. It has three views:
+
+- **Asked of me**: everything people asked you to review, across tools and Author changes.
+- **My requests**: every review you asked for, with where it stands.
+- **Done**: reviews that are finished.
+
+Filter any view by tool with the chips above the list. Reviewers, who only review, do not see **My requests**.
 
 ## Ask for a review
 

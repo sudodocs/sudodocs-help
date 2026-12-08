@@ -25,7 +25,7 @@ Not sure which? See [Write from scratch or maintain existing docs](user/two-ways
 
 Set up SudoDocs for your organization from **Admin** in the left menu.
 
-- [Connect repositories](admin/connect-repos.md) with **Connect with GitHub** or a token.
+- [Connections](admin/connect-repos.md) with **Connect GitHub** or a token.
 - [Configure the Knowledge Base](admin/kb-config.md) so every draft follows your style guide.
 - [Invite and manage users](admin/users.md), and set your organization's sign-in policy.
 - [See all admin tasks](admin/index.md)

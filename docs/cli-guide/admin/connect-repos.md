@@ -90,7 +90,7 @@ Sets when SudoDocs re-reads a repository (`on-change`, `schedule` every `--every
 
 API: `POST /api/v1/admin/integrations/<id>/keep-in-sync` with `sync_mode` (`on_change`, `schedule`, `manual`), `sync_frequency_hours` and `docs_branch` (`""` for the default branch). `GET /api/v1/admin/integrations` includes a `sync` summary for each repository; `GET /api/v1/admin/status` includes each repository's `sync` state.
 
-SudoDocs checks the token with GitHub before saving and prints its type, account, and expiry, plus a warning if access is missing - see [Add a Git Repository with a Token](../../saas-guide/admin/connect-repos.md#add-a-git-repository-with-a-token).
+SudoDocs checks the token with GitHub before saving and prints its type, account, and expiry, plus a warning if access is missing - see [Add a Git Repository with a Token](../../saas-guide/admin/connect-repos.md#add-a-github-token).
 
 The one-click **Connect with GitHub** flow needs a browser - use the dashboard for it.
 

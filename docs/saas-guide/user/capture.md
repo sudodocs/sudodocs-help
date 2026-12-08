@@ -101,7 +101,7 @@ Choose how it works for the whole capture with **Zoom on clicks** next to the em
 
 To change one step, use its **Zoom** setting: **Walkthrough setting**, **Zoom in on the hotspot**, or **Show the whole screen**. Steps without a hotspot always show the whole screen.
 
-The exported video zooms the same way. To override the setting on one embed, add `zoom=auto`, `zoom=always` or `zoom=off` to the embed URL, for example `/embed/capture/42?zoom=off`. From the CLI or API, see [Zoom on Clicks for a Capture](../../cli-guide/user/items.md#zoom-on-clicks-for-a-capture).
+The exported video zooms the same way. To override the setting on one embed, add `zoom=auto`, `zoom=always` or `zoom=off` to the embed URL, for example `/embed/capture/42?k=<key>&zoom=off`. From the CLI or API, see [Zoom on Clicks for a Capture](../../cli-guide/user/items.md#zoom-on-clicks-for-a-capture).
 
 ## Recording: Narrated Screen Recordings
 
@@ -175,10 +175,20 @@ A click inside an `<iframe>` embedded in the page you're capturing is handled ba
 Every capture, shareable the moment it finishes for every mode, gets the same **Copy embed code** button, producing:
 
 ```html
-<iframe src="https://<your-instance>/embed/capture/<id>" width="800" height="600" frameborder="0"></iframe>
+<iframe src="https://app.sudodocs.com/embed/capture/<id>?k=<key>" width="800" height="600" frameborder="0"></iframe>
 ```
 
-Paste this into any page that allows iframes. The embed itself needs no login - it's a public link scoped to that one capture, and renders the right player automatically (the interactive click-through player for Interactive mode, a plain video player for Recording, a plain image for Screenshot). Use **Preview embed** on the dashboard to see exactly what that snippet renders before copying it anywhere.
+Paste this into any page that allows iframes. The embed needs no sign-in, and renders the right player automatically (the interactive click-through player for Interactive mode, a plain video player for Recording, a plain image for Screenshot). Use **Preview embed** to see exactly what that snippet renders before copying it anywhere.
+
+The address carries a key (`k=`) that belongs to that one capture. Without the right key the embed does not open. Always copy the embed code from SudoDocs rather than typing the address.
+
+### Replace the embed link
+
+If an embed address was shared somewhere it should not be, click **Replace embed link** in the editor and confirm. SudoDocs makes a new key at once. Pages that already embed the capture stop showing it until you paste the new embed code, so copy it again and update those pages.
+
+### Captures in Team docs
+
+A capture in Team docs has no public address: it opens only for signed-in members of your organization. Inside a Team document it plays as an embed. See [Team docs](../team/index.md).
 
 ## AI Credit Costs
 

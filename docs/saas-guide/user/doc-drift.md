@@ -75,7 +75,7 @@ SudoDocs drafts suggestions from its own copy of your repositories. When your do
 
 If you wrote your documentation from scratch with [Start from code](start-from-code.md), Docflows takes over after the first draft:
 
-1. After you merge the pull request, click **Sync now** for the documentation repository on **Admin > Repositories**, so Docflows can find the pages SudoDocs wrote.
+1. After you merge the pull request, click **Sync now** for the documentation repository on **Admin > Connections**, so Docflows can find the pages SudoDocs wrote.
 2. Turn on **Use the public-facing rules everywhere** on **Admin > Roles**, so new suggestions follow the same rules as the first draft. See [Public-facing documentation](../admin/doc-team-roles.md#public-facing-documentation).
 
 See [Write from scratch or maintain existing docs](two-ways.md#using-both-together).

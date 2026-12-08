@@ -23,7 +23,7 @@ A spec is one root file. SudoDocs follows its `$ref`s to find every other file i
 1. Click **Add a spec**.
 2. Fill in:
     * **Name**: for example `Billing API`. Scans, release notes and pull requests use it.
-    * **Repository**: one from [Admin > Repositories](connect-repos.md), so SudoDocs uses its saved GitHub token or GitHub App access. **A public repository (enter its URL)** also works, but SudoDocs can't open pull requests there.
+    * **Repository**: one from [Admin > Connections](connect-repos.md), so SudoDocs uses its saved GitHub token or GitHub App access. **A public repository (enter its URL)** also works, but SudoDocs can't open pull requests there.
     * **Branch**: defaults to `main`. If the repository has no `main` branch, SudoDocs reads its default branch and says so in the scan log.
     * **Spec file (root)**: the path to the spec in the repository, for example `billing/openapi.yaml`. It must be a `.yaml`, `.yml` or `.json` file.
     * **This spec is** (with **A combined spec plus independent specs**): **An independent spec** or **The combined spec**.
@@ -48,7 +48,7 @@ A `$ref` can point outside the spec's repository - for example `../../common/err
 
 A spec can have several dependency locations, and several specs can use the same shared folder.
 
-`$ref`s written as GitHub links (`https://github.com/<owner>/<repo>/blob/<branch>/<path>`, or `raw.githubusercontent.com` links) are read too: through that repository's access if it's on your Repositories tab, otherwise only if it's public. SudoDocs never fetches other URLs; they're listed as references it couldn't follow.
+`$ref`s written as GitHub links (`https://github.com/<owner>/<repo>/blob/<branch>/<path>`, or `raw.githubusercontent.com` links) are read too: through that repository's access if it's on Admin > Connections, otherwise only if it's public. SudoDocs never fetches other URLs; they're listed as references it couldn't follow.
 
 Click **Check dependencies** (or **Check** on one spec) to read your specs again, for example after a teammate adds files. It's free.
 

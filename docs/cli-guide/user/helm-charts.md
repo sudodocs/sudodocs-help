@@ -22,7 +22,7 @@ sudodocs admin charts unpublish "Ledger chart"
 sudodocs admin charts remove "Ledger chart"
 ```
 
-`--repo` is the id of a repository connected under **Admin > Repositories**. Leave out `--path` for the top folder, and use `--no-validate` to keep a chart out of the checks. Run `sudodocs admin charts COMMAND --help` for each command's options. Publishing a chart rebuilds the sites that have the **Helm reference tab** turned on.
+`--repo` is the id of a repository connected under **Admin > Connections**. Leave out `--path` for the top folder, and use `--no-validate` to keep a chart out of the checks. Run `sudodocs admin charts COMMAND --help` for each command's options. Publishing a chart rebuilds the sites that have the **Helm reference tab** turned on.
 
 ## Check a chart and fix its descriptions
 

@@ -15,7 +15,7 @@ After connecting a repository or Jira instance in **Admin**, set up the correspo
 ### Step 1: Retrieve Webhook Credentials
 
 1. Open **Admin** in the left menu.
-2. On the **Repositories** tab, find the repository you want to connect.
+2. On **Admin > Connections**, find the repository you want to connect.
 3. Click **Manage** > **Webhook**.
 4. A dialog appears containing a unique **Payload URL** and a **Secret** for that specific integration. Keep this dialog open.
 
@@ -56,7 +56,7 @@ For code repositories, SudoDocs can sign in to your app and take screenshots for
 
 **1. Tell SudoDocs how to reach and sign in to your app**
 
-1. Go to **Admin > Repositories**.
+1. Go to **Admin > Connections**.
 2. Find the code repository and click **Manage** > **Screenshot settings**.
 3. *(Optional)* Enter a **Preview URL Pattern** if each pull request gets its own preview site (for example `https://pr-{pr_number}.preview.example.com`). Without one, SudoDocs uses the app address from step 2 below.
 4. Choose the **Access Method** - how SudoDocs signs in (see [Supported Access Methods](#supported-access-methods)).

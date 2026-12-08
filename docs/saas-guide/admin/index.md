@@ -4,7 +4,7 @@
 
 How a System Administrator sets up Public docs: the repositories, the knowledge base, the roles and the rules for published sites. The Admin pages appear in the left menu in this order.
 
-* [Connections](connect-repos.md): Connect GitHub repositories (with **Connect with GitHub** or a token) and public websites, and sync them.
+* [Connections](connect-repos.md): Connect GitHub repositories (with **Connect GitHub** or a token) and public websites, and sync them.
 * [Knowledge Base](kb-config.md): Configure the knowledge base and style guide SudoDocs writes to.
 * [Roles](doc-team-roles.md): Customize what the Information Architect, Technical Writer and Editor each prioritize and check for, with sample instructions.
 * [Site rules](publish-admin.md): What Writers may change on published sites, and the publishing policy.

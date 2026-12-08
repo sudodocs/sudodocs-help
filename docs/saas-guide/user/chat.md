@@ -6,7 +6,7 @@ The Doc Assistant is your global Retrieval-Augmented Generation (RAG) workspace.
 
 ## Chat History
 
-Your chats are listed under **Chat History** on the left. Only you can see your chats. You can rename, tag (release and writer) or delete each one - see [Tag work with a release and a writer](releases.md#tag-work-with-a-release-and-a-writer).
+Your chats are listed under **Chat History** on the left. A chat is saved as soon as you send its first message, so nothing is lost if you leave the page. Only you can see your chats. You can rename, tag (release and writer) or delete each one - see [Tag work with a release and a writer](releases.md#tag-work-with-a-release-and-a-writer).
 
 ## Chat Modes
 
@@ -28,6 +28,8 @@ You can upload context files directly into the chat interface for the AI to anal
 
 * **Text Documents**: PDF, TXT, MD.
 * **Visuals & Media**: JPG, PNG, MP4, MP3.
+
+**Scanned pages and pictures are read first.** SudoDocs reads the text of a scanned PDF page or a picture with its own text recognition (OCR) before the AI sees it, and the AI works from that text. If your AI model reads pictures, it also gets the picture itself, for layout and diagrams. If your model does not read pictures, it gets only the text that was read, and the reply says the picture itself was not seen. A page that was poorly read is marked so. Video and audio need a model that reads them.
 
 ## Output Formatting
 

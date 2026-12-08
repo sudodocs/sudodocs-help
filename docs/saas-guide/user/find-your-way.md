@@ -39,6 +39,10 @@ Small numbers next to an item (for example the Docflows waiting for you) show wh
 - The **bell** shows a dot when reviews are waiting for you.
 - Your **name** opens the user menu: your email and organization, your credits, [Profile and security](profile-security.md), **Admin** for administrators, and **Sign out**.
 
+## Dates and times
+
+Every date and time in SudoDocs is shown in your own time zone, the one your browser uses.
+
 ## Where do I land after signing in?
 
 System Administrators land on **Admin**, Walkthrough Auditors on **Capture**, Reviewers on **Reviews**, and everyone else on **Home**.

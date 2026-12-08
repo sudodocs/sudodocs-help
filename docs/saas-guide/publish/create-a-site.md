@@ -11,7 +11,7 @@ Creating a site is an administrator task. Open **Publish** in the left menu: it 
 
 ## Before you start
 
-- Connect the GitHub repository that holds your docs under **Admin > Repositories** (see [Connect repositories](../admin/connect-repos.md)). If none is connected, the form tells you to connect one first.
+- Connect the GitHub repository that holds your docs under **Admin > Connections** (see [Connections](../admin/connect-repos.md)). If none is connected, the form tells you to connect one first.
 - Know where the docs live. SudoDocs finds the folder from your docs tool's settings (Docusaurus, MkDocs, Sphinx, Mintlify, GitBook, mdBook, Antora) or a `docs` folder. You can set it by hand with **Content folder** (under **More options**).
 
 ## Create it
@@ -29,6 +29,8 @@ Click **Create site**, then **Publish**.
 ## Builds
 
 Every publish is a **build**. The site's **Overview** and the **History** drawer (**Builds**) list them with their result, the pages found and any warnings. A build that finds a problem that blocks publishing is held: you see why, and you can publish anyway when you decide it is fine.
+
+A build that stops without finishing, for example when a build server restarts, does not block the next build: press **Publish** again.
 
 **Auto-publish** (a site setting under **Settings**) publishes when the branch changes. Without it, a Writer presses **Publish**.
 

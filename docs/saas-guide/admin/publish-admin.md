@@ -17,7 +17,7 @@ Turn on **Writers may manage site settings** to give Writers the same controls. 
 
 ## What Writers may edit
 
-- **Per repository.** In **Admin > Repositories**, **Writers may edit this repository** is on by default. Turn it off for any repository (including code repositories) to block writes and starting changes there; reading, building and publishing still work.
+- **Per repository.** In **Admin > Connections**, **Writers may edit this repository** is on by default. Turn it off for any repository (including code repositories) to block writes and starting changes there; reading, building and publishing still work.
 - **CSS, scripts and configuration.** Writers edit pages, images, snippets and the files that give the docs their structure. **Writers may edit site CSS/JS and docs-tool config** (off by default) lets them edit stylesheets, scripts and build settings too. Package and CI files stay locked either way.
 - A Writer who hits a lock can **Request access**: every administrator gets an email (at most once an hour per item).
 
@@ -41,7 +41,7 @@ Email is the default notice. You can also send review events to **Slack** and **
 
 - **Events:** a review is asked for, a new comment, an @mention, a verdict. A comment that tags people is sent once, as a mention. New-comment messages are limited to one per review every ten minutes.
 - **What a message says:** who did what, the kind of item, its **title** and a link. It never carries comment text. Anyone in the Slack channel, or watching the Jira issue, sees the title.
-- **Slack:** one message to the channel you choose; you can choose a different channel for individual tools. The SudoDocs Slack app must be in the channel and have the **chat:write** permission (you may need to re-authorize the app once and save the new token under **Admin > Services**). The card shows the exact fix when Slack refuses. **Send a test message** tries every channel.
+- **Slack:** one message to the channel you choose; you can choose a different channel for individual tools. The SudoDocs Slack app must be in the channel and have the **chat:write** permission (you may need to re-authorize the app once and save the new token under **Admin > Connections**). The card shows the exact fix when Slack refuses. **Send a test message** tries every channel.
 - **Jira:** one comment on the issue a Docflow was created from. Only Docflows that started from a Jira issue have one; other items send nothing to Jira. The Jira account needs permission to comment.
 - Each channel shows the result of its **last attempt**.
 
