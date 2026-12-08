@@ -5,7 +5,9 @@ description: Serve your docs on your own domain, such as docs.company.com.
 
 # Custom domains
 
-Pro and Enterprise sites can be served on your own domain. In **Publish** > your site > **Settings**, under **Custom domain**:
+*In Public docs.*
+
+Sites on the trial or a paid plan can be served on your own domain. In **Publish** > your site > **Settings**, under **Custom domain**:
 
 1. Enter the domain (for example `docs.company.com`) and press **Add**.
 2. Create the DNS record SudoDocs shows you at your domain provider.
@@ -14,6 +16,6 @@ Pro and Enterprise sites can be served on your own domain. In **Publish** > your
 
 HTTPS is automatic. If you remove a domain, the site stays on its `sudodocs.app` address.
 
-Pro includes 3 custom domains and Enterprise 25. Basic sites use their `sudodocs.app` address.
+An organization can connect up to 3 custom domains. Basic sites use their `sudodocs.app` address.
 
 The CLI manages the same thing: [`sudodocs publish domain`](../../cli-guide/user/publish.md#custom-domains).

@@ -1,6 +1,6 @@
-# Doc Team Roles
+# Roles
 
-CLI equivalent of [Admin Tasks → Doc Team Roles](../../saas-guide/admin/doc-team-roles.md). Admin-only, same as the Roles page.
+CLI equivalent of [Admin Tasks → Roles](../../saas-guide/admin/doc-team-roles.md). Admin-only, same as the Roles page.
 
 ## Show Current Instructions
 

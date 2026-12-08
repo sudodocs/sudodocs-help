@@ -5,6 +5,8 @@ description: Turn a documentation repository into a hosted docs site with search
 
 # Publish your docs
 
+*In Public docs.*
+
 **Publish** turns the documentation in your GitHub repository into a fast, searchable docs site at an address like `your-docs.sudodocs.app`, or on your own domain. You keep your docs where they are; SudoDocs builds the site, keeps it up to date, and gives your team a place to write, check and review changes before they go live.
 
 You do not need to migrate. Publish reads the repository you already have (see [Supported docs tools](supported-tools.md)).
@@ -37,4 +39,4 @@ You do not need to migrate. Publish reads the repository you already have (see [
 
 ## Plans
 
-Publish is part of every plan, with different limits. See [Plans](../admin/plans.md#publish).
+Publish is part of every plan that includes Public docs (Basic, the trial, Public and Professional), with different limits. See [Plans](../admin/plans.md).

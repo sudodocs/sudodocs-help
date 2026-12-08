@@ -5,6 +5,8 @@ description: Who may change site settings, which repositories Writers may edit, 
 
 # Publishing policy
 
+*In Public docs. For administrators.*
+
 Administrators decide what Writers may do with sites and pages. These controls are on **Admin > Site rules**: a page of cards with switches, each card with its own **Save**. The **History** button opens the change log, and **Connections** lists the repositories, API specs, single sign-on and users that sites depend on. Settings for a single site are in **Publish**.
 
 ## Who can change site settings

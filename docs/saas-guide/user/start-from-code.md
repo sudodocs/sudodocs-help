@@ -5,6 +5,8 @@ description: Generate public documentation from a code repository, one type at a
 
 # Write docs from scratch with Start from code
 
+*In Public docs.*
+
 **Start from code** reads a code repository and drafts public documentation for it. It is for the product that has code and no documentation yet. You choose what to write one **type** at a time. The drafts then open in [Author mode](author-mode.md), where you review, edit and invite reviewers like any other change, and open **one pull request**. Nothing is published until a person merges it.
 
 > **This is a first draft.** SudoDocs writes only from facts it finds in your code, and it checks every page, but it cannot prove that a description of behavior is right. Read each page before you merge.
@@ -13,7 +15,7 @@ description: Generate public documentation from a code repository, one type at a
 
 - A **code repository** connected as **Source code**. See [Connect repositories](../admin/connect-repos.md). It does not need to be synced: Start from code reads it by itself.
 - A new, **empty documentation repository** connected as **Documentation**. You can choose it later, when you click **Draft**; you do not need it to read the code or to plan. Keep the documentation in its own repository: SudoDocs never writes into your code repository. An empty repository has nothing to sync, so it shows no **Sync now** button.
-- A plan with Publish, and AI credits. SudoDocs shows the credit cost before it starts each step.
+- A plan with Public docs. On Basic and the trial, enough [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only); SudoDocs shows the cost before it starts each step.
 - Write access for the SudoDocs GitHub App on the documentation repository.
 
 If you connected the code repository before it had the permissions to read and write code and pull requests, remove it and connect it again so SudoDocs can read it.
@@ -111,7 +113,7 @@ When you edit a page yourself, the automatic checks run again and no credits are
 
 ## Diagrams
 
-A page marked **Include a diagram** gets one [Mermaid diagram](diagram-gen.md) under **How it works**, drawn from the page's purpose and its sources. Choose the diagram type for the page, or leave it on **Automatic**.
+A page marked **Include a diagram** gets one [Mermaid diagram](diagrams.md) under **How it works**, drawn from the page's purpose and its sources. Choose the diagram type for the page, or leave it on **Automatic**.
 
 | You want to show | Choose |
 |---|---|
@@ -170,7 +172,7 @@ For changes after the first draft, use [Docflows](doc-drift.md), which updates t
 
 ## Credits
 
-Planning uses credits once for each type. Drafting uses credits for each page: one step for the Writer and one for the Editor, and more if a page is rewritten or has a diagram. The page shows an estimate, such as "about 30 credits, up to 48 if pages are rewritten", before you start. Redrafting a page shows its cost first. Credits for a step that fails are returned. If your credit limit is reached, the remaining pages show **Failed** and **Draft again** retries them later.
+Planning uses credits once for each type. Drafting uses credits for each page: one step for the Writer and one for the Editor, and more if a page is rewritten or has a diagram. The page shows an estimate before you start. Redrafting a page shows its cost first. Credits for a step that fails are returned. If your credit limit is reached, the remaining pages show **Failed** and **Draft again** retries them later.
 
 ## Limits
 
@@ -184,6 +186,6 @@ Planning uses credits once for each type. Drafting uses credits for each page: o
 ## See also
 
 - [Write from scratch or maintain existing docs](two-ways.md)
-- [Configure Doc Team Roles](../admin/doc-team-roles.md): skill files and the public-facing rules.
+- [Configure Roles](../admin/doc-team-roles.md): skill files and the public-facing rules.
 - [Author mode](author-mode.md): edit, review and publish the pages.
 - [Publish your docs](../publish/index.md)

@@ -1,5 +1,7 @@
 # Manage Users and Roles
 
+*Both modes. For administrators.*
+
 Manage team access and role-based permissions for your SudoDocs organization.
 
 ## User Roles
@@ -69,10 +71,10 @@ Save the policy.
 
 ## Expand Seat Limits
 
-If your organization requires additional writers on a Pro, Annual or Enterprise plan, you can purchase seat add-ons dynamically. Enterprise includes 25 seats and can add more, up to 100 in total.
+Each paid plan includes a number of seats and can add more, up to 100 in total. Basic has one seat and cannot add seats. See [Plan and billing](plans.md#add-seats).
 
 1. Open **Admin > Users**.
-2. Under **Team seats and credits**, click **Add seat**, choose how many, and continue.
+2. Under **Team seats and credits**, click **Add seats**, choose how many, and continue.
 3. Complete the checkout process via Paddle to immediately increase your user limit.
 
 ## Cancel a Pending Invitation
@@ -94,6 +96,6 @@ To revoke access, remove the user from your organization directly - no need to c
 
 The user keeps their SudoDocs account (so re-inviting the same email later works normally) but immediately loses access to your organization - including in any browser where they're signed in, and any API keys they'd generated. You can't remove yourself this way - sign out instead, or have another administrator remove you.
 
-If Enterprise SSO is enabled for your domain, also remove the user from your identity provider to prevent them from being re-provisioned automatically the next time they sign in.
+If single sign-on is enabled for your domain, also remove the user from your identity provider to prevent them from being re-provisioned automatically the next time they sign in.
 
 See [CLI Tasks → Users](../../cli-guide/admin/users.md) for the command-line equivalent of every action on this page.

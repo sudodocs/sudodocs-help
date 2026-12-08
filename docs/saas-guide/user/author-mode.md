@@ -5,6 +5,8 @@ description: Write and edit your documentation pages in SudoDocs, with a live pr
 
 # Author mode
 
+*In Public docs.*
+
 **Author** (left menu) is where you write and edit the pages of your docs. Everything you do happens on a **work branch** of your repository: every save is a commit, review happens on a pull request, and publishing merges it. Your published site does not change until then.
 
 You need the **Writer** or **System Administrator** role. [Reviewers](reviews.md) see the changes they are asked to review, read-only.
@@ -80,8 +82,8 @@ The **Tools** tab lists what applies to the file you have open. Anything that co
 
 | Tool | What it does |
 |---|---|
-| **AI assist** | Rewrites a selection or the page (2 credits per 5,000 characters) and shows before and after. |
-| **Mermaid diagram** | Creates or picks a [diagram](diagram-gen.md) from your library and inserts it. |
+| **AI assist** | Rewrites a selection or the page and shows before and after. |
+| **Mermaid diagram** | Creates or picks a [diagram](diagrams.md) from your library and inserts it. |
 | **Doc Assistant** | Chat about your code and docs, in the context of the open page. |
 | **Converter** | Converts pasted text into the page's format. |
 | **Draft from a ticket or pull request** | Fetches a Jira ticket or a GitHub pull request and drafts the changes it needs into the affected files; you pick the files. It shows any existing Docflow for the same ticket and lets you edit it here. |

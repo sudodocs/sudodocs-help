@@ -1,18 +1,20 @@
 # Organization
 
+*Both modes. For administrators.*
+
 **Admin > Organization** lets System Administrators manage the organization's subscription and API keys, and delete the organization. It used to be called **Account**.
 
 > **Note**: Your own name, password, and two-factor settings aren't here - they're on [Profile and security](../user/profile-security.md), in the menu under your initials.
 
 ## Subscription Management
 
-This section provides a real-time overview of your current billing status (e.g., `ACTIVE`, `TRIALING`, `CANCELLED`). For what each plan includes, see [Plans & Billing](plans.md).
+This section provides a real-time overview of your current billing status (e.g., `ACTIVE`, `TRIALING`, `CANCELLED`). To change or cancel the plan, see [Plan and billing](plans.md).
 
 * **Cancel Subscription**: If you are on a paid plan, you can initiate a cancellation from this menu.
 
-> **Note**: Canceling your subscription does not immediately lock your account. You will retain full access to your Pro or Enterprise features until the end of your current billing period. Once the period expires, your workspace will be downgraded, and premium features will be locked.
+> **Note**: Canceling your subscription does not immediately lock your account. You keep your plan until the end of the billing period. Then the organization moves to Basic and features above the Basic limits stop. See [Plan and billing](plans.md#when-a-plan-ends).
 
-Pro runs on SudoDocs' platform Gemini key. Enterprise can instead bring its own key - for text generation, embeddings & search, or both independently - for data trust and residency: see [Provider](llm-provider.md) for setup and how the transition from the platform key works.
+Basic and the trial run on SudoDocs' AI with credits. A paid plan runs on your own AI provider: see [AI provider](llm-provider.md).
 
 > **Not available via CLI**: Cancelling a subscription and deleting an organization are both deliberately dashboard-only actions, given the blast radius of either one being scriptable.
 

@@ -54,7 +54,7 @@ SudoDocs automatically looks for an `/llms.txt` file or a `sitemap.xml` to disco
 sudodocs sync --integration-id 42
 ```
 
-This is the exact same action as clicking **Sync** on the Repositories tab. The command blocks until the sync completes or fails, then prints what it read and what it cost, for example `Synced 7 changed files (1 credit).` - see [What a Sync Costs](../../saas-guide/admin/connect-repos.md#what-a-sync-costs).
+This is the exact same action as clicking **Sync** on the Repositories tab. The command blocks until the sync completes or fails, then prints what it read and what it cost, for example `Synced 7 changed files (1 credit).` - see [What a Sync Costs](../../saas-guide/admin/connect-repos.md).
 
 Find `--integration-id` via `sudodocs admin integrations list`.
 

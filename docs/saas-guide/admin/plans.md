@@ -1,89 +1,82 @@
-# Plans & Billing
+---
+title: Plan and billing
+description: Start a trial, choose or change a plan, add seats, cancel, and what happens to Team docs when a plan ends. AI credits on Basic and the trial.
+---
 
-SudoDocs has three plans - Free (Basic), Pro, and Enterprise - with Pro and Enterprise available monthly or annually. This page covers what each plan includes. For current prices, see the [pricing table on sudodocs.com](https://sudodocs.com/#pricing), which is the single authoritative source for plan prices.
+# Plan and billing
 
-## What Each Plan Includes
+*Both modes. For administrators.*
 
-| | Free (Basic) | Pro | Enterprise |
-|---|---|---|---|
-| **Seats** | 1 (admin only) | 2, expandable with seat add-ons | 25, expandable with seat add-ons (up to 100) |
-| **AI credits** | 100 / month | 1,000 / month (Pro Annual: 12,000 / year) | Unlimited with your own LLM key; 3,000 / month until one is configured |
-| **Capture recording length** | 5 minutes | 10 minutes | 30 minutes |
-| **LLM provider** | Platform Gemini key | Platform Gemini key | Platform Gemini key, or [bring your own key](llm-provider.md) |
-| **Single Sign-On (SSO)** | - | - | ✅ |
-| **CLI & Headless API** | - | - | ✅ |
-| **Add-ons (seats, credit packs)** | - | ✅ | ✅ (credit packs only until you connect your own LLM key) |
+This page covers the tasks: starting, changing and ending a plan. What each plan includes and what it costs is on the [pricing page on sudodocs.com](https://sudodocs.com/#pricing).
 
-Every plan, including Free, includes the core documentation tools: Author mode, Changelog, Docflows (automated doc PRs), the OAS Validator & Fixer, the Universal Doc Converter, Chat with Docs, Git, Code, Jira, Slack and web source sync, and [SudoDocs Capture](../user/capture.md).
+## The plans in short
 
-## Publish
-
-[Publish](../publish/index.md) is part of every plan, with these limits. Prices are on [sudodocs.com](https://sudodocs.com/#pricing).
-
-| | Basic | Pro | Enterprise |
-|---|---|---|---|
-| Sites | 1 | 3 | 25 |
-| Skins and starter templates | Manual (Product manual) | All seven | All seven |
-| Colours, fonts and corners | Accent colours | All | All |
-| Custom domains | - | 3 | 25 |
-| Pull request previews | - | Yes | Yes |
-| Versions of a site | 1 | 5 | No limit |
-| Languages | 1 | 3 | No limit |
-| API specs in the reference | 1 | 10 | No limit |
-| Helm charts in the reference | 1 | 10 | No limit |
-| Analytics history | 7 days | 90 days | 395 days, with CSV |
-| Your own Plausible or Google Analytics | - | Yes | Yes |
-| [Ask AI](../publish/ask-ai.md) | - | Yes (up to 300 answers a day) | Yes (up to 2,000 a day), with instructions |
-| Hide the "Published with SudoDocs" badge | - | Yes | Yes |
-| [Protected docs](../publish/protected-docs.md) | - | Password and access keys | Password, single sign-on, your own login page, folder rules |
-| [SAML](sso-saml-scim.md) and SCIM | - | - | Yes |
-| [Site health](../publish/site-health.md) monitoring | - | 3 sites, weekly | 25 sites, daily |
-| Publishing your docs tool's own build | - | - | Yes |
-| Outside reviewers (per organization) | 3 | 25 | No limit |
-
-The public docs health check is free for everyone.
-
-## What AI Actions Cost
-
-Each AI action uses credits. A failed action gives its credits back.
-
-| Action | Credits |
+| Plan | What it is for |
 |---|---|
-| [Doc Assistant](../user/chat.md) question (Discuss) | 2 (3 with an attached image or video) |
-| Doc Assistant draft (Author, Rewrite, Release Note - written, then checked by SudoDocs' Editor) | 5 (6 with an attachment) |
-| [Author mode](../user/author-mode.md): draft from a ticket or pull request | 20 |
-| [Docflows](../user/doc-drift.md) suggestion from a pull request or Jira ticket | 20 |
-| Request changes on a Docflows suggestion, or mentioning SudoDocs on a docs pull request | 8 |
-| Sync Latest Code | 5, or 8 when the Editor reviews an update |
-| [Changelog](../user/release-composer.md) draft / adding new items to it | 10 / 5 |
-| [Universal Converter](../user/converter.md) reference page | 5 per 25,000 characters of the spec or values file (at least 5) |
-| [API Readiness](../user/api-readiness.md) AI fix | 5 per 15,000 characters of the spec (at least 5) |
-| API Readiness content audit | 3 |
-| Repository sync | Free when nothing changed, 1 per 10 changed files, up to 20 - see [What a Sync Costs](connect-repos.md#what-a-sync-costs) |
+| **Basic** | Free and permanent. One seat. Uses SudoDocs' AI through monthly credits. |
+| **Public** | [Public docs](../publish/index.md): publish docs sites, Author mode, API specs and the Converter. |
+| **Team** | [Team docs](../team/index.md): engineering documents checked against your code, with Triage and releases. |
+| **Professional** | Everything in Public and Team. |
 
-The Converter and the AI fix are priced by size because the AI reads the whole file and writes output that grows with it - a typical 60,000-character spec costs 15 to convert and 20 to fix. [Capture](../user/capture.md#ai-credit-costs) and screenshots have their own costs, listed on their pages.
+Every paid plan comes monthly or yearly, includes a number of seats, and can add more. Every paid plan uses your organization's [own AI provider](llm-provider.md) and includes single sign-on, SAML, SCIM, audit export, the CLI and the API.
 
-## Free Trial and the Basic Tier
+An on-premises installation has no plans or billing: its licence sets the seats and the modes. See the Deployment Guide.
 
-Every new organization starts with a 14-day trial with no credit card required. After 14 days, the organization moves automatically to the permanent free Basic tier - it doesn't expire and nothing is deleted. Basic keeps the same feature set but is limited to a single admin seat, so inviting writers requires upgrading to Pro.
+## The free trial
 
-SSO, BYOK and the CLI are Enterprise-only and aren't included in the trial.
+A new organization starts a **14-day trial** with no card. The trial shows the paid features, with two seats and SudoDocs' AI through credits. Single sign-on is not in the trial.
 
-## Annual Billing
+One trial is given per company email domain. If someone from your company already used it, a new organization starts on Basic instead, and the sign-up page says so.
 
-Pro and Enterprise can both be billed annually instead of monthly, at a discount equivalent to two months free. Pro Annual gives the same seats and features as Pro, with AI credits granted as a 12,000-credit yearly bucket instead of 1,000 per month.
+When the trial ends, the organization moves to **Basic** by itself. Nothing is deleted. Team docs becomes [read-only](#when-a-plan-ends) until you choose a plan with Team docs.
 
-## Add-ons
+## Choose a plan
 
-Organizations on Pro, Pro Annual or Enterprise can buy add-ons from **Admin > Organization**:
+1. Click **Upgrade** at the top of any page, or **Choose a plan** on a locked item. Locked items carry a **Paid plan** tag.
+2. Pick **Monthly** or **Yearly**.
+3. Click **Choose** on the plan you want. You go to the secure payment page; payments are handled by Paddle.
 
-* **Seats**: one additional user seat per add-on, billed monthly. See [Users](users.md#expand-seat-limits).
-* **Credit packs**: additional AI credits every month, billed monthly. The size of a pack is shown when you buy it.
+Receipts, invoices and payment notices come from Paddle by email.
 
-The Free tier can't buy add-ons - upgrade to Pro first. On Enterprise, seats can be added beyond the included 25, up to 100 in total; for more, contact us. Credit packs add to Enterprise's 3,000 monthly credits until you [connect your own LLM key](llm-provider.md) - after that, credits are unlimited and credit packs aren't offered.
+## Change the plan or the billing period
 
-## Upgrade, Downgrade or Cancel
+1. Open **Admin > Organization**.
+2. Click **Change plan**.
+3. Choose **Monthly** or **Yearly**, then **Switch to** the plan you want.
 
-Upgrade from the **Upgrade** prompt in the app, or from the [pricing table](https://sudodocs.com/#pricing). Payments are processed by Paddle, so receipts, invoices and payment notices come from Paddle by email.
+The change takes effect at once. Paddle charges or credits the difference. Extra seats you bought move to the new billing period with the plan; if one cannot move, the page says so and you can press the switch again without being charged twice.
 
-To cancel, see [Settings → Subscription Management](settings.md#subscription-management). You keep your paid features until the end of the current billing period. Refunds are covered by the [Refund Policy](https://sudodocs.com/refund).
+## Add seats
+
+Each paid plan includes seats. Reviewers comment and approve and need no seat.
+
+1. Open **Admin > Users**.
+2. On **Team seats and credits**, click **Add seats**.
+3. Choose how many and confirm.
+
+Seats bought on a yearly plan are billed yearly. See [Users](users.md#expand-seat-limits).
+
+## Cancel
+
+1. Open **Admin > Organization**.
+2. Click **Cancel subscription** and confirm.
+
+You keep the plan until the end of the billing period. Then the organization moves to Basic and features above the Basic limits stop. Refunds follow the [Refund Policy](https://sudodocs.com/refund). Cancelling is only possible in the app, not from the CLI.
+
+If a payment fails, the plan shows **Past due** and keeps working while Paddle retries.
+
+## When a plan ends
+
+- **Public docs**: published sites stay online. Sites beyond the Basic limit (the newest ones) stop rebuilding, and settings above the Basic limits stop applying at the next build. A protected site stays protected until you turn protection off.
+- **Team docs**: becomes **read-only**. Everyone can still open, search and read every document, and an administrator can **Export Team docs** from the notice at the top of the page. Choose a plan with Team docs to edit again.
+
+## AI credits (Basic and the trial only)
+
+Basic and the trial use SudoDocs' AI. Each AI action uses credits from the organization's allowance: Basic gets 100 credits a month, the trial 100 for its 14 days. Free checks (links, rules, validation) use no credits.
+
+- A tool that uses credits shows the cost before it runs.
+- A step that fails gives its credits back.
+- Your credits are in the user menu, and on **Admin > Overview** and **Admin > Users**.
+- When credits run out, AI actions stop until the next month; everything else keeps working.
+
+Paid plans have no credits: AI runs on your own provider, which bills you directly.

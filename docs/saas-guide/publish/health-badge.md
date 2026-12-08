@@ -5,6 +5,8 @@ description: Show the SudoDocs score badge on your site when both health scores 
 
 # SudoDocs score badge
 
+*In Public docs.*
+
 A site that scores **80 or more on both** [Site health](site-health.md) scores can show the **SudoDocs score** badge. The badge shows the two scores, **Human** and **AI**, and links to a page that says whose badge it is and when it was checked.
 
 ## Earn it

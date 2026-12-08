@@ -5,6 +5,8 @@ description: Find broken links, missing descriptions, API problems and drift bet
 
 # Validate
 
+*In Public docs.*
+
 **Publish** > your site > **Overview**, under **Validate**, checks a site's repository and branch against rules before you publish, with a plain explanation and a fix for each finding. A finding that **blocks publishing** holds the build (an email goes to the owner of builds started by a push); everything else is advice.
 
 Findings are grouped as **Blocks publishing**, **Should fix** and **Optional**, with a short rule code on each. Four sub-tabs show counts and open on what needs attention: **Docs**, **API**, **Consistency** and **Fixes**. You can download the report as a log or JSON.
@@ -26,7 +28,7 @@ Compares specs with each other, within the same docs version, and against your o
 For many findings SudoDocs prepares a change:
 
 - **Deterministic fixes** (a title, a link or anchor, an operation id, a tag style, shared `info` copied when specs agree).
-- **AI proposals** (a description or summary), checked against the spec before they are offered. A proposal costs 1 credit and is only charged when it is valid.
+- **AI proposals** (a description or summary), checked against the spec before they are offered. On Basic and the trial a proposal uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only), and only when it is valid.
 
 Nothing is changed until you choose: **Open pull request** opens one pull request per repository.
 

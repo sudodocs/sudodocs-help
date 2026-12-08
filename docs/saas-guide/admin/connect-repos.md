@@ -1,5 +1,7 @@
 # Ingest Repositories
 
+*In Public docs. For administrators.*
+
 SudoDocs ingests content from your repositories to power its AI features. You can connect Documentation repositories (for auditing and chat) and Source Code repositories (for technical drift detection).
 
 Open **Admin > Repositories**. Each repository is a row with its type, its sync state, **Used by** (the sites built from it), a **Writers may edit** switch, a **Sync now** button and **Manage**. **Manage** opens a dialog with the repository's sync, access, webhook, token and screenshot settings, and a confirmed **Remove**.
@@ -31,7 +33,7 @@ If you can't install the GitHub App, add a repository with a token:
 4.  In **Git URL (HTTPS)**, enter the HTTPS clone URL (e.g., `https://github.com/org/repo.git`).
 5.  Under **Authentication**, select one of the following:
     * **GitHub token**: Paste a token. SudoDocs recognizes its type as you paste - see the table below.
-    * **Own GitHub App (Enterprise)**: Enter your own app's **App ID**, **Installation ID** and **Private key (PEM)**.
+    * **Own GitHub App**: Enter your own app's **App ID**, **Installation ID** and **Private key (PEM)**.
 6.  Click **Verify** to check the token against the repository before saving. The result shows the GitHub account it belongs to and any missing access.
 7.  Click **Connect a repository** to save it.
 
@@ -143,16 +145,7 @@ Writers see a notice on **Docflows** and the **Release Dashboard** when a docume
 
 ### What a Sync Costs
 
-A sync only reads what changed since the last one:
-
-| What changed | AI credits |
-|---|---|
-| Nothing (already up to date) | Free |
-| Some files | 1 credit for every 10 changed files (1-10 files: 1 credit, 11-20: 2 credits, and so on), up to 20 |
-| A first sync, a change of branch, or a very large change (more than 200 files) | 20 |
-| A website | 20 |
-
-Removed files are free. The sync's result says what it read and what it cost, for example **Synced 7 changed files (1 credit)**.
+A sync only reads what changed since the last one. A sync with nothing new is free. On Basic and the trial, a sync uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only) in proportion to the files it reads, with a cap; a first sync, a change of branch and a website read everything. The sync's result says what it read and what it cost.
 
 ### Docs Branch
 
@@ -162,7 +155,7 @@ By default SudoDocs works with a documentation repository's default branch on Gi
 * Docflows' [Check against your docs](../user/doc-drift.md#which-version-of-your-docs-is-checked),
 * and every pull request it opens - Docflows, Author mode, release notes and API Readiness pull requests to this repository.
 
-Leave it blank to go back to the default branch. After you change the branch, the next sync reads the whole repository (20 credits).
+Leave it blank to go back to the default branch. After you change the branch, the next sync reads the whole repository.
 
 ## Remove a Repository
 

@@ -1,6 +1,8 @@
 # Connect Services
 
-Connect external tools to fetch data and push notifications. Open **Admin > Services**: **Connected** lists what you have connected (each with **Manage**), and **Available to connect** offers Jira, Slack and the SudoDocs GitHub App. Services are part of the Pro plan.
+*In Public docs. For administrators.*
+
+Connect external tools to fetch data and push notifications. Open **Admin > Services**: **Connected** lists what you have connected (each with **Manage**), and **Available to connect** offers Jira, Slack and the SudoDocs GitHub App.
 
 ## Connect Jira
 

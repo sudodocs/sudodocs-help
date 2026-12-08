@@ -50,7 +50,7 @@ What's new in SudoDocs in **November 2026**, newest release first. SudoDocs upda
 
 ### Diagrams and Capture
 
-- **A library of Mermaid diagrams.** Generate, edit visually, version and insert diagrams into pages. See [Mermaid diagrams](saas-guide/user/diagram-gen.md).
+- **A library of Mermaid diagrams.** Generate, edit visually, version and insert diagrams into pages. See [Mermaid diagrams](saas-guide/user/diagrams.md).
 - **A new Capture library and editor.** Browse captures as cards, edit Interactive, Screenshot, Recording and the new Audio captures in one editor, cut and trim recordings, and restore deleted steps. See [Capture](saas-guide/user/capture.md#the-library-and-the-editor).
 
 ### Release notes
@@ -73,7 +73,7 @@ What's new in SudoDocs in **November 2026**, newest release first. SudoDocs upda
 - **A redesigned Docflows page and a Triage page.** Filter the suggestions, review a diff with its files beside it, and decide many suggestions at once. See [Manage Docflows](saas-guide/user/doc-drift.md).
 - **One API Specs page.** The registry, the checks and their results are together, and Helm charts have their own view. See [API specs](saas-guide/admin/api-specs.md).
 - Author a Feature is retired: its drafts are kept, and its work moves to [Author mode](saas-guide/user/author-mode.md).
-- The Diagram Generator is now the [Mermaid diagrams](saas-guide/user/diagram-gen.md) library.
+- The Diagram Generator is now the [Mermaid diagrams](saas-guide/user/diagrams.md) library.
 - The Release Dashboard is now second in the left pane, with **Overview**, **Board** and **Releases** tabs, a **History** drawer and a **New release** button. See [Dashboards](saas-guide/user/dashboards.md).
 
 ### Write docs from scratch

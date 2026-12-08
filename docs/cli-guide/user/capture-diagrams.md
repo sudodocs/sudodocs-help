@@ -37,4 +37,4 @@ sudodocs diagram rm 8                                  # kept 7 days
 sudodocs diagram undelete 8
 ```
 
-Insert a library diagram into a page from [Author mode](../../saas-guide/user/author-mode.md), or with `sudodocs edit diagrams`. See [Mermaid diagrams](../../saas-guide/user/diagram-gen.md).
+Insert a library diagram into a page from [Author mode](../../saas-guide/user/author-mode.md), or with `sudodocs edit diagrams`. See [Mermaid diagrams](../../saas-guide/user/diagrams.md).

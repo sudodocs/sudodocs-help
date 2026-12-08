@@ -5,6 +5,8 @@ description: Everything you can do in the SudoDocs web app, split by who's doing
 
 # SudoDocs Guides
 
+*Both modes.*
+
 Everything you can do in the SudoDocs web app at [app.sudodocs.com](https://app.sudodocs.com), split by who's doing it.
 
 ## Get started
@@ -49,4 +51,4 @@ Draft, review, and ship documentation from **Home** and the left menu: see [Find
 
 ## Automating with the CLI?
 
-On an Enterprise plan, every admin task and most user tasks can also run from a terminal or CI/CD pipeline. See [CLI & API](../cli-guide/getting-started.md).
+On a paid plan, every admin task and most user tasks can also run from a terminal or CI/CD pipeline. See [CLI & API](../cli-guide/getting-started.md).

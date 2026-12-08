@@ -5,7 +5,9 @@ description: Sign in to SudoDocs with SAML 2.0, and create and remove users auto
 
 # SAML and SCIM
 
-This guide is for the administrator of an **Enterprise** organization. SAML is an alternative to [OpenID Connect](sso-setup.md) for signing in to SudoDocs; SCIM creates and removes users automatically. To protect your documentation with single sign-on, see [Protected docs](../publish/protected-docs.md).
+*Both modes.*
+
+This guide is for the administrator of an organization on a paid plan. SAML is an alternative to [OpenID Connect](sso-setup.md) for signing in to SudoDocs; SCIM creates and removes users automatically. To protect your documentation with single sign-on, see [Protected docs](../publish/protected-docs.md).
 
 ## SAML 2.0
 

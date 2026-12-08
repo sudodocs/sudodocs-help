@@ -5,13 +5,15 @@ description: Put a password, single sign-on or your own login page in front of a
 
 # Protected docs
 
+*In Public docs.*
+
 Keep a site, or part of one, private. Open **Publish**, choose the site, then **Settings > Access > Protect this site**. (If your organization lets Writers manage site settings, Writers see it too.) Choose **how readers get in**:
 
 | Method | Plans | Good for |
 |---|---|---|
-| **A password** | Pro and Enterprise | A few outside readers who share one password. |
-| **Single sign-on** (your identity provider) | Enterprise | Employees, and partner domains you choose, signing in with their company login. |
-| **Your own login page** | Enterprise | Readers who already sign in to your product or customer portal. |
+| **A password** | Trial and paid plans | A few outside readers who share one password. |
+| **Single sign-on** (your identity provider) | Paid plans | Employees, and partner domains you choose, signing in with their company login. |
+| **Your own login page** | Paid plans | Readers who already sign in to your product or customer portal. |
 
 > **Signing in to read documentation never signs anyone in to SudoDocs.** A reader gets no account, no seat and no access to the app, whichever method you choose.
 

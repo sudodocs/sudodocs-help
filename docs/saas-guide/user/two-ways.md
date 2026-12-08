@@ -1,11 +1,13 @@
 ---
 title: Write from scratch or maintain existing docs
-description: SudoDocs works in two modes. Write documentation from your code when you have none, or keep an existing documentation repository up to date.
+description: In Public docs, start one of two ways. Write documentation from your code when you have none, or keep an existing documentation repository up to date.
 ---
 
 # Write from scratch or maintain existing docs
 
-SudoDocs works in two modes. Pick the one that matches where your documentation is today. You can use both: write the first version from your code, then keep it current with the same tools your team already uses.
+*In Public docs.*
+
+In Public docs there are two ways to start. Pick the one that matches where your documentation is today. You can use both: write the first version from your code, then keep it current with the same tools your team already uses.
 
 | | **Write docs from scratch** | **Maintain an existing docs repository** |
 |---|---|---|
@@ -34,5 +36,5 @@ When you write documentation from scratch, SudoDocs leaves you with a normal doc
 
 1. After you merge the pull request, **sync the documentation repository** (**Admin > Repositories > Sync now**). Docflows needs the sync to find the pages it should update.
 2. Create the site from the same page where you merged the work. For an API run, the API file is added to **API Specs** for you.
-3. Turn on **Use the public-facing rules everywhere** in **Admin > Roles** so Docflows and the AI tools keep following the same rules as the first draft. See [Configure Doc Team Roles](../admin/doc-team-roles.md#public-facing-documentation).
+3. Turn on **Use the public-facing rules everywhere** in **Admin > Roles** so Docflows and the AI tools keep following the same rules as the first draft. See [Configure Roles](../admin/doc-team-roles.md#public-facing-documentation).
 4. Edit pages in Author mode whenever you like. If you run Start from code again for the same type, pages you edited are kept unless you choose to overwrite them.

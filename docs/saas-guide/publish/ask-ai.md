@@ -5,9 +5,11 @@ description: Let readers ask questions in your docs and get answers from your ow
 
 # Ask AI
 
+*In Public docs.*
+
 **Ask AI** adds an **Ask AI** button next to Search on your site. A reader types a question and gets a short answer written **only from your pages**, with links to the pages it used. If the pages do not contain the answer, the reader is told so and shown search results instead: it never guesses.
 
-Ask AI is available on Pro and Enterprise and is **off by default** for each site.
+Ask AI is available on the trial and the paid plans (up to 300 answers a day for each organization) and is **off by default** for each site.
 
 ## Turn it on
 
@@ -17,11 +19,10 @@ Ask AI is available on Pro and Enterprise and is **off by default** for each sit
 |---|---|
 | **Let readers ask questions in the docs** | Turns the button on. The site is updated as soon as you save. |
 | **Answers per month** | A cap for this site (default 300). When it is reached readers see search results instead. |
-| **Instructions** | Enterprise only: tone and topics ("answer briefly; point to the pricing page for pricing"). They sit under SudoDocs's own rules and cannot relax them. |
 
 ## Credits
 
-Each **answered** question uses **1 AI credit** from your organization. A question the docs cannot answer is free. If your organization is out of credits, or a cap is reached, readers get search results and no error. Administrators get an email when the site reaches 80% and 100% of its monthly cap. An Enterprise organization using its own AI provider is not charged credits.
+On a paid plan, answers run on your own [AI provider](../admin/llm-provider.md). On the trial, each **answered** question uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only); a question the docs cannot answer is free. If credits run out, or a cap is reached, readers get search results and no error. Administrators get an email when the site reaches 80% and 100% of its monthly cap.
 
 ## What readers see
 

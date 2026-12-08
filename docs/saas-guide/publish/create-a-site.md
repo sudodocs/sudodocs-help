@@ -5,6 +5,8 @@ description: Connect a repository, create a docs site, publish it, preview pull 
 
 # Create a site
 
+*In Public docs.*
+
 Creating a site is an administrator task. Open **Publish** in the left menu: it shows your sites as cards (with status, pages and warnings), your plan, and **Create a site**.
 
 ## Before you start
@@ -38,11 +40,11 @@ New settings that change what is built (the repository, branch, folders, the API
 
 ## Previews of pull requests
 
-With previews on (Pro and Enterprise), every pull request gets a preview site at its own address, marked as not for search engines, and the pull request gets a status and a comment with the link. Pull requests from forks need an approval first (**Approve** in **History > Previews**). Closing the pull request removes the preview.
+With previews on (trial and paid plans), every pull request gets a preview site at its own address, marked as not for search engines, and the pull request gets a status and a comment with the link. Pull requests from forks need an approval first (**Approve** in **History > Previews**). Closing the pull request removes the preview.
 
 ## Your own build
 
-On Enterprise you can publish your docs tool's own build output as it is (**Build mode: your own build**), for sites that depend on custom plugins. Most sites should keep **SudoDocs renders it**, which gives you every feature on these pages. If your own build fails, SudoDocs publishes its own rendering of the site instead, so the site still goes live; open the latest build in **History** to see which one you got. Pages written as React code are covered in [Supported docs tools](supported-tools.md#pages-built-by-your-own-react-code).
+Publishing your docs tool's own build output as it is is not in the current plans. Where it is offered, you can publish that output as it is (**Build mode: your own build**), for sites that depend on custom plugins. Most sites should keep **SudoDocs renders it**, which gives you every feature on these pages. If your own build fails, SudoDocs publishes its own rendering of the site instead, so the site still goes live; open the latest build in **History** to see which one you got. Pages written as React code are covered in [Supported docs tools](supported-tools.md#pages-built-by-your-own-react-code).
 
 ## Things that are not published
 
