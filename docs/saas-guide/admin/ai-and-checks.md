@@ -97,7 +97,7 @@ A chat with one AI agent can write a page. What it cannot do alone is hold its o
 * **Secrets stay out.** Files with keys or passwords are not shown to a model, and output that holds one is dropped.
 * **Changes are small and reviewable.** The AI may change one paragraph or one comment line, not a whole file. It never approves, merges or publishes.
 * **Checks keep running.** Checking documents against code is repeated when the code changes, with no AI cost and without anyone remembering to ask. A pull request can be held until a document that contradicts it is fixed.
-* **Every AI result says how it was made.** A converter page or API Readiness fix written with AI shows the model, the date and the version of the checks that ran on it. The model's answers on review steps are asked for in a repeatable way where the provider allows it, but an AI answer is never taken as fixed: that is why the checks above run in code.
+* **Every AI result says how it was made.** A converter page or API Readiness fix written with AI shows the model, the date and the version of the checks that ran on it. An AI answer can differ from one run to the next, which is why the checks above run in code and not in the model.
 * **Your boundaries hold.** Your organization's data is separate from every other organization's. Jobs re-check who may run them. Your own key is used, and your content goes only to the provider you chose.
 * **Most of the product needs no AI.** Publishing, validation, health scoring, API comparison, access, billing and integrations give the same answer every time.
 
