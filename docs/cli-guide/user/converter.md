@@ -6,7 +6,7 @@ sidebar_label: "Universal Converter"
 
 *Both modes.*
 
-CLI equivalent of [User Tasks → Universal Doc Converter](../../saas-guide/user/converter.md#generate-ai-reference-docs) - specifically the **API spec to docs** tool. Not admin-only - available to any doc-team member, matching the underlying dashboard page. The plain format-to-format converter (Markdown ↔ RST ↔ AsciiDoc ↔ HTML ↔ Word) has no CLI equivalent yet.
+CLI equivalent of [User Tasks → Universal Doc Converter](../../saas-guide/user/converter.md#build-a-reference-page-from-a-spec) - specifically the **API spec to docs** tool. Not admin-only - available to any doc-team member, matching the underlying dashboard page. The plain format-to-format converter (Markdown ↔ RST ↔ AsciiDoc ↔ HTML ↔ Word) has no CLI equivalent yet.
 
 ## Convert a Spec to Docs
 
@@ -22,8 +22,9 @@ sudodocs convert values.yaml --type helm --target sphinx -o docs/config-referenc
 | `-t`, `--type` | Yes | Source spec type: `openapi` or `helm`. |
 | `--target` | No | Output format: `docusaurus` (Markdown), `sphinx` (reStructuredText), or the raw formats `md` / `rst` / `adoc`. Defaults to `docusaurus`. |
 | `-o`, `--output` | No | Local file path to write the result to. Defaults to the input filename with the target's extension. |
+| `--ai` | No | Also have the AI write an introduction and the descriptions the file lacks. Each sentence is checked against your file. Uses AI credits on Basic and the trial. Without it the page is built from the file with no AI. |
 
-Applies the same anti-hallucination rules as the web tool - it only extracts parameters explicitly present in your file (see [Generate AI Reference Docs](../../saas-guide/user/converter.md#generate-ai-reference-docs)). The generated document is also saved to your SudoDocs workspace (visible in **AI Generated Specs** history) - the command prints a link to it alongside the local file path. SudoDocs' Editor checks the page against your file first (see [Generate AI Reference Docs](../../saas-guide/user/converter.md#generate-ai-reference-docs)); if it still has open issues, the command says so in yellow, with what they are. `sudodocs items list conversions` and `items list api-scans` (and the API's `GET /items/<tool>`) include an `editor` field with the verdict.
+The page is built from your file by code, with no AI and no credits (see [Build a Reference Page from a Spec](../../saas-guide/user/converter.md#build-a-reference-page-from-a-spec)). The generated document is also saved to your SudoDocs workspace (visible in **AI Generated Specs** history) - the command prints a link to it alongside the local file path. A final check compares the page with your file; if it finds details the file does not support, the command says so in yellow, with what they are. With `--ai` it also reports how many sentences the AI wrote. `sudodocs items list conversions` and `items list api-scans` (and the API's `GET /items/<tool>`) include an `editor` field with the verdict.
 
 ## Other Automatable Dashboard Tools
 
@@ -35,7 +36,7 @@ Applies the same anti-hallucination rules as the web tool - it only extracts par
 
 | Endpoint | Method | Purpose |
 |---|---|---|
-| `/convert` | POST | `{"source_type", "content", "target_format"}` → `202 {"job_id"}`. Wrapped by `sudodocs convert`. |
+| `/convert` | POST | `{"source_type", "content", "target_format", "ai_slots"}` → `202 {"job_id"}`. `ai_slots` is optional and false by default. Wrapped by `sudodocs convert`. |
 | `/oas/validate` | POST | See above. Not yet wrapped by the CLI. |
 | `/diagram/generate` | POST | See above. Not yet wrapped by the CLI. |
 | `/jobs/{job_id}` | GET | Poll the status of a job returned by any of the above. |

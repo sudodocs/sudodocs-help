@@ -42,6 +42,7 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 | Diagram visual builder, library and rendering | Your edits and the diagram engine. |
 | Slack, Jira and GitHub connections, pull request sync | The services' own events. |
 | Universal Converter: converting between Markdown, reStructuredText, AsciiDoc, HTML and Word | A standard document converter (Pandoc). The same input gives the same output. Nothing is saved. |
+| Universal Converter: reference page from an OpenAPI or Helm file | The page is computed from the file: operations, parameters, fields, responses and defaults are read, not written. A final check compares the page with the file. |
 | Team docs: checking a document against code | Names, routes, settings and files the document mentions are looked up in the code. Each gets a verdict with the file and line. |
 | Team docs: drift and pull request status | The same lookups, run again when the code or repository changes. A pull request gets a status; "Can't tell" never fails it. |
 | Team docs: requirement tracing and the Impact view | The ids and names written in documents and code. |
@@ -65,7 +66,7 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 | Home page, Draft with AI | Writes the words of the hero, headings and steps. | Layout, pages and links come from your site and cannot be invented. Each text is checked for length, markup, addresses and numbers that are not on your site. One that fails keeps your wording. |
 | Validate and Site health: AI fixes | Writes one short sentence for a missing description. | It sees only the flagged text. The sentence is kept only if every number and name in it is already in the source, the length fits and it has no markup. The fix is a pull request you open. |
 | Helm chart descriptions | Writes a comment for values that have none. | The same source check as above. Only comment lines are added, never a value, key or type. |
-| Universal Converter: reference page from an OpenAPI or Helm file | Writes the page from the file. A second AI pass, the Editor, reviews it. | Code then checks the page against the file. Every `METHOD /path` and every path in code format must be in the spec. Every name in code format must appear in the file. Every Helm parameter in a table must be a key of the values file, with the default the file has. Anything unsupported goes back to the Writer once. What is still unsupported is listed on the page, and the page does not count as approved. Prose in the model's own words is not checked. |
+| Universal Converter: optional introductions and missing descriptions | Writes one sentence for the page, each group and each item with no description in the file. Off by default. | Each sentence may only use names and numbers from that part of the file, with a length limit and no markup. A sentence that fails is dropped and the plain text stays. Every sentence is listed beside the page. |
 
 ## AI-led features
 
@@ -83,7 +84,7 @@ Search uses embeddings from your own provider to rank pages. It finds text; it d
 
 ## Counts
 
-* **22 of 40** feature areas need no AI.
+* **23 of 41** feature areas need no AI.
 * **11** use AI with checks in code.
 * **7** are AI-led.
 
