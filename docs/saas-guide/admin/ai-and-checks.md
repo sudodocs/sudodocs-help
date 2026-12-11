@@ -17,7 +17,7 @@ Not every SudoDocs feature uses AI, and where AI is used, it is not left on its 
 | **AI with checks in code** | A model writes or judges something, but the result is kept only if rules written in ordinary code pass. A claim with no evidence, a sentence with an invented name or number, or text that holds a secret is dropped or marked "Can't tell". The model is not asked to mark its own work. |
 | **AI-led** | A model writes the result. Code decides who may run it, what goes in, what it costs and that nothing is applied without you. Whether the content is right is judged by a second AI pass, by you, or both. |
 
-No feature relies on a model alone with nothing around it. The AI-led group has the fewest guards, and each row says what they are.
+If an AI review step cannot read its own answer, the work is shown as "not reviewed", never as approved. No feature relies on a model alone with nothing around it. The AI-led group has the fewest guards, and each row says what they are.
 
 ## Which AI runs
 
