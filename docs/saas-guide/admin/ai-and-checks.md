@@ -60,33 +60,34 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 | Team docs: Suggest an update and Add to document | Rewrites the paragraph of a failing statement, or adds a short passage. | Only the paragraph in question or the added passage can change. No headings, links or HTML are added. Nothing holding a secret goes in or comes out. A person reads it in the document's change. |
 | Team docs: drafting | Writes documents from the code and your notes. | Every file is scanned for secrets before the model sees it, and a draft line holding one is removed. Nothing you wrote is replaced. The AI never approves. You can run a verification on the result. |
 | Start from code | Writes pages from a repository that has none. | Fact, name, number and exposure checks run in code before the Editor and before at most one rewrite. What a person must look at is listed per page. |
-| Docflows: drafts and edits | Writes and edits pages from a code change; the Editor reviews. | Changes are made as targeted edits. Past entries of a version-history page are restored if the model changes them. Names in code format that appear nowhere in the sources are flagged for the Editor. The Editor's approval comes from its blocking comments, not from the model saying "approved". |
+| Docflows: drafts and edits | Writes and edits pages from a code change; the Editor reviews. | Changes are made as targeted edits. Past entries of a version-history page are restored if the model changes them. Names in code format that appear nowhere in the sources are flagged for the Editor. The Editor's approval comes from its blocking comments, not from the model saying "approved". A name in a draft that appears nowhere in the change, your notes or the code is a blocking comment made by code, so the draft is not approved. If the Editor's answer cannot be read, the draft is shown as not reviewed. |
 | Cross-references for new pages | Chooses the words that should link to another page. | The words must be on the page, outside headings, code and existing links. The target must be another page in the set. You apply each link. |
 | Ask AI on a published site | Answers a reader's question. | The answer comes only from the site's own pages. With no matching page the model is not called and nothing is charged. The links shown come from the site's page list, not from the model. If the pages do not answer, it says so. |
 | Home page, Draft with AI | Writes the words of the hero, headings and steps. | Layout, pages and links come from your site and cannot be invented. Each text is checked for length, markup, addresses and numbers that are not on your site. One that fails keeps your wording. |
 | Validate and Site health: AI fixes | Writes one short sentence for a missing description. | It sees only the flagged text. The sentence is kept only if every number and name in it is already in the source, the length fits and it has no markup. The fix is a pull request you open. |
 | Helm chart descriptions | Writes a comment for values that have none. | The same source check as above. Only comment lines are added, never a value, key or type. |
 | Universal Converter: optional introductions and missing descriptions | Writes one sentence for the page, each group and each item with no description in the file. Off by default. | Each sentence may only use names and numbers from that part of the file, with a length limit and no markup. A sentence that fails is dropped and the plain text stays. Every sentence is listed beside the page. |
+| Author mode: AI assist on a selection | Rewrites, tightens or fixes a selection. | Code compares the result with the original: code blocks, front matter, link targets, backticked code, components and directives must be unchanged, or the rewrite is sent back once and then not offered. New numbers, new names and a big change in length are shown as a warning. Nothing is applied until you accept it. |
+| Self review | Reviews pages through the lenses you tick. | A free deterministic check runs first. The AI result is comments, never approval. A suggested rewrite that breaks a code block, link or component is not offered; the comment stays. Nothing is sent to GitHub. |
+| Doc Assistant: questions about your docs | Answers from your knowledge base and docs. | The answer must come with quotes copied from the passages found. Code looks each quote up word for word; a quote that is not there is left out, and an answer with no verified quote is replaced by "I could not find this in your docs". |
+| Diagram generation from text or an image | Draws a diagram. | Mermaid's own parser reads the result. A syntax error is sent back once; a diagram that still fails is shown with a warning and costs no credits. You edit it in the visual builder. |
+| Smart screenshots and walkthrough captions | Writes captions and finds personal data that patterns cannot. | Code reads the words on the screenshot first and marks emails, keys, card and phone numbers. A quoted label in a caption stays only if it is on the screen. Personal data is replaced with demo values before the shot. |
+| API Readiness: AI fix | Rewrites the parts of a spec that the linter flagged. | The fixed file must keep every key, value and reference of the original; only wording and missing operation ids may change, or the fix is thrown away after one retry. The fixed spec is linted again and the before and after counts are shown. |
 
 ## AI-led features
 
 | Feature | What the AI does | What surrounds it |
 |---|---|---|
-| Doc Assistant and chat with your docs | Answers from your knowledge base and docs. | Search finds the passages; access follows the organization; the answer itself is not verified. |
-| Author mode: AI assist on a selection, and converting a page renamed into another markup | Rewrites, tightens or fixes a selection, or rewrites a page in the markup of its new name. | Offered as a suggestion. Nothing is applied until you accept it. |
-| Self review | Reviews pages through the lenses you tick. | A free deterministic check runs first. The AI result is comments, never approval, and nothing is sent to GitHub. |
+| Doc Assistant: drafting and rewriting | Writes pages from your request and your docs. | The Editor reviews the draft and open issues are listed. The content is not verified against a source. |
 | @Editor, @Writer and @IA in reviews | Answers on what a comment points at. | Only people who can edit can call a role. The comment is treated as data. The AI never approves or applies anything, and its answer is labelled as AI. |
-| Diagram generation from text or an image | Draws a diagram. | You edit it in the visual builder. In Team docs, names in a diagram can be checked against the code. |
-| Smart screenshots and walkthrough captions | Writes alt text, captions and flags personal data. | Personal data is replaced with demo values before the shot. The AI check comes after. |
-| API Readiness: AI fix | Rewrites the parts of a spec that the linter flagged. | The problems come from the linter. You review the fix before it goes anywhere. |
 
 Search uses embeddings from your own provider to rank pages. It finds text; it does not write any.
 
 ## Counts
 
-* **23 of 41** feature areas need no AI.
-* **11** use AI with checks in code.
-* **7** are AI-led.
+* **23 of 42** feature areas need no AI.
+* **17** use AI with checks in code.
+* **2** are AI-led (Doc Assistant drafting, and the review roles).
 
 ## Why this is more than a chat with an AI
 
@@ -96,6 +97,7 @@ A chat with one AI agent can write a page. What it cannot do alone is hold its o
 * **Secrets stay out.** Files with keys or passwords are not shown to a model, and output that holds one is dropped.
 * **Changes are small and reviewable.** The AI may change one paragraph or one comment line, not a whole file. It never approves, merges or publishes.
 * **Checks keep running.** Checking documents against code is repeated when the code changes, with no AI cost and without anyone remembering to ask. A pull request can be held until a document that contradicts it is fixed.
+* **Every AI result says how it was made.** A converter page or API Readiness fix written with AI shows the model, the date and the version of the checks that ran on it. The model's answers on review steps are asked for in a repeatable way where the provider allows it, but an AI answer is never taken as fixed: that is why the checks above run in code.
 * **Your boundaries hold.** Your organization's data is separate from every other organization's. Jobs re-check who may run them. Your own key is used, and your content goes only to the provider you chose.
 * **Most of the product needs no AI.** Publishing, validation, health scoring, API comparison, access, billing and integrations give the same answer every time.
 
