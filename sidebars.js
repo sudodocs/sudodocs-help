@@ -18,6 +18,7 @@ const sidebars = {
         'saas-guide/admin/overview',
         'saas-guide/admin/users',
         'saas-guide/admin/llm-provider',
+        'saas-guide/admin/ai-and-checks',
         'saas-guide/admin/sso-setup',
         'saas-guide/admin/sso-saml-scim',
         'saas-guide/admin/settings',
