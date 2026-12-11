@@ -41,6 +41,7 @@ No feature relies on a model alone with nothing around it. The AI-led group has 
 | Capture: recording, screenshot editor, redaction, text reading from images | Your clicks and a local text reader. |
 | Diagram visual builder, library and rendering | Your edits and the diagram engine. |
 | Slack, Jira and GitHub connections, pull request sync | The services' own events. |
+| Universal Converter: converting between Markdown, reStructuredText, AsciiDoc, HTML and Word | A standard document converter (Pandoc). The same input gives the same output. Nothing is saved. |
 | Team docs: checking a document against code | Names, routes, settings and files the document mentions are looked up in the code. Each gets a verdict with the file and line. |
 | Team docs: drift and pull request status | The same lookups, run again when the code or repository changes. A pull request gets a status; "Can't tell" never fails it. |
 | Team docs: requirement tracing and the Impact view | The ids and names written in documents and code. |
@@ -64,14 +65,14 @@ No feature relies on a model alone with nothing around it. The AI-led group has 
 | Home page, Draft with AI | Writes the words of the hero, headings and steps. | Layout, pages and links come from your site and cannot be invented. Each text is checked for length, markup, addresses and numbers that are not on your site. One that fails keeps your wording. |
 | Validate and Site health: AI fixes | Writes one short sentence for a missing description. | It sees only the flagged text. The sentence is kept only if every number and name in it is already in the source, the length fits and it has no markup. The fix is a pull request you open. |
 | Helm chart descriptions | Writes a comment for values that have none. | The same source check as above. Only comment lines are added, never a value, key or type. |
+| Universal Converter: reference page from an OpenAPI or Helm file | Writes the page from the file. A second AI pass, the Editor, reviews it. | Code then checks the page against the file. Every `METHOD /path` and every path in code format must be in the spec. Every name in code format must appear in the file. Every Helm parameter in a table must be a key of the values file, with the default the file has. Anything unsupported goes back to the Writer once. What is still unsupported is listed on the page, and the page does not count as approved. Prose in the model's own words is not checked. |
 
 ## AI-led features
 
 | Feature | What the AI does | What surrounds it |
 |---|---|---|
 | Doc Assistant and chat with your docs | Answers from your knowledge base and docs. | Search finds the passages; access follows the organization; the answer itself is not verified. |
-| Universal Converter | Turns an OpenAPI file or Helm values file into a reference page. | The prompt allows only what is in the file. A second AI pass, the Editor, reviews the page against the file, and the Writer makes one revision. Open issues are shown on the page. Content is not checked in code. A secret in a Team docs source stops the run. |
-| Author mode: AI assist on a selection | Rewrites, tightens or fixes a selection. | Offered as a suggestion. Nothing is applied until you accept it. |
+| Author mode: AI assist on a selection, and converting a page renamed into another markup | Rewrites, tightens or fixes a selection, or rewrites a page in the markup of its new name. | Offered as a suggestion. Nothing is applied until you accept it. |
 | Self review | Reviews pages through the lenses you tick. | A free deterministic check runs first. The AI result is comments, never approval, and nothing is sent to GitHub. |
 | @Editor, @Writer and @IA in reviews | Answers on what a comment points at. | Only people who can edit can call a role. The comment is treated as data. The AI never approves or applies anything, and its answer is labelled as AI. |
 | Diagram generation from text or an image | Draws a diagram. | You edit it in the visual builder. In Team docs, names in a diagram can be checked against the code. |
@@ -82,9 +83,9 @@ Search uses embeddings from your own provider to rank pages. It finds text; it d
 
 ## Counts
 
-* **21 of 39** feature areas need no AI.
-* **10** use AI with checks in code.
-* **8** are AI-led.
+* **22 of 40** feature areas need no AI.
+* **11** use AI with checks in code.
+* **7** are AI-led.
 
 ## Why this is more than a chat with an AI
 
