@@ -31,6 +31,8 @@ A drafted document opens with the lines to check. A person's edit is never repla
 
 **Start from code** in Team Author opens the same planner.
 
+To see how the suggestions are chosen and what drafting does, read [How planning documents from code works](how-planning-works.md).
+
 ## Find documents already in a repository
 
 **Find documents** adds the documents a Team documents repository already holds to the library, without changing the repository. A file is found when its front matter names a known document type, for example `type: hld`. Other files are skipped, and the result says which and why.
