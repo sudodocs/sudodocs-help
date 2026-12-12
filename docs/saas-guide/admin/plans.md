@@ -72,7 +72,7 @@ If a payment fails, the plan shows **Past due** and keeps working while Paddle r
 
 ## AI credits (Basic and the trial only)
 
-Basic and the trial use SudoDocs' AI. Each AI action uses credits from the organization's allowance: Basic gets 100 credits a month, the trial 100 for its 14 days. Free checks (links, rules, validation) use no credits.
+Basic and the trial use SudoDocs' AI. Each AI action uses credits from the organization's allowance: Basic gets 250 credits a month, the trial 250 for its 14 days. Free checks (links, rules, validation) use no credits.
 
 - A tool that uses credits shows the cost before it runs.
 - A step that fails gives its credits back.
