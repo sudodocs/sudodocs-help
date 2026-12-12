@@ -125,6 +125,7 @@ const sidebars = {
           items: [
             'saas-guide/team/user/documents',
             'saas-guide/team/user/new-documents',
+            'saas-guide/team/user/how-planning-works',
             'saas-guide/team/user/writing',
             'saas-guide/team/user/verify',
             'saas-guide/team/user/drift-and-triage',
