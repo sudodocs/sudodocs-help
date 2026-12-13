@@ -39,7 +39,7 @@ const GUIDES = [
   {to: '/docs/saas-guide/overview', icon: 'book', title: 'Guides',
    text: 'Set up and use SudoDocs in the web app: repositories, style guide, users and every writing tool.'},
   {to: '/docs/cli-guide/getting-started', icon: 'terminal', title: 'CLI & API',
-   text: 'Automate SudoDocs from a terminal or CI/CD pipeline with the sudodocs CLI and Headless API. Enterprise plan.'},
+   text: 'Automate SudoDocs from a terminal or CI/CD pipeline with the sudodocs CLI and Headless API.'},
 ];
 
 const TASKS = [
