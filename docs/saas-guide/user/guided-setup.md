@@ -11,7 +11,7 @@ Guided setup asks a few questions, then starts your first build. Administrators 
 
 ## When it opens
 
-- **Administrators of a new organization:** the first time you open **Home**, while nothing is connected and no site exists. New administrators start on **Admin** after signing up, so click **Home**, or open **Tools > Guided setup**.
+- **Administrators of a new organization:** it opens when you sign in, while nothing is connected and no site exists. You can also open it from **Tools > Guided setup**.
 - **Writers:** the first time you open **Home**, until you finish or skip it.
 - **Any time later:** **Tools > Guided setup**.
 
@@ -55,7 +55,7 @@ If you enter your website at **Destination**, SudoDocs reads it and dresses the 
 ## Start building
 
 - **Public docs:** SudoDocs reads your code and opens the [build page](start-from-code.md#follow-the-build).
-- **Team docs:** it opens [Plan documents](../team/user/new-documents.md#plan-documents-from-code) with your choices, ready for **Draft documents**. Documents planned from code are a high-level design and module designs. Add runbooks or decision records there with **Add page**.
+- **Team docs:** it opens [Plan documents](../team/user/new-documents.md#plan-documents-from-code) with your choices, ready for **Draft documents**. The plan holds the document types you ticked. From code, that is a high-level design, module designs, and one runbook or decision record for each of those you ticked. Add more with **Add page**.
 - **Both:** the Public docs build starts, and the Team plan is waiting when you switch to Team docs.
 
 Each **Start building** starts a new reading of your code.

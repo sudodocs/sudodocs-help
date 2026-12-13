@@ -26,7 +26,7 @@ The **AI provider** page (**Admin > AI provider**) has two independent settings 
 3. **Base URL**: (Custom only) Enter the full base URL of your OpenAI-compatible endpoint.
 4. Enter the **Model Name** exactly as your provider identifies it (e.g. `claude-opus-5`, `gpt-5`, `deepseek-chat`). SudoDocs does not restrict this to a fixed list, since model names change frequently - use whatever your provider currently supports.
 5. Paste your **API Key**.
-6. Click **Save Configuration**.
+6. Click **Test and save**.
 
 ## Embeddings & Search
 
@@ -35,13 +35,13 @@ The **AI provider** page (**Admin > AI provider**) has two independent settings 
 3. **Base URL**: (Custom only) Enter the full base URL of your endpoint.
 4. Enter the **Model Name** (e.g. `voyage-4`, `text-embedding-3-small`, `gemini-embedding-001`).
 5. Paste your **API Key**.
-6. Click **Save Configuration**.
+6. Click **Test and save**.
 
 > **Note**: Claude and DeepSeek aren't offered here - neither provider has an embeddings API. If you want your embeddings on a key other than the platform Gemini key, Voyage AI is worth a look: it's the provider Anthropic itself recommends for embeddings.
 
 ## How the two settings interact
 
-* **Save Configuration** tests the key with one small request first. If the test fails, nothing is saved and the page shows the provider's error.
+* **Test and save** tests the key with one small request first. If the test fails, nothing is saved and the page shows the provider's error.
 * Configure both settings: text generation and embeddings are separate, and saving one does not set the other.
 * If a configured key becomes invalid, rate-limited, or unreachable, the affected job fails with a clear error and never falls back to SudoDocs' own key, so your content never goes to a vendor you did not choose.
 * **Configure both settings before connecting your first repository.** Content is embedded for search the moment it's synced, using whatever's configured for Embeddings & Search at that time - repositories synced before you configure it will need to be re-synced afterward to pick up your chosen provider.
