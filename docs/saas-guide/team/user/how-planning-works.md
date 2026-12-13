@@ -73,7 +73,7 @@ When there is no code to read, plan from tickets instead. On **Plan documents**,
 
 ## Setting it up on a new organization
 
-The first-run setup asks the same questions in order: which repositories, whether you are documenting existing code or planning something new, which document types, and which of them a person writes. It then opens **Plan documents** with your choices applied, ready to **Draft documents**.
+[Guided setup](../../user/guided-setup.md) asks the same questions in order: which repositories, whether you are documenting existing code or planning something new, which document types, and which of them a person writes. It then opens **Plan documents** with your choices applied, ready to **Draft documents**.
 
 ## Limits worth knowing
 

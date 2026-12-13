@@ -25,6 +25,8 @@ The SudoDocs GitHub App is the quickest way. There is nothing to copy, and its a
 2. On GitHub, choose the account or organization, select which repositories SudoDocs can access, and install the app.
 3. Back in SudoDocs, **Choose repositories** opens: see [Add repositories](#add-repositories).
 
+If the app is already installed on your account, GitHub asks you to authorize it, and the connection is made.
+
 To give SudoDocs access to more repositories later, change the installation's repository list on GitHub, then click **Connect GitHub** again.
 
 ## Add a GitHub token
@@ -57,6 +59,8 @@ You never type a repository address or a token here. A public GitHub repository 
 To change a type later, open **Manage** on the repository and use **Repository type**.
 
 To write documentation from scratch with [Start from code](../user/start-from-code.md), add your code repository as **Code** and a new, empty repository as **Docs**. Start from code lists only repositories of the right type, and it reads the code without a sync. A repository with no files yet has nothing to sync, so it shows no **Sync now** button.
+
+A repository named **Held by SudoDocs** holds pages that are not on GitHub yet: see [Docs held by SudoDocs](../user/start-from-code.md#docs-held-by-sudodocs).
 
 ## Check a connection
 

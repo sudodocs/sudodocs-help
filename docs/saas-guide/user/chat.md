@@ -4,6 +4,8 @@
 
 The Doc Assistant is your global Retrieval-Augmented Generation (RAG) workspace. Query your codebase, draft new topics, enforce style guides, generate release notes, or find documentation gaps.
 
+Open it from **Tools > Doc Assistant**, or click **Ask** in the top bar of any page.
+
 ## Chat History
 
 Your chats are listed under **Chat History** on the left. A chat is saved as soon as you send its first message, so nothing is lost if you leave the page. Only you can see your chats. You can rename, tag (release and writer) or delete each one - see [Tag work with a release and a writer](releases.md#tag-work-with-a-release-and-a-writer).

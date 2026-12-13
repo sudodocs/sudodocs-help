@@ -9,6 +9,8 @@ description: Licence states and reminders, loading and renewing a licence, the u
 
 The licence is a signed file from SudoDocs. It names your organization, the seats, the modes (Public docs, Team docs or both) and the period. It is checked offline: the installation never calls SudoDocs to check it.
 
+You can rename the organization after the licence is loaded: the installation remembers which organization the licence matched, and a renewal with the old name still works.
+
 ## Licence states
 
 | State | What happens |

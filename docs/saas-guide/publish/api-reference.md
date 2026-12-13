@@ -7,9 +7,23 @@ description: Publish your OpenAPI files as an API reference on your docs site, o
 
 *In Public docs.*
 
-Publish builds an **API Reference** tab from your OpenAPI files, drawn with the same colours as the rest of the site, with a "try it" panel, search, and pages for AI tools.
+Publish builds an **API Reference** tab from your OpenAPI, AsyncAPI and OpenRPC files. OpenAPI references are drawn with the same colours as the rest of the site, with a "try it" panel, search, and pages for AI tools.
 
 It handles one large spec and many small specs from different repositories: each spec you publish becomes an API in the reference, and an **All APIs** page lists them together.
+
+## The formats
+
+| File | What the page shows |
+|---|---|
+| **OpenAPI** | Endpoints with parameters and responses, a "try it" panel and code samples. |
+| **AsyncAPI** | Servers, security, channels, operations and messages with their payloads. |
+| **OpenRPC** | Servers and methods with parameters, results, errors and example requests. |
+
+AsyncAPI and OpenRPC pages are built from the file without AI, and each has a link to download the file. They have their own cards on the API reference home page and are not part of **All APIs**. A file is recognized by its `asyncapi` or `openrpc` field, and the list of files found in your repository shows the format.
+
+## Code samples
+
+Reference pages that SudoDocs writes from an OpenAPI file, such as a [Converter](../user/converter.md) reference, show a sample under each operation in curl, Python, TypeScript, Go, Java and C#. The address and sign-in method come from the file, with placeholders such as `YOUR_TOKEN` for your own values. The interactive reference on your site opens on curl.
 
 ## Set it up in one place
 
@@ -17,7 +31,7 @@ It handles one large spec and many small specs from different repositories: each
 
 - the specs **published in the reference**, each with **Take out of the reference**;
 - specs you have already registered under **API Specs** but not published, with **Publish in the API reference**;
-- OpenAPI files **found in the site's repository** that are not registered, with **Add and publish**, which registers the spec with the site's repository and branch, publishes it, turns the tab on and rebuilds.
+- API description files **found in the site's repository** that are not registered, with **Add and publish**, which registers the spec with the site's repository and branch, publishes it, turns the tab on and rebuilds.
 
 Registered specs belong to the organization, so every site with the tab on shows them. See [API Specs](../admin/api-specs.md) for registering and checking specs. Your plan decides how many specs you can publish.
 
