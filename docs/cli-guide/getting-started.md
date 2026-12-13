@@ -18,7 +18,15 @@ Verify it installed correctly:
 sudodocs --help
 ```
 
-Already installed? Upgrade to get new commands. Version 1.4.0 or later is needed for:
+Already installed? Upgrade to get new commands. Version 1.5.0 or later is needed for:
+
+* Team docs ([User Tasks](team/user.md) and [Admin Tasks](team/admin.md), `sudodocs team ...`).
+* [Connections](admin/connect-repos.md) (`sudodocs admin connections ...`) and [Roles](admin/doc-team-roles.md) (`sudodocs admin roles ...`).
+* [Scheduled fixes for a site](user/health.md) (`sudodocs publish healing`), and AI-written introductions and descriptions in the [converter](user/converter.md) (`sudodocs convert --ai`).
+
+In 1.5.0, `admin roles` replaces `admin doc-team-roles`, and `admin connections` replaces `admin integrations update-token` and the sign-in options of `admin integrations create`. `health add --daily` is removed. Update any scripts that use them.
+
+Version 1.4.0 or later is needed for:
 
 * Your API spec list and dependency locations (`sudodocs admin api-specs specs`, `deps`, `check`), [API Readiness](user/api-readiness.md) scans (`sudodocs api-scan run`, `show`, `fix`, `download`) and [Incoming API changes](user/release-composer.md#incoming-api-changes) (`sudodocs api-changes ...`).
 
@@ -42,7 +50,7 @@ pip show sudodocs-cli   # shows the installed version
 sudodocs login
 ```
 
-This opens your browser to approve the login (the same device-authorization flow GitHub's or Claude's own CLI uses) and saves a personal API key to `~/.sudodocs/credentials.json`. If you aren't signed in to SudoDocs in that browser, you sign in first with whatever method you normally use - password (plus two-factor code, if it's on), Google, or company SSO. See [Sign In and Create an Account](../saas-guide/user/sign-in.md). Like every other CLI/API action, logging in requires your organization to be on the **Enterprise** plan - `sudodocs login` fails with an upgrade message otherwise.
+This opens your browser to approve the login (the same device-authorization flow GitHub's or Claude's own CLI uses) and saves a personal API key to `~/.sudodocs/credentials.json`. If you aren't signed in to SudoDocs in that browser, you sign in first with whatever method you normally use - password (plus two-factor code, if it's on), Google, or company SSO. See [Sign In and Create an Account](../saas-guide/user/sign-in.md). Like every other CLI/API action, logging in requires your organization to be on a paid plan or the trial - `sudodocs login` fails with an upgrade message otherwise.
 
 ```bash
 sudodocs whoami   # confirm who you're logged in as, and which org/plan

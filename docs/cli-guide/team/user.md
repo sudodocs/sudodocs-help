@@ -2,7 +2,7 @@
 
 *In Team docs. Public docs: see [CLI User Tasks](../user/index.md).*
 
-Command-line equivalents of [Team docs User Tasks](../../saas-guide/team/user/index.md). Every Team command starts with `sudodocs team`, and your API key acts as you, so you need access to Team docs. Install and log in first: [Getting Started](../getting-started.md).
+Command-line equivalents of [Team docs User Tasks](../../saas-guide/team/user/index.md). Every Team command starts with `sudodocs team`, and your API key acts as you, so you need access to Team docs. Install and log in first: [Getting Started](../getting-started.md). These commands need `sudodocs-cli` 1.5.0 or later.
 
 Numbers in the examples are the IDs the list commands print. Most list commands take `--json`. Commands that exit `1` on a problem are marked **for CI**.
 

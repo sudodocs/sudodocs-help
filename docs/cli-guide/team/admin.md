@@ -2,7 +2,7 @@
 
 *In Team docs. For administrators. Public docs: see [CLI Admin Tasks](../admin/index.md).*
 
-Command-line equivalents of [Team docs Admin Tasks](../../saas-guide/team/admin/index.md). Every Team command starts with `sudodocs team`. Your API key acts as you, so you need access to Team docs, and the commands on this page also need the administrator role. Install and log in first: [Getting Started](../getting-started.md).
+Command-line equivalents of [Team docs Admin Tasks](../../saas-guide/team/admin/index.md). Every Team command starts with `sudodocs team`. Your API key acts as you, so you need access to Team docs, and the commands on this page also need the administrator role. Install and log in first: [Getting Started](../getting-started.md). These commands need `sudodocs-cli` 1.5.0 or later.
 
 Most list commands take `--json` for scripts.
 
