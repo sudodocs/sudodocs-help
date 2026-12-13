@@ -70,5 +70,145 @@
         ]
       }
     ]
+  },
+  "home_design": {
+    "sections": [
+      {
+        "width": "normal",
+        "background": "glow",
+        "align": "center",
+        "columns": [
+          {
+            "span": 12,
+            "blocks": [
+              {
+                "type": "hero",
+                "title": "How can we help?",
+                "text": "Guides for the SudoDocs web app, CLI and API.",
+                "search": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "width": "normal",
+        "background": "none",
+        "align": "left",
+        "columns": [
+          {
+            "span": 12,
+            "blocks": [
+              {
+                "type": "announcement",
+                "source": "changelog",
+                "badge": "New"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "width": "normal",
+        "background": "none",
+        "align": "left",
+        "columns": [
+          {
+            "span": 12,
+            "blocks": [
+              {
+                "type": "cards",
+                "heading": "Choose a guide",
+                "columns": 2,
+                "items": [
+                  {
+                    "icon": "book-open",
+                    "title": "Guides",
+                    "text": "Set up and use SudoDocs in the web app: repositories, style guide, users and every writing tool.",
+                    "label": "Open",
+                    "href": "/docs/saas-guide/overview"
+                  },
+                  {
+                    "icon": "terminal",
+                    "title": "CLI & API",
+                    "text": "Automate SudoDocs from a terminal or CI/CD pipeline with the sudodocs CLI and Headless API.",
+                    "label": "Open",
+                    "href": "/docs/cli-guide/getting-started"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "width": "normal",
+        "background": "none",
+        "align": "left",
+        "columns": [
+          {
+            "span": 12,
+            "blocks": [
+              {
+                "type": "tiles",
+                "heading": "Popular tasks",
+                "columns": 3,
+                "items": [
+                  {
+                    "icon": "key",
+                    "label": "Sign in or create an account",
+                    "href": "/docs/saas-guide/user/sign-in"
+                  },
+                  {
+                    "icon": "git-branch",
+                    "label": "Connect a GitHub repository",
+                    "href": "/docs/saas-guide/admin/connect-repos"
+                  },
+                  {
+                    "icon": "users",
+                    "label": "Invite your team",
+                    "href": "/docs/saas-guide/admin/users"
+                  },
+                  {
+                    "icon": "shield-check",
+                    "label": "Turn on two-factor authentication",
+                    "href": "/docs/saas-guide/user/profile-security"
+                  },
+                  {
+                    "icon": "pen",
+                    "label": "Set up your style guide",
+                    "href": "/docs/saas-guide/admin/kb-config"
+                  },
+                  {
+                    "icon": "download",
+                    "label": "Install the CLI",
+                    "href": "/docs/cli-guide/getting-started"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "width": "normal",
+        "background": "soft",
+        "align": "center",
+        "columns": [
+          {
+            "span": 12,
+            "blocks": [
+              {
+                "type": "cta",
+                "title": "SudoDocs Capture",
+                "text": "Turn what you do in any product into a shareable link, now on the Chrome Web Store.",
+                "label": "Add to Chrome, it's free",
+                "href": "https://chromewebstore.google.com/detail/sudodocs-capture/kcjmfohocapknbkdnecfenjfibfidadk"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
