@@ -49,7 +49,7 @@ Fixing works for a site that is not published with SudoDocs too, as long as its 
 
 ## Via the CLI
 
-```
+```bash
 sudodocs publish healing SITE
 sudodocs publish healing SITE --no-auto
 sudodocs publish healing SITE --ai --kinds structure,links

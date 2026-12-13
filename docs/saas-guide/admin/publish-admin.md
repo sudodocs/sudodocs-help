@@ -53,7 +53,7 @@ The **History** button on **Site rules** lists who changed these settings and wh
 
 ## From the command line
 
-```
+```bash
 sudodocs admin site-policy ...
 sudodocs admin repos editing ID on|off
 sudodocs admin embeds show|add|remove|reset

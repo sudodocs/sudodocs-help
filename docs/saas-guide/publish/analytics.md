@@ -45,7 +45,7 @@ Sites on a paid plan can also load **Plausible** or **Google Analytics 4** on ev
 
 ## Via the CLI
 
-```
+```bash
 sudodocs publish stats SITE --days 30
 sudodocs publish stats SITE --csv > stats.csv   # paid plans and the trial
 ```

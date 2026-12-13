@@ -38,7 +38,7 @@ Pick the branch or version to check. Versions made from branches and tags are ch
 
 ## Via the CLI
 
-```
+```bash
 sudodocs publish validate SITE
 ```
 

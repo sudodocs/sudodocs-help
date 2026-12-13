@@ -73,7 +73,7 @@ Publish's **Start here** list and the Admin **Overview** both have a step for ch
 
 ## Via the CLI
 
-```
+```bash
 sudodocs health add https://docs.example.com
 sudodocs health list
 sudodocs health show ID
