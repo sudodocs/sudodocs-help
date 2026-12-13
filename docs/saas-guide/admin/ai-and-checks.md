@@ -38,6 +38,9 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 | Helm chart scan and checks | The chart's own files. |
 | Reviews: comments, invitations, verdicts | People. |
 | Release dashboard, Triage, Changelog page | Your releases and your sources. |
+| AsyncAPI and OpenRPC reference pages, code samples | Read from the file. |
+| Weekly docs health report | The site's health checks. |
+| Team docs: flagging requirements that cannot be tested | Fixed rules on the wording. |
 | Capture: recording, screenshot editor, redaction, text reading from images | Your clicks and a local text reader. |
 | Diagram visual builder, library and rendering | Your edits and the diagram engine. |
 | Slack, Jira and GitHub connections, pull request sync | The services' own events. |
@@ -74,6 +77,9 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 | Smart screenshots and walkthrough captions | Writes captions and finds personal data that patterns cannot. | Code reads the words on the screenshot first and marks emails, keys, card and phone numbers. A quoted label in a caption stays only if it is on the screen. Personal data is replaced with demo values before the shot. |
 | API Readiness: AI fix | Rewrites the parts of a spec that the linter flagged. | The fixed file must keep every key, value and reference of the original; only wording and missing operation ids may change, or the fix is thrown away after one retry. The fixed spec is linted again and the before and after counts are shown. |
 
+| Weekly reader feedback report | Groups written comments into themes and suggests a change for each. | A theme is kept only if it points at comments and pages that exist. Comments are treated as data. It never edits your docs. |
+| Match my existing docs (Guided setup) | Reads a few pages of your docs repository and describes their style. | Used only as style advice; your Knowledge Base rules come first, and drafts are still checked against the code. |
+
 ## AI-led features
 
 | Feature | What the AI does | What surrounds it |
@@ -85,8 +91,8 @@ Search uses embeddings from your own provider to rank pages. It finds text; it d
 
 ## Counts
 
-* **23 of 42** feature areas need no AI.
-* **17** use AI with checks in code.
+* **26 of 47** feature areas need no AI.
+* **19** use AI with checks in code.
 * **2** are AI-led (Doc Assistant drafting, and the review roles).
 
 ## Why this is more than a chat with an AI

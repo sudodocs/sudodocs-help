@@ -13,7 +13,7 @@ AI tools read documentation more and more. Every site Publish builds is ready fo
 
 - `/llms.txt` is a short index of your site for AI tools. `/llms-full.txt` holds every page. Large sites also get one file per section.
 - Every page has a Markdown copy: add `.md` to its address, or send `Accept: text/markdown`.
-- API reference pages have Markdown copies too.
+- API reference pages have Markdown copies too, including AsyncAPI and OpenRPC pages.
 - A **Copy page** menu on each page copies the Markdown, or opens the page in ChatGPT or Claude.
 
 ## An MCP server

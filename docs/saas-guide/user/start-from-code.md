@@ -14,7 +14,7 @@ description: Generate public documentation from a code repository, one type at a
 ## What you need
 
 - A **code repository** added as **Code**. See [Connections](../admin/connect-repos.md). It does not need to be synced: Start from code reads it by itself.
-- A new, **empty documentation repository** connected as **Documentation**. You can choose it later, when you click **Draft**; you do not need it to read the code or to plan. Keep the documentation in its own repository: SudoDocs never writes into your code repository. An empty repository has nothing to sync, so it shows no **Sync now** button.
+- A new, **empty documentation repository** connected as **Documentation**. You can choose it later, when you click **Draft**; you do not need it to read the code or to plan. From [Guided setup](guided-setup.md) you do not need one at all: see [Docs held by SudoDocs](#docs-held-by-sudodocs). Keep the documentation in its own repository: SudoDocs never writes into your code repository. An empty repository has nothing to sync, so it shows no **Sync now** button.
 - A plan with Public docs. On Basic and the trial, enough [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only); SudoDocs shows the cost before it starts each step.
 - Write access for the SudoDocs GitHub App on the documentation repository.
 
@@ -30,17 +30,43 @@ You pick one type for each run. Run it again for the next type, and each type ad
 | **Admin guide** | People who administer it | Users, roles, permissions, settings and integrations inside the product. It does not cover installation or hosting. |
 | **CLI reference** | Command-line users | Every command, option and argument with examples. Offered only when your code has a command-line interface. |
 | **API reference** | Developers who call your API | One **OpenAPI file** with every endpoint. It has no pages of its own: your site draws the API reference from the file. Offered only when your code has HTTP routes. |
+| **SDK reference** (optional) | Developers who use your library | Install, quickstart, and one page for each public class or group of functions, with examples. Offered only when a package in your code exports a public library. |
 | **Deployment guide** (optional, under **More types**) | People who host the product themselves | Installing, configuring and running it. Meant for internal teams and self-hosted products. It is never offered first. |
 
 The API reference works differently from the others: there is nothing to plan, and it costs no planning credits. See [The API reference](#the-api-reference).
 
 A type that your code cannot support is greyed out with the reason, for example "No command-line interface was found in the code."
 
+## Follow the build
+
+When you start from [Guided setup](guided-setup.md), a build page shows what each role is doing, marked **Waiting**, **Working**, **Done**, **Needs you** or **Failed**:
+
+| Role | Does |
+|---|---|
+| **Scanner** | Reads your code and files. |
+| **Architect** | Plans the pages. It needs you to approve the plan. |
+| **Writer** | Drafts each page. |
+| **Designer** | Draws the diagram of how the product fits together. |
+| **Editor** | Checks every claim against the code. |
+
+A user guide starts with a **How it works** page that carries this diagram. The first guide type you ticked is planned after the code is read. The others are listed under **Other guides you chose**. **Open the build** takes you to the run page.
+
+The **Your site** section shows the private preview. It opens with a placeholder home page and is rebuilt as pages are saved. The list below it helps you connect a documentation repository, add a domain and invite a reviewer.
+
+## Docs held by SudoDocs
+
+If no documentation repository is connected when you start from Guided setup, SudoDocs holds the pages itself. You edit, review and publish them as usual.
+
+- **Move to GitHub:** on the build page, choose **Connect a docs repository**. Pick a connected documentation repository and click **Open pull request** (an empty repository gets the pages directly). Merge it on GitHub, then click **Switch the site**.
+- **Move back:** **Hold the docs in SudoDocs** copies the pages from GitHub and builds the site from them. The GitHub repository is left as it is.
+
+Finish or close changes in progress before you move. Features that need GitHub itself, such as pull requests from API checks, ask you to move the docs to GitHub first.
+
 ## Public by default
 
 The documentation is written for your **readers**, not your engineers. Every role works under these rules, which your own [skill files](../admin/doc-team-roles.md) can add to or adjust:
 
-- No internal details: no file paths, code names, database tables or internal settings.
+- No internal details: no file paths, code names, database tables or internal settings. An **SDK reference** may name your package's public classes and functions and show code examples, because that is what its readers need.
 - Public things may be named: the paths and parameters of your public API, command names and options, and settings an administrator changes in the product.
 - No installation, hosting or deployment steps, except in the optional Deployment guide.
 - Functions only the vendor's own operators use stay out of the customer guides.
@@ -56,7 +82,7 @@ The documentation is written for your **readers**, not your engineers. Every rol
 5. **Edit the plan.** Drag pages to reorder them, or use the keyboard. Click a page to edit its title, purpose and audience in the middle of the screen. Add or remove pages. Changes are saved as you go, and **Undo** works. For each page you can switch **Include a diagram** on and choose its type (see [Diagrams](#diagrams)).
 6. Choose the documentation repository, confirm the **Product name** (used for the site title, home page and Changelog), and click **Draft**. SudoDocs opens a change in Author mode on that repository. If you already have an open Start from code change in the same repository, **Add to** lets you draft into it instead, so all your guides travel in one pull request. A change can hold one run of each type.
 7. **Watch the drafting.** The editor opens with a strip that shows "Drafting 3 of 12 pages". Pages appear in the file list as each one is written, and the first page opens. You can start reading and editing while the rest is written. For each page, the **Technical Writer** drafts it, SudoDocs checks it, the **Editor** reviews it, and the Writer rewrites it once if something was wrong.
-8. **Preview the whole site.** In the strip, open the **Start from code** menu and click **Preview site**. SudoDocs builds a private copy of the site from your change, in the Manual skin, with a home page, navigation and a Changelog. Click **Open preview** to see it, and **Refresh preview** after more edits. Only members of your organization can open it; anyone else is asked to sign in. See [Preview before you merge](#preview-before-you-merge).
+8. **Preview the whole site.** In the strip, open the **Start from code** menu and click **Preview site**. SudoDocs builds a private copy of the site from your change, in the Manual skin unless setup read another look from your website, with a home page, navigation and a Changelog. Click **Open preview** to see it, and **Refresh preview** after more edits. Only members of your organization can open it; anyone else is asked to sign in. See [Preview before you merge](#preview-before-you-merge).
 9. **Review in Author mode.** Lines that the checks flagged, and the Editor's notes, are comments labelled **SudoDocs Editor (AI)** in the review panel. Edit pages like any others, [invite reviewers](reviews.md), including people outside SudoDocs, use **Tools > Redraft from code** to have a page written again, and use the comment tools described in [Clean up the comments](#clean-up-the-comments).
 10. Open **one pull request** from the editor and merge it on GitHub. The pull request text links to the preview.
 11. Back on the run page, or from the strip in the editor, click **Create site**. SudoDocs makes the site from the documentation repository. It stays private until you publish it (see below).
@@ -76,7 +102,7 @@ On the run page of a finished run you can also:
 
 - Only members of your organization can open it. Anyone else is asked to sign in, and people from other organizations are refused.
 - It has no public address and does not count against your plan's site limit. You can have up to three draft sites.
-- It uses the Manual skin. You choose the skin, home page and navigation after the merge, in the [Studio](../publish/studio.md).
+- It uses the Manual skin, or the look read from your website in [Guided setup](guided-setup.md#your-website). You choose the skin, home page and navigation after the merge, in the [Studio](../publish/studio.md).
 
 When the pull request is merged, click **Create site**. The draft site now follows the documentation repository's main branch and is marked **Draft**, still private. On its Publish page you can **Open Studio**, **Set access** and **Open preview**. When you are ready, click **Publish site**: it checks your plan's site limit, makes the site public and starts the first live build. If you discard the change instead, its draft site is deleted.
 
@@ -177,7 +203,7 @@ Planning uses credits once for each type. Drafting uses credits for each page: o
 ## Limits
 
 - A plan has up to 40 pages.
-- GraphQL and gRPC definitions are not read yet.
+- GraphQL and gRPC definitions are not read yet. AsyncAPI and OpenRPC files are published from the [API reference](../publish/api-reference.md), not written by Start from code.
 - Command-line tools built with Click, Typer, argparse, Commander and Cobra are read as a tree of commands and subcommands. Tools built with other libraries are read as a flat list of command names.
 - A large API is read in groups of routes, so the plan covers every group, not only the first routes.
 - The code goes to the AI provider your organization uses (see [Connect an AI provider](../admin/llm-provider.md)). Nothing is stored beyond what your connected repositories already store.

@@ -8,7 +8,7 @@ const sidebars = {
       type: 'category',
       label: 'Get Started',
       collapsed: false,
-      items: ['saas-guide/user/find-your-way', 'saas-guide/user/sign-in', 'saas-guide/user/profile-security'],
+      items: ['saas-guide/user/find-your-way', 'saas-guide/user/sign-in', 'saas-guide/user/guided-setup', 'saas-guide/user/profile-security'],
     },
     {
       type: 'category',
@@ -58,6 +58,7 @@ const sidebars = {
             'saas-guide/user/start-from-code',
             'saas-guide/user/author-mode',
             'saas-guide/user/reviews',
+            'saas-guide/user/automations',
             'saas-guide/user/doc-drift',
             'saas-guide/user/assign-pr',
             'saas-guide/user/release-composer',

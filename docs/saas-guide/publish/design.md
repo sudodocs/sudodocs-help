@@ -29,7 +29,7 @@ Press **Apply** to put the skin on the live site. It changes within a minute and
 
 ## Colours and type
 
-Under **Colours and type**, pick an **Accent colour** and one for dark mode (**Accent in dark mode**). On the trial and the paid plans you can also set the **Corner radius** and name your own **Body font** and **Heading font**. A font you name yourself must be installed on the reader's device (a system font); SudoDocs sites load no fonts from other servers. **Reset colours** goes back to the skin's own.
+Under **Colours and type**, pick an **Accent colour** and one for dark mode (**Accent in dark mode**). On the trial and the paid plans you can also set the **Corner radius** and name your own **Body font** and **Heading font**. A font you name yourself must be installed on the reader's device (a system font). Fonts copied from your website in [Guided setup](../user/guided-setup.md#your-website) are served by your site itself; sites load no fonts from other servers. **Reset colours** goes back to the skin's own.
 
 ## Start from a template
 
@@ -85,9 +85,9 @@ Open **Publish**, choose the site, then **Readers**. Changes here apply to the l
 - **Sharing image.** Every page gets a picture for when it is shared in chat or on social media: the page title on your site's colours. Turn it off under **Sharing and editing links** on the Readers tab, or choose one page's own picture with `image: https://...` in its front matter. See [Search and sharing](seo.md).
 - **Edit in SudoDocs.** Next to **Edit this page**, readers who belong to your organization get **Edit in SudoDocs**, which opens the page in [Author mode](../user/author-mode.md). Everyone else is told to use **Edit this page**. Turn it off in the same section.
 
-### The "Published with SudoDocs" badge
+### The "Built with SudoDocs" badge
 
-Hide it on the trial and the paid plans with **Hide the SudoDocs badge** in **Skin** mode.
+The footer shows a "Built with SudoDocs" badge. Hide it on the trial and the paid plans with **Hide the SudoDocs badge** in **Skin** mode.
 
 ### Your own visitor analytics
 

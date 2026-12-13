@@ -67,12 +67,14 @@ Organizations on a paid plan or the trial can check their sites on a schedule: *
 - **Pause** and **Resume** a monitor, turn **Alerts** on or off, or **Remove** it (this deletes its history).
 - An email goes to the monitor's owner (or, if there is none, to the organization's administrators) only when there is a **new** serious problem, or when a site that was fine can no longer be reached.
 
+For a weekly summary of both scores, turn on the health report in [Automations](../user/automations.md).
+
 Publish's **Start here** list and the Admin **Overview** both have a step for checking your site's health.
 
 ## Via the CLI
 
 ```
-sudodocs health add https://docs.example.com --daily
+sudodocs health add https://docs.example.com
 sudodocs health list
 sudodocs health show ID
 sudodocs health run ID

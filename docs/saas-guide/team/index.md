@@ -33,5 +33,6 @@ A document, diagram, capture, chat, API spec or Helm chart can move from one mod
 
 ## Where to start
 
+- New to SudoDocs: [Guided setup](../user/guided-setup.md).
 - Administrators: [Admin Tasks in Team docs](admin/index.md).
 - Everyone else: [User Tasks in Team docs](user/index.md).

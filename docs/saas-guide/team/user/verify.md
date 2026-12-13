@@ -41,6 +41,8 @@ Open a document's **Report** to see the counts, notes, and every claim, filtered
 - **Requirements**: for each linked requirement, whether it was found in a **Design**, the **Code** and a **Test** (**Traced** or **No evidence**).
 - **Code this document does not mention**: for a fully checked, As built document, code in its paths it does not describe.
 
+A requirement that cannot be tested as written is flagged **Not testable**, with the reason: vague words, no "must" or "shall", no number or condition, or what looks like several requirements in one. This check uses no AI.
+
 **Export CSV** downloads the claims. **Check again** runs a new check. From the report you can ask for edits: see [Suggestions from a report](writing.md#suggestions-from-a-report).
 
 ## The limits

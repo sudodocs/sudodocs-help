@@ -25,6 +25,10 @@ Publish builds the repository you have. These are the tools and formats it reads
 
 Other tools (Hugo, Jekyll, VitePress, Nextra, Starlight and others) are not named integrations. Plain Markdown folders still publish; theme-specific shortcodes show as "couldn't show".
 
+## API description files
+
+OpenAPI, AsyncAPI and OpenRPC files are published in the [API reference](api-reference.md#the-formats).
+
 ## What works everywhere
 
 Search (per version and language), versions and translations, custom domains, pull request previews, page feedback, breadcrumbs, "last updated", landing pages with a hero, an announcement bar, a navbar button, a footer, icons, Mermaid diagrams, math, `llms.txt`, Markdown copies of every page and an MCP server.

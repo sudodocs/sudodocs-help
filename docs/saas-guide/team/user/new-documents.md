@@ -18,6 +18,8 @@ There are four ways to get documents into Team docs. Each needs a Team documents
    - **Draft from sources**: SudoDocs drafts it. The type's writing role writes, and its reviewing role lists the lines a person should check. Add **Notes** (interview notes, decisions) the draft may use, and **Linked requirements**.
 4. Choose where to **Save in**, the **Code repository** it describes, and click **Create document**.
 
+**Approve the outline first.** When you draft from sources and choose no code repository, SudoDocs shows the **Outline** page: change, reorder or remove the sections, then **Approve and draft**. Where your sources are silent, the draft marks a question instead of guessing.
+
 A drafted document opens with the lines to check. A person's edit is never replaced by a later draft.
 
 ## Plan documents from code
@@ -26,12 +28,16 @@ A drafted document opens with the lines to check. A person's edit is never repla
 
 1. Choose the code repository, the documents repository and, optionally, a **Folder** (empty means the whole repository).
 2. Click **Suggest documents**. SudoDocs reads the file and folder names and suggests a tree of documents, such as an HLD for the part and an LLD per folder. **Not covered** lists folders no document covers.
-3. Add to the tree with **Add page**, or begin again with **Start over**.
+3. Add to the tree with **Add page**, or begin again with **Start over**. For a document you want to write yourself, click **A person writes** and choose who.
 4. Click **Draft documents**. **Drafting documents** shows each one as **Waiting**, **Writing**, **Ready** or **Not drafted**, with **Stop drafting**. Open each in Author when it is ready.
 
 **Start from code** in Team Author opens the same planner.
 
 To see how the suggestions are chosen and what drafting does, read [How planning documents from code works](how-planning-works.md).
+
+## Plan from tickets
+
+For something that is not built yet, use the **Plan from tickets** card on **Plan documents**: enter Jira keys, choose the documents repository and click **Suggest from tickets**. SudoDocs suggests requirements documents linked to those items. See [Planning something that is not built yet](how-planning-works.md#planning-something-that-is-not-built-yet).
 
 ## Find documents already in a repository
 

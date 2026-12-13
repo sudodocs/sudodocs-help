@@ -47,7 +47,7 @@ sudodocs publish set acme-docs --tracking plausible --plausible-domain docs.exam
 | `--template` | Start from a template (a skin and its colours). |
 | `--skin`, `--accent`, `--accent-dark`, `--font-body`, `--font-heading`, `--radius` | The look. |
 | `--auto-publish`, `--previews`, `--portal`, `--portal-title`, `--build-mode` | Behaviour and the API reference tab. |
-| `--hide-badge` / `--show-badge` | The "Published with SudoDocs" badge (paid plans). |
+| `--hide-badge` / `--show-badge` | The "Built with SudoDocs" badge (paid plans). |
 | `--social-cards` / `--no-social-cards`, `--edit-in-sudodocs` / `--no-edit-in-sudodocs` | Sharing images and the edit link. |
 | `--feedback`, `--feedback-email` | Page feedback. |
 | `--changelog-path` | The Changelog page of the site (for example `docs/changelog.md`; `.md`, `.mdx`, `.rst` or `.adoc`) that `sudodocs release-notes push` adds each release to. Empty text goes back to finding it. See [Push to source](../../saas-guide/user/release-composer.md#push-to-source). |

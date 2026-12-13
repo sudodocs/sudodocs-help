@@ -26,11 +26,16 @@ A **change** is one work branch with any number of files. Most writing starts on
 
 ## The editor
 
-- **File list** with folders, lock icons, a dot on changed files and arrow-key navigation. Drag a file onto a folder to move it; links and navigation are updated.
+The editor uses the whole window: one bar at the top, the file list, your page and its preview. The app's left menu and top bar are hidden; **More actions > Show app menu** brings them back.
+
+**The top bar**, left to right: back, **Files** (shows or hides the list), the change's name (opens its branch, pull request and preview links) and status, **Source | Split | Preview**, comments, **More actions**, **Save** and **Open pull request**. Reviewers get **Approve** and **Request changes**, and an approved change shows **Publish** or **Merge**.
+
+- **More actions** holds **Commands**, **Problems**, **Tools**, **Self review**, the Start from code links, **Show app menu** and **Discard change**. The panel for Problems, Tools and Self review opens only when you choose one.
+- **File list** with folders, lock icons, a dot on changed files and arrow-key navigation. Drag a file onto a folder to move it; links and navigation are updated. The **+** button holds **New page**, **New folder** and **Upload pages**.
+- The list has three views: **Files**, **Page order** and **Changed (n)**, which lists only the files you changed with **Diff**, **History** and **Revert** for each.
+- The foot of the list shows **Problems**, the number of changed files, and why a pull request is blocked, if it is.
 - **Tabs** for several files. Each keeps its unsaved text. **Save all** commits everything at once.
-- **Source** and **Visual** modes for Markdown and MDX (Source for reStructuredText and AsciiDoc), and a **live preview** in your site's own skin. The preview follows your unsaved text, including your navigation and variables.
-- **Full screen**, resizable panes, and a bottom panel for **Problems**, **Tools** and **Self review**. Its tabs sit in the bar at the bottom of the window, next to the pull request actions.
-- The left list has three views: **Files**, **Page order** and **Changed (n)**, which lists only the files you changed with **Diff**, **History** and **Revert** for each. Click "N files changed" in the bottom bar to open it.
+- **Source** and **Visual** modes for Markdown and MDX (Source for reStructuredText and AsciiDoc), with **Insert**, **Assist** and the formatting bar above the page, and a **live preview** in your site's own skin. The preview follows your unsaved text, including your navigation and variables.
 - **Insert** holds the extras: **Upload an image...** and **Move or rename page...** are in its Page group.
 - The review panel opens by itself the first time a change has open comments, if the window is wide enough. Your choice to open or close it is remembered.
 - **Command palette** (Cmd or Ctrl + Shift + P), **Go to file** (Cmd or Ctrl + P), **Search in files** (Cmd or Ctrl + Shift + F), and a **Keyboard shortcuts** list.
@@ -78,7 +83,7 @@ reStructuredText and AsciiDoc get page settings (their header fields and attribu
 
 ## Tools
 
-The **Tools** tab lists what applies to the file you have open. Anything that costs credits shows the cost first, and nothing is applied until you choose **Apply**.
+**More actions > Tools** lists what applies to the file you have open. Anything that costs credits shows the cost first, and nothing is applied until you choose **Apply**.
 
 | Tool | What it does |
 |---|---|
