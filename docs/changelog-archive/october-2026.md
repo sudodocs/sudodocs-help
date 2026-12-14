@@ -7,6 +7,13 @@ description: Product updates to SudoDocs in October 2026, newest release first.
 
 What's new in SudoDocs in **October 2026**, newest release first. SudoDocs updates for everyone at once, so there's nothing to install - except the CLI, which says how to upgrade.
 
+## October 16, 2026 {#2026-10-16}
+
+### Docflows
+
+- **Drafts created only when readers see a change.** Engineering pull requests and Jira tickets for public documentation that do not alter reader-facing behavior (such as code refactors, internal tools, or test updates) no longer produce draft cards or internal architecture notes. Docflows displays a message on the page when no documentation change is needed, and individual unchanged pages are omitted from multi-file drafts.
+- **Live drafting notice.** A notice banner on the Docflows page indicates when a draft is being written in the background and provides a **Show the result** button when drafting completes.
+
 ## October 14, 2026 {#2026-10-14}
 
 ### Release notes
