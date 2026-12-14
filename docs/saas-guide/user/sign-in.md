@@ -1,7 +1,5 @@
 # Sign In and Create an Account
 
-*Both modes.*
-
 SudoDocs offers three ways to sign in, all from the same page at [app.sudodocs.com/login](https://app.sudodocs.com/login):
 
 * **Email and password**: a SudoDocs password.

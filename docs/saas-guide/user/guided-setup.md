@@ -5,7 +5,7 @@ description: The step-by-step setup for a new organization and for new Writers -
 
 # Guided setup
 
-*Both modes. For administrators and Writers.*
+*For administrators and Writers.*
 
 Guided setup asks a few questions, then starts your first build. Administrators and Writers have their own steps. Reviewers do not see it.
 
@@ -21,15 +21,13 @@ Guided setup asks a few questions, then starts your first build. Administrators 
 
 | Step | What you choose |
 |---|---|
-| **Set up** | **Public docs**, **Team docs** or **Both**. For Team docs, **Code that already exists** or **Something new I am planning**. You can also correct the **Organization** name. |
+| **Set up** | You can correct the **Organization** name. |
 | **GitHub** | Connect GitHub and choose which repositories SudoDocs can read. See [Connections](../admin/connect-repos.md). |
-| **Sources** | What each repository holds. Public docs and Team docs keep their own repositories, so add them for each. For something new, enter the Jira keys that describe it. |
-| **What to write** | The document types to create. For Team docs, tick **A person writes this one** for the documents you want to write yourself. |
-| **Quality** | The writing style, and the checks SudoDocs runs. For Team docs, also **Keep docs current**, **Drift alerts** and your AI provider. |
+| **Sources** | What each repository holds. |
+| **What to write** | The document types to create. |
+| **Quality** | The writing style, and the checks SudoDocs runs. |
 | **Destination** | The site address, your website (optional) and whether readers can use **Ask AI**. |
 | **Review** | Check your answers, pick the code repository if you have several, then **Start building**. |
-
-An organization with only Team docs has no goal to choose and no **Destination** step.
 
 ## Writer steps
 
@@ -54,8 +52,6 @@ If you enter your website at **Destination**, SudoDocs reads it and dresses the 
 
 ## Start building
 
-- **Public docs:** SudoDocs reads your code and opens the [build page](start-from-code.md#follow-the-build).
-- **Team docs:** it opens [Plan documents](../team/user/new-documents.md#plan-documents-from-code) with your choices, ready for **Draft documents**. The plan holds the document types you ticked. From code, that is a high-level design, module designs, and one runbook or decision record for each of those you ticked. Add more with **Add page**.
-- **Both:** the Public docs build starts, and the Team plan is waiting when you switch to Team docs.
+SudoDocs reads your code and opens the [build page](start-from-code.md#follow-the-build).
 
 Each **Start building** starts a new reading of your code.

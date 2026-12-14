@@ -1,6 +1,6 @@
 # Configure Webhooks and Screenshot Settings for Docflows
 
-*In Public docs. For administrators.*
+*For administrators.*
 
 > **Note:** The standalone **Technical Drift Audit** feature has been deprecated and superseded by the real-time **Docflows**.
 

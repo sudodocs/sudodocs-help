@@ -36,7 +36,7 @@ SudoDocs makes outbound calls only to the services you connect:
 |---|---|
 | Your AI provider | Every AI tool, and search. |
 | GitHub | Repositories, pull requests and site builds. |
-| Jira, Slack, Confluence, SharePoint | Only if you connect them. |
-| Sites your documents link to | Only if **Check outside web links** is on (Team docs), or when a site health check reads outside links. |
+| Jira, Slack | Only if you connect them. |
+| Sites your documents link to | Only when a site health check reads outside links. |
 
 It never calls SudoDocs, sends no usage data, and its pages load no fonts or scripts from other servers. One exception on the server side: if someone enters a website during [Guided setup](../saas-guide/user/guided-setup.md#your-website), the installation reads that site and may copy its free Google Fonts. A support bundle or usage report leaves only when you download and send it yourself.

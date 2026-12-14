@@ -1,7 +1,5 @@
 # AI provider
 
-*Both modes.*
-
 :::note[On-premises]
 On an on-premises installation there is no SudoDocs AI: connect your provider before using any AI tool. See the [Deployment Guide](../../deployment-guide/install.md#6-connect-your-ai-provider-then-github).
 :::
@@ -15,7 +13,7 @@ The **AI provider** page (**Admin > AI provider**) has two independent settings 
 
 ## Prerequisites
 
-* A paid plan (Public, Team or Professional), or an on-premises installation.
+* A paid plan (Public or Professional), or an on-premises installation.
 * System Administrator privileges.
 * An API key from your chosen provider(s).
 

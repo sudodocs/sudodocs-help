@@ -7,7 +7,7 @@ description: Run SudoDocs on your own Kubernetes cluster - what the on-premises 
 
 *On-premises installations. For using SudoDocs, the [Guides](../saas-guide/overview.md) apply to SudoDocs Cloud and on-premises alike.*
 
-SudoDocs on-premises runs the full product, Public docs and Team docs, on your own Kubernetes cluster, under a signed licence from SudoDocs. Your documents, code and AI calls stay inside your network and the services you connect.
+SudoDocs on-premises runs the full product on your own Kubernetes cluster, under a signed licence from SudoDocs. Your documents, code and AI calls stay inside your network and the services you connect.
 
 This guide covers installing and running the package. How to use each feature is in the [Guides](../saas-guide/overview.md); where on-premises differs, the page says so.
 
@@ -15,7 +15,7 @@ This guide covers installing and running the package. How to use each feature is
 
 | | SudoDocs Cloud | On-premises |
 |---|---|---|
-| **Plans and billing** | Plans, trial, seats bought in the app | None. The licence sets the seats, the modes and the end date. |
+| **Plans and billing** | Plans, trial, seats bought in the app | None. The licence sets the seats and the end date. |
 | **AI** | Your own provider on paid plans; SudoDocs' AI on Basic and the trial | Your own provider only. Connect it in **Admin > AI provider** before using any AI tool. |
 | **Published sites** | `name.sudodocs.app` or your own domain | `name.<your sites domain>`, served by your cluster |
 | **Updates** | Continuous | You upgrade with Helm when you choose |

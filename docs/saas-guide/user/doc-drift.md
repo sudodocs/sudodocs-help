@@ -1,7 +1,5 @@
 # Manage Docflows
 
-*In Public docs. Team docs checks documents against code instead: see [Drift and Triage](../team/user/drift-and-triage.md).*
-
 Docflows allows technical writers to review, edit, and assign automated documentation suggestions generated directly from engineering activity - either a Pull Request being opened or updated, or a Jira ticket moving to **Done**, **Resolved**, or **Closed**.
 
 > **Open in Author mode.** On a suggestion, **Open in Author mode** opens its files in your *documentation* repository as a new change, where you can keep editing them by hand with the live preview (see [Author mode](author-mode.md)). The suggestion stays as it is. You can also ask colleagues for a [review](reviews.md) of a suggestion: comment on a changed line or file, @mention people and give a verdict. A verdict is an opinion; it never changes the suggestion's status.

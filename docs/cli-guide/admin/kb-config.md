@@ -1,6 +1,6 @@
 # Knowledge Base
 
-*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+*For administrators.*
 
 CLI equivalents of [Admin Tasks → Knowledge Base](../../saas-guide/admin/kb-config.md). All commands are admin-only, same as the Knowledge Base tab.
 

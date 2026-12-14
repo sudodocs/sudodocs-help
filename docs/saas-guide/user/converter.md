@@ -1,7 +1,5 @@
 # Universal Converter
 
-*Both modes. In Team docs, see also [Converter in Team docs](../team/user/captures-and-tools.md#converter).*
-
 The Universal Converter translates documentation between markup languages, and builds reference pages from an API spec. Open **Converter** in the left menu. A switch at the top chooses the tool: **Convert file** or **Draft from spec**. Both build their result by code; AI is an option only for the introductions and missing descriptions of a reference page.
 
 ## Convert Document Formats

@@ -5,8 +5,6 @@ description: Keep your diagrams in one library (Mermaid, C4 and architecture, Pl
 
 # Diagrams
 
-*In Public docs. Team docs adds code checks and drawing from code: see [Team docs](../team/index.md).*
-
 **Diagrams** in the left menu is a library of the diagrams your team uses in its docs: architecture, behaviour, data, process and planning diagrams, kept in one place. The library keeps each diagram's versions, lets you edit it visually, and lets you insert it into any page from [Author mode](author-mode.md).
 
 ## The library

@@ -5,8 +5,6 @@ description: Create, publish, design, protect and measure docs sites from the te
 
 # Publish commands
 
-*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
-
 Everything in [Publish](../../saas-guide/publish/index.md) can be scripted. Sites are named by their address (`my-docs`) or id. Run `sudodocs publish --help` for the full list.
 
 ## Create and publish

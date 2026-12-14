@@ -5,8 +5,6 @@ description: Every SudoDocs feature sorted by how much it relies on AI, and whic
 
 # Where SudoDocs uses AI, and what checks it
 
-*Both modes.*
-
 Not every SudoDocs feature uses AI, and where AI is used, it is not left on its own. This page sorts every feature into one of three groups, so you can see what is repeatable, what is checked by code, and what still needs your judgment.
 
 ## The three groups
@@ -21,7 +19,7 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 
 ## Which AI runs
 
-* **Public, Team and Professional plans, and on-premises installations**, run every AI feature on **your own provider and key**. If none is connected, the feature stops and asks you to connect one. It never falls back to a SudoDocs key. See [AI provider](llm-provider.md).
+* **Public and Professional plans, and on-premises installations**, run every AI feature on **your own provider and key**. If none is connected, the feature stops and asks you to connect one. It never falls back to a SudoDocs key. See [AI provider](llm-provider.md).
 * **Basic and the trial** use SudoDocs' AI through [AI credits](plans.md#ai-credits-basic-and-the-trial-only).
 
 ## Features that need no AI
@@ -40,18 +38,11 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 | Release dashboard, Triage, Changelog page | Your releases and your sources. |
 | AsyncAPI and OpenRPC reference pages, code samples | Read from the file. |
 | Weekly docs health report | The site's health checks. |
-| Team docs: flagging requirements that cannot be tested | Fixed rules on the wording. |
 | Capture: recording, screenshot editor, redaction, text reading from images | Your clicks and a local text reader. |
 | Diagram visual builder, library and rendering | Your edits and the diagram engine. |
 | Slack, Jira and GitHub connections, pull request sync | The services' own events. |
 | Universal Converter: converting between Markdown, reStructuredText, AsciiDoc, HTML and Word | A standard document converter (Pandoc). The same input gives the same output. Nothing is saved. |
 | Universal Converter: reference page from an OpenAPI or Helm file | The page is computed from the file: operations, parameters, fields, responses and defaults are read, not written. A final check compares the page with the file. |
-| Team docs: checking a document against code | Names, routes, settings and files the document mentions are looked up in the code. Each gets a verdict with the file and line. |
-| Team docs: drift and pull request status | The same lookups, run again when the code or repository changes. A pull request gets a status; "Can't tell" never fails it. |
-| Team docs: requirement tracing and the Impact view | The ids and names written in documents and code. |
-| Team docs: planning documents for a piece of code | The code's folder and file names only. |
-| Team docs: publishing to Confluence or SharePoint, Word export | A fixed conversion. Anything that cannot be converted is kept as text and listed. A key or password stops it. |
-| Team docs: access and modes | Roles and settings. |
 | Plans, billing, licences, on-premises licence checks | Your plan. |
 | CLI and API | The same rules as the web app. |
 
@@ -59,9 +50,6 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 
 | Feature | What the AI does | What code checks |
 |---|---|---|
-| Team docs: checking behaviour a document describes | Finds statements about behaviour, picks the code to look at, and judges each statement. | A verdict of Confirmed or Contradicted is kept only if the line of code the model quotes is really in a file it was shown, and is not a comment. Anything else becomes "Can't tell". Statements are kept only if the document really says them. Files with secrets are never shown. |
-| Team docs: Suggest an update and Add to document | Rewrites the paragraph of a failing statement, or adds a short passage. | Only the paragraph in question or the added passage can change. No headings, links or HTML are added. Nothing holding a secret goes in or comes out. A person reads it in the document's change. |
-| Team docs: drafting | Writes documents from the code and your notes. | Every file is scanned for secrets before the model sees it, and a draft line holding one is removed. Nothing you wrote is replaced. The AI never approves. You can run a verification on the result. |
 | Start from code | Writes pages from a repository that has none. | Fact, name, number and exposure checks run in code before the Editor and before at most one rewrite. What a person must look at is listed per page. |
 | Docflows: drafts and edits | Writes and edits pages from a code change; the Editor reviews. | Changes are made as targeted edits. Past entries of a version-history page are restored if the model changes them. Names in code format that appear nowhere in the sources are flagged for the Editor. The Editor's approval comes from its blocking comments, not from the model saying "approved". A name in a draft that appears nowhere in the change, your notes or the code is a blocking comment made by code, so the draft is not approved. If the Editor's answer cannot be read, the draft is shown as not reviewed. |
 | Cross-references for new pages | Chooses the words that should link to another page. | The words must be on the page, outside headings, code and existing links. The target must be another page in the set. You apply each link. |

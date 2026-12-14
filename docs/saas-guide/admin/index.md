@@ -1,6 +1,6 @@
 # Admin Tasks in Public docs
 
-*In Public docs. For administrators.*
+*For administrators.*
 
 How a System Administrator sets up Public docs: the repositories, the knowledge base, the roles and the rules for published sites. The Admin pages appear in the left menu in this order.
 
@@ -15,9 +15,9 @@ Also for administrators in Public docs:
 * [Configure the Docflows webhook](doc-drift.md): Connect GitHub so merged pull requests start Docflows suggestions.
 * [API Specs](api-specs.md): Set where your OpenAPI specs live and which style rules check them.
 
-## Shared with Team docs
+## Your organization
 
-These Admin pages are the same in both modes: see **Your organization** in the menu on the left.
+These Admin pages are under **Your organization** in the menu on the left.
 
 * [Overview](overview.md): How much of SudoDocs is set up, the next step, seats and AI credits, and repository health. Opens first.
 * [AI provider](llm-provider.md): Connect your own AI provider for text and for embeddings.

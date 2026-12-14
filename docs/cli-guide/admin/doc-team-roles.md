@@ -1,6 +1,6 @@
 # Roles
 
-*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+*For administrators.*
 
 CLI equivalent of [Admin Tasks → Roles](../../saas-guide/admin/doc-team-roles.md). Admin-only, same as the Roles page.
 

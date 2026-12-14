@@ -5,8 +5,6 @@ description: Connect a repository, create a docs site, publish it, preview pull 
 
 # Create a site
 
-*In Public docs.*
-
 Creating a site is an administrator task. Open **Publish** in the left menu: it shows your sites as cards (with status, pages and warnings), your plan, and **Create a site**.
 
 ## Before you start

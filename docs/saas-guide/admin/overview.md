@@ -1,6 +1,6 @@
 # Admin Overview
 
-*Both modes. For administrators.*
+*For administrators.*
 
 **Admin > Overview** is the first page you see in Admin. It shows how much of SudoDocs your organization has set up, what to do next, and how much of your plan you're using.
 

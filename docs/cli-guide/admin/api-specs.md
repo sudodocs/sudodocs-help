@@ -4,7 +4,7 @@ sidebar_label: "API Specs"
 
 # API Specs in the CLI
 
-*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+*For administrators.*
 
 CLI equivalents of [Admin Tasks → API Specs](../../saas-guide/admin/api-specs.md): your spec list, dependency locations, and the settings for every spec. All commands are admin-only, same as the API Specs tab.
 

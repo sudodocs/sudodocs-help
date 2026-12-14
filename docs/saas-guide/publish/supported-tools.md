@@ -5,8 +5,6 @@ description: Which documentation tools and file formats Publish can build, and w
 
 # Supported docs tools
 
-*In Public docs.*
-
 Publish builds the repository you have. These are the tools and formats it reads. "Supported" means it is built and tested with real documentation repositories or realistic fixtures.
 
 | Docs tool or format | Found by | Navigation comes from | Notes |

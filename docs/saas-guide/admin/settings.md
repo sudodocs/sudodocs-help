@@ -1,6 +1,6 @@
 # Organization
 
-*Both modes. For administrators.*
+*For administrators.*
 
 :::note[On-premises]
 On an on-premises installation there is no subscription: the card shows that the organization runs under the installation's licence. See [Licence](../../deployment-guide/licence.md).

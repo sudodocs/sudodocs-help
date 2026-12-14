@@ -5,7 +5,7 @@ description: Connect Jira to draft docs and changelog items from tickets, and Sl
 
 # Connect Jira and Slack
 
-*In Public docs. For administrators. Team docs connects Jira, Confluence and SharePoint: see [Team docs](../team/index.md).*
+*For administrators.*
 
 Jira and Slack are under **Services** on **Admin > Connections**. Each shows whether it is connected, with **Connect** or **Manage**. GitHub is connected in the same page: see [Connections](connect-repos.md).
 

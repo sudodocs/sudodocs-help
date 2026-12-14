@@ -1,6 +1,6 @@
 # CLI Admin Tasks
 
-*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+*For administrators.*
 
 Command-line equivalents of every [SaaS Guide → Admin Tasks](../../saas-guide/admin/index.md) page - same settings, same effect, triggered from a terminal, a script, or a CI/CD pipeline instead of the dashboard. All commands here require the System Administrator role, same as the dashboard pages they mirror. See [Getting Started](../getting-started.md) first if you haven't installed or logged in to the CLI yet.
 

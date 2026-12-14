@@ -8,7 +8,7 @@ import styles from './index.module.css';
 // every new release in docs/changelog.md (see .claude/skills/changelog).
 const LATEST_UPDATE = {
   date: 'December 8, 2026',
-  summary: 'Team docs for your engineering documents, checked against the code; new plans; one Connections page; and an on-premises Deployment Guide.',
+  summary: 'New plans; one Connections page; and an on-premises Deployment Guide.',
   anchor: '2026-12-08',
 };
 

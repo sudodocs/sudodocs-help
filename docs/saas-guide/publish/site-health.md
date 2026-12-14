@@ -5,8 +5,6 @@ description: Check any public docs site for how well it works for people and for
 
 # Site health
 
-*In Public docs.*
-
 :::note[On-premises]
 On an on-premises installation, checking any public site by its address is not available; your own sites' health checks work. See the [Deployment Guide](../../deployment-guide/index.md).
 :::

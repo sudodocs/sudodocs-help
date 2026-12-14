@@ -5,8 +5,6 @@ description: List, inspect, edit and export captures, and manage the Mermaid dia
 
 # Capture and diagram commands
 
-*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
-
 Recording is done with the Chrome extension; these commands manage what you have already captured, and the diagram library.
 
 ## Captures

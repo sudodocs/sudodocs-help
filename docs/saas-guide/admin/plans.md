@@ -1,11 +1,11 @@
 ---
 title: Plan and billing
-description: Start a trial, choose or change a plan, add seats, cancel, and what happens to Team docs when a plan ends. AI credits on Basic and the trial.
+description: Start a trial, choose or change a plan, add seats, cancel, and what happens when a plan ends. AI credits on Basic and the trial.
 ---
 
 # Plan and billing
 
-*Both modes. For administrators.*
+*For administrators.*
 
 This page covers the tasks: starting, changing and ending a plan. What each plan includes and what it costs is on the [pricing page on sudodocs.com](https://sudodocs.com/#pricing).
 
@@ -15,12 +15,11 @@ This page covers the tasks: starting, changing and ending a plan. What each plan
 |---|---|
 | **Basic** | Free and permanent. One seat. Uses SudoDocs' AI through monthly credits. |
 | **Public** | [Public docs](../publish/index.md): publish docs sites, Author mode, API specs and the Converter. |
-| **Team** | [Team docs](../team/index.md): engineering documents checked against your code, with Triage and releases. |
-| **Professional** | Everything in Public and Team. |
+| **Professional** | Everything in Public, with more seats. |
 
 Every paid plan comes monthly or yearly, includes a number of seats, and can add more. Every paid plan uses your organization's [own AI provider](llm-provider.md) and includes single sign-on, SAML, SCIM, audit export, the CLI and the API.
 
-An on-premises installation has no plans or billing: its licence sets the seats and the modes. See the [Deployment Guide](../../deployment-guide/index.md).
+An on-premises installation has no plans or billing: its licence sets the seats. See the [Deployment Guide](../../deployment-guide/index.md).
 
 ## The free trial
 
@@ -28,7 +27,7 @@ A new organization starts a **14-day trial** with no card. The trial shows the p
 
 One trial is given per company email domain. If someone from your company already used it, a new organization starts on Basic instead, and the sign-up page says so.
 
-When the trial ends, the organization moves to **Basic** by itself. Nothing is deleted. Team docs becomes [read-only](#when-a-plan-ends) until you choose a plan with Team docs.
+When the trial ends, the organization moves to **Basic** by itself. Nothing is deleted.
 
 ## Choose a plan
 
@@ -67,8 +66,7 @@ If a payment fails, the plan shows **Past due** and keeps working while Paddle r
 
 ## When a plan ends
 
-- **Public docs**: published sites stay online. Sites beyond the Basic limit (the newest ones) stop rebuilding, and settings above the Basic limits stop applying at the next build. A protected site stays protected until you turn protection off.
-- **Team docs**: becomes **read-only**. Everyone can still open, search and read every document, and an administrator can **Export Team docs** from the notice at the top of the page. Choose a plan with Team docs to edit again.
+Published sites stay online. Sites beyond the Basic limit (the newest ones) stop rebuilding, and settings above the Basic limits stop applying at the next build. A protected site stays protected until you turn protection off.
 
 ## AI credits (Basic and the trial only)
 

@@ -5,8 +5,6 @@ description: What SudoDocs adds to every page so search engines and social netwo
 
 # Search and sharing
 
-*In Public docs.*
-
 Publish adds what search engines and social networks look for, using only what is true about the page.
 
 ## On every page

@@ -5,8 +5,6 @@ description: Monitor public docs sites on a schedule from the terminal.
 
 # Site health commands
 
-*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
-
 Organizations on a paid plan can monitor docs sites: see [Site health](../../saas-guide/publish/site-health.md). The one-off public check is a web page; monitors can be scripted.
 
 ```bash

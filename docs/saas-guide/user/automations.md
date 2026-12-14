@@ -5,16 +5,11 @@ description: See what SudoDocs does by itself, and turn on a weekly docs health 
 
 # Automations
 
-*Both modes.*
-
-**Tools > Automations** lists what runs by itself, whether it is on, and a **Manage** link to where you switch it.
-
-- **Public docs:** pull request updates, site health checks and fix proposals.
-- **Team docs:** checks after each change, and scheduled checks.
+**Tools > Automations** lists what runs by itself: pull request updates, site health checks and fix proposals. It shows whether each is on, with a **Manage** link to where you switch it.
 
 ## Weekly reports
 
-*In Public docs.* Each site can have two weekly reports. Both are off until an administrator turns them on, or a Writer when your organization lets Writers manage site settings. A report never edits your docs or publishes anything.
+Each site can have two weekly reports. Both are off until an administrator turns them on, or a Writer when your organization lets Writers manage site settings. A report never edits your docs or publishes anything.
 
 | Report | What you get | Cost |
 |---|---|---|

@@ -1,7 +1,5 @@
 # Compose Release Notes
 
-*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
-
 CLI equivalent of [User Tasks → Compose Release Notes](../../saas-guide/user/release-composer.md): a release's release notes queue, drafting from it, pushing the notes to your docs, and the optional settings (Deployment Tags and CSV Column Mappings). Available to any doc-team member.
 
 ## Release Notes Queue

@@ -7,7 +7,7 @@ description: Licence states and reminders, loading and renewing a licence, the u
 
 *On-premises installations.*
 
-The licence is a signed file from SudoDocs. It names your organization, the seats, the modes (Public docs, Team docs or both) and the period. It is checked offline: the installation never calls SudoDocs to check it.
+The licence is a signed file from SudoDocs. It names your organization, the seats, and the period. It is checked offline: the installation never calls SudoDocs to check it.
 
 You can rename the organization after the licence is loaded: the installation remembers which organization the licence matched, and a renewal with the old name still works.
 
@@ -47,9 +47,6 @@ The **Licence** page shows:
 
 ## Export
 
-While read-only, an administrator can still export everything as zip files. Signed in as an administrator, open:
-
-- `https://<host>/export/public-docs` while in Public docs, for what SudoDocs stores for Public docs;
-- `https://<host>/team/export` while in Team docs, for Team docs (see [what the Team export holds](../saas-guide/team/admin/read-only-export.md#export-team-docs)).
+While read-only, an administrator can still export everything as zip files. Signed in as an administrator, open `https://<host>/export/public-docs`. The zip files hold what SudoDocs stores.
 
 Your documents and pages also stay in your own repositories.

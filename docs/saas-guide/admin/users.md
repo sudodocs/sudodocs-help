@@ -1,6 +1,6 @@
 # Manage Users and Roles
 
-*Both modes. For administrators.*
+*For administrators.*
 
 :::note[On-premises]
 On an on-premises installation the licence sets the number of seats; there are no seats to buy. See [Licence](../../deployment-guide/licence.md).
@@ -18,17 +18,13 @@ SudoDocs utilizes Role-Based Access Control (RBAC) to secure your documentation 
 * **Reviewer**: Reads and comments on the items they are invited to; not a seat. Writers invite reviewers from an item (see [Reviews](../user/reviews.md)).
 * **Pending**: The default state for new users awaiting admin approval.
 
-## Access to each mode
-
-Besides their role, each person has a level in **Public docs** and in **Team docs**: **Writer**, **Reviewer** or **None**. Set it when you invite them, or later with **Change access** on the **Team** tab. See [Give people access to Team docs](../team/admin/access.md).
-
 ## Invite a Team Member
 
 Seat limits are determined by your active subscription plan.
 
 1. Open **Admin** in the left menu, then **Users**.
 2. Click **Invite User** (the **Invite New Member** dialog).
-3. Enter the user's email address, assign a role (Writer, Walkthrough Auditor, or System Administrator), and choose their level in **Public docs** and **Team docs** (Reviewer or Writer in at least one mode).
+3. Enter the user's email address, assign a role (Writer, Walkthrough Auditor, or System Administrator), and choose their level in **Public docs** (**Reviewer** or **Writer**).
 4. Click **Invite**.
 
 The invitee gets an email with a link. They can join with **Continue with Google** or by creating a SudoDocs password - see [Accept an Invitation](../user/sign-in.md#accept-an-invitation).
