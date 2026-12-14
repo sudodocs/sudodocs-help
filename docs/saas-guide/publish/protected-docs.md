@@ -140,7 +140,7 @@ If an organization moves to a lower plan, protected sites **stay protected**: do
 
 ## Via the CLI
 
-```
+```bash
 sudodocs publish protect SITE --password-stdin
 sudodocs publish protect SITE --password-stdin --path /internal/
 sudodocs publish protect-sso SITE ...

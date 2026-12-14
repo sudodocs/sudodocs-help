@@ -41,7 +41,7 @@ On a protected site, Ask AI works for signed-in readers and answers only from th
 
 ## Via the CLI
 
-```
+```bash
 sudodocs publish set SITE --ask-ai --ask-ai-cap 500
 sudodocs publish set SITE --no-ask-ai
 ```
