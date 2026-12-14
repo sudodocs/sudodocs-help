@@ -66,9 +66,24 @@ These live in your repository, in `sudodocs.json`, or are read from your docs to
 {
   "announcement": { "text": "Version 2 is out.", "href": "/changelog/", "label": "See what's new" },
   "navbar": { "cta": { "label": "Get an API key", "href": "https://example.com/signup" } },
-  "footer": { "text": "© Example", "columns": [{ "title": "Product", "links": [{ "label": "Pricing", "href": "https://example.com/pricing" }] }] }
+  "footer": { "text": "© Example", "columns": [{ "title": "Product", "links": [{ "label": "Pricing", "href": "https://example.com/pricing" }] }] },
+  "show_last_updated": true,
+  "show_authors": true,
+  "edit_in_sudodocs": true
 }
 ```
+
+### Page settings
+
+You can configure page display and footer settings in `sudodocs.json`:
+
+| Setting | Default | Description |
+|---|---|---|
+| `show_last_updated` | `true` | Shows the **Last updated** line at the foot of each page. Set to `false` to hide it. |
+| `show_authors` | `true` | Shows author names after the date on the **Last updated** line. |
+| `edit_in_sudodocs` | `true` | Shows the Edit in SudoDocs link on every page. Only your organization's writers and admins can use it to edit. |
+
+Changes take effect the next time the site is published.
 
 A page becomes a landing page with `layout: landing` and a `hero:` block in its front matter (title, subtitle, buttons, optional image).
 
