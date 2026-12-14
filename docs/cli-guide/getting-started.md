@@ -75,7 +75,7 @@ export SUDODOCS_API_KEY="sudo_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 export SUDODOCS_BASE_URL="https://api.sudodocs.com"   # optional, this is the default
 ```
 
-If no API key is found by any of these methods, every command exits immediately with `Error: Not logged in. Run \`sudodocs login\`, or set SUDODOCS_API_KEY / add api_key to sudodocs.yaml.`
+If no API key is found by any of these methods, every command exits immediately with ``Error: Not logged in. Run `sudodocs login`, or set SUDODOCS_API_KEY / add api_key to sudodocs.yaml.``
 
 ## Command Structure
 

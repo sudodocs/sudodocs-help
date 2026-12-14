@@ -4,7 +4,10 @@
     "light": "/img/logo.png"
   },
   "favicon": "/img/favicon.ico",
+  "edit_in_sudodocs": false,
+  "show_authors": false,
   "footer": {
+    "copyright": "Copyright © 2026 SudoDocs.",
     "columns": [
       {
         "title": "Docs",

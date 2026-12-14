@@ -45,7 +45,9 @@ sudodocs release-notes push 12 --repo 3 --dry-run
 sudodocs release-notes push 12 --repo 3
 ```
 
-Opens a pull request with draft 12 on the Changelog page of the site built from that repository - the page set for the site, or the repository's changelog or release-notes file or folder, or a new `changelog` page; see [Push to source](../../saas-guide/user/release-composer.md#push-to-source). The notes are written the way the page is written (Markdown, Mintlify `<Update>` entries, reStructuredText or AsciiDoc). The command prints the site, the file or files, and - when a new page is added to your navigation - the navigation file; when the pull request is open it says the page is live after the merge and the next publish. `--dry-run` only prints where it would go (one line per file). `--message` sets the commit message. The draft then follows the pull request.
+Opens a pull request with draft 12 on the Changelog page of the site built from that repository - the page set for the site, or the repository's changelog or release-notes file or folder, or a new `changelog` page; see [Push to source](../../saas-guide/user/release-composer.md#push-to-source). The notes are written the way the page is written (Markdown, Mintlify `<Update>` entries, reStructuredText or AsciiDoc).
+
+The command prints the site, the file or files, and - when a new page is added to your navigation - the navigation file; when the pull request is open it says the page is live after the merge and the next publish. `--dry-run` only prints where it would go (one line per file). `--message` sets the commit message. The draft then follows the pull request.
 
 To put them somewhere else for this push:
 
