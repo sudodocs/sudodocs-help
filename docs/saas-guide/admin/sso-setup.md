@@ -1,12 +1,10 @@
 # Configure Single Sign-On (SSO)
 
-*Both modes.*
-
 Organizations on a paid plan can enforce authentication through identity providers like Okta, Microsoft Entra ID or Auth0 using OpenID Connect (OIDC). Single sign-on is not in Basic or the trial. For SAML 2.0 and automatic user provisioning (SCIM), see [SAML and SCIM](sso-saml-scim.md). To protect your published documentation with your identity provider, see [Protected docs](../publish/protected-docs.md).
 
 ## Prerequisites
 
-* A paid plan (Public, Team or Professional), or an on-premises installation.
+* A paid plan (Public or Professional), or an on-premises installation.
 * System Administrator privileges.
 
 ## Configure your Identity Provider (IdP)

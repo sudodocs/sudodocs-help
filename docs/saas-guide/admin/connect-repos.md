@@ -5,9 +5,9 @@ description: Connect GitHub once, with the SudoDocs GitHub App or a token, then 
 
 # Connections
 
-*In Public docs. For administrators. Team docs has its own connections: see [Team docs](../team/index.md).*
+*For administrators.*
 
-**Admin > Connections** holds the outside accounts SudoDocs works with, and the repositories picked from them. Connections are kept per mode: what you connect in Public docs is not used by Team docs, and the other way round.
+**Admin > Connections** holds the outside accounts SudoDocs works with, and the repositories picked from them.
 
 The page has three parts:
 

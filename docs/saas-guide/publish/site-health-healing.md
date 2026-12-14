@@ -5,8 +5,6 @@ description: Let SudoDocs prepare fixes for the problems a health check finds in
 
 # Fix what Site health finds
 
-*In Public docs.*
-
 A health check tells you what is wrong. When SudoDocs can read the docs source of the site, it can also prepare the fixes in a **pull request**. You review the changes and merge them yourself: SudoDocs never merges anything.
 
 ## What it can fix

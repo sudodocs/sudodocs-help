@@ -32,7 +32,7 @@ An SMTP server or an internal relay. Sign-up confirmation, password resets, invi
 
 ## Network
 
-Outbound access to the services you connect: your AI provider's endpoint and GitHub, and optionally Jira, Slack, Confluence and SharePoint. SudoDocs calls no other address and never calls back to SudoDocs.
+Outbound access to the services you connect: your AI provider's endpoint and GitHub, and optionally Jira and Slack. SudoDocs calls no other address and never calls back to SudoDocs.
 
 ## From SudoDocs
 

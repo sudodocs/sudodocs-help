@@ -1,6 +1,6 @@
 # Security & SSO
 
-*Both modes. For administrators.*
+*For administrators.*
 
 CLI equivalent of [Admin Tasks → Security & SSO](../../saas-guide/admin/sso-setup.md). Admin-only, and on a paid plan - the same restriction the Single sign-on page has.
 

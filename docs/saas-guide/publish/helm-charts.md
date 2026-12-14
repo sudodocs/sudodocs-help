@@ -5,8 +5,6 @@ description: Register a Helm chart, check it, write missing value descriptions w
 
 # Helm charts
 
-*In Public docs. Team docs has a Helm charts tab on API Specs: see [API Specs in Team docs](../team/user/api-specs.md#helm-charts).*
-
 A Helm chart is a source of documentation, like an OpenAPI spec: you register it once, SudoDocs checks it, and it can appear on your published site as a **Helm reference** with one table per group of values.
 
 You find it under **API Specs** in the left menu, with the switch under the page title: **API specs | Helm charts**.

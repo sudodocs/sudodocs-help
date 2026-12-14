@@ -4,8 +4,6 @@ sidebar_label: "Changelog"
 
 # Changelog tool
 
-*In Public docs. Team docs: [Changelog in Team docs](../team/user/changelog.md).*
-
 Every release has a **release notes queue**: the list of what goes into its notes. Items reach it from:
 
 * **Docflows**: suggestions approved with **Include in release notes** - see [Manage Docflows](doc-drift.md#triage-suggestions).

@@ -4,7 +4,7 @@ sidebar_label: "Connect Services"
 
 # Connect Services in the CLI
 
-*In Public docs. For administrators. Team docs: see [Team docs: Admin Tasks](../team/admin.md).*
+*For administrators.*
 
 CLI equivalents of [Admin Tasks → Connect Services](../../saas-guide/admin/integrations.md). Admin-only, same as the Services tab.
 

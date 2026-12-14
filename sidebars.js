@@ -1,7 +1,7 @@
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 // One sidebar per navbar tab: Guides (saasSidebar) and CLI & API (cliSidebar).
 const sidebars = {
-  // Guides: shared sections first, then one category per mode, each with its own Admin and User tasks.
+  // Guides: shared sections first, then then Public Docs with its Admin and User tasks.
   saasSidebar: [
     'saas-guide/overview',
     {
@@ -97,50 +97,6 @@ const sidebars = {
         },
       ],
     },
-    {
-      type: 'category',
-      label: 'Team Docs',
-      collapsed: false,
-      link: {type: 'doc', id: 'saas-guide/team/index'},
-      items: [
-        {
-          type: 'category',
-          label: 'Admin Tasks',
-          collapsed: true,
-          link: {type: 'doc', id: 'saas-guide/team/admin/index'},
-          items: [
-            'saas-guide/team/admin/access',
-            'saas-guide/team/admin/connections',
-            'saas-guide/team/admin/settings',
-            'saas-guide/team/admin/document-types',
-            'saas-guide/team/admin/roles',
-            'saas-guide/team/admin/read-only-export',
-          ],
-        },
-        {
-          type: 'category',
-          label: 'User Tasks',
-          collapsed: false,
-          link: {type: 'doc', id: 'saas-guide/team/user/index'},
-          // The Team workflow in order: write, check, keep true, release, publish; then the tools.
-          items: [
-            'saas-guide/team/user/documents',
-            'saas-guide/team/user/new-documents',
-            'saas-guide/team/user/how-planning-works',
-            'saas-guide/team/user/writing',
-            'saas-guide/team/user/verify',
-            'saas-guide/team/user/drift-and-triage',
-            'saas-guide/team/user/releases',
-            'saas-guide/team/user/changelog',
-            'saas-guide/team/user/publishing',
-            'saas-guide/team/user/api-specs',
-            'saas-guide/team/user/diagrams',
-            'saas-guide/team/user/captures-and-tools',
-            'saas-guide/team/user/change-mode',
-          ],
-        },
-      ],
-    },
   ],
 
   // Deployment Guide: the on-premises package. Feature pages stay in the Guides and are shared with SudoDocs Cloud.
@@ -189,12 +145,6 @@ const sidebars = {
           items: ['cli-guide/user/releases', 'cli-guide/user/items', 'cli-guide/user/release-composer', 'cli-guide/user/api-readiness', 'cli-guide/user/converter', 'cli-guide/user/publish', 'cli-guide/user/helm-charts', 'cli-guide/user/edit', 'cli-guide/user/reviews', 'cli-guide/user/health', 'cli-guide/user/capture-diagrams'],
         },
       ],
-    },
-    {
-      type: 'category',
-      label: 'Team Docs',
-      collapsed: false,
-      items: ['cli-guide/team/admin', 'cli-guide/team/user'],
     },
   ],
 };

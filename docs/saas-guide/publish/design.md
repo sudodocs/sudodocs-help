@@ -5,8 +5,6 @@ description: Pick a skin and colours, start from a template, set the announcemen
 
 # Skins and reader settings
 
-*In Public docs.*
-
 The look of a site is set in the [Studio](studio.md) (the site's **Studio** tab, **Skin** mode). What readers can do on the site (feedback, sharing images, the edit link, Ask AI and your own analytics) is set on the site's **Readers** tab. This page describes both.
 
 ## Skins

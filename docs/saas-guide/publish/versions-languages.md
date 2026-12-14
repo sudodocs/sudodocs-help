@@ -5,8 +5,6 @@ description: Publish several versions of your docs and translations, with a swit
 
 # Versions and languages
 
-*In Public docs.*
-
 ## Versions
 
 Readers pick a version in the site header. The newest is served at the root; older versions live under their own address (for example `/2.0/`), with a notice that links to the latest.

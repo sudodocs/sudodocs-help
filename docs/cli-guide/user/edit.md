@@ -5,8 +5,6 @@ description: Write, review and publish pages from the terminal with sudodocs edi
 
 # Author mode commands
 
-*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
-
 `sudodocs edit` is [Author mode](../../saas-guide/user/author-mode.md) for the terminal. A **change** is a work branch; every save is a commit; review happens on the change's pull request. `CHANGE` below is a change id.
 
 ## A typical session

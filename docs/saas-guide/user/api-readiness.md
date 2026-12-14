@@ -1,7 +1,5 @@
 # Check your API specs (API Readiness)
 
-*In Public docs.*
-
 The API checks on the **API Specs** page validate your OpenAPI Specifications (OAS) against industry standards and your own style guide. It supports Swagger and Redocly workflows, and leverages AI to automatically repair technical syntax errors and improve content descriptions.
 
 ## Before You Start

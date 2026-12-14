@@ -1,7 +1,5 @@
 # Capture
 
-*In Public docs. Team docs: [Captures in Team docs](../team/user/captures-and-tools.md#captures).*
-
 :::note[On-premises]
 On an on-premises installation, load the Chrome extension unpacked and point it at your installation's address. See the [Deployment Guide](../../deployment-guide/index.md).
 :::
@@ -189,10 +187,6 @@ The address carries a key (`k=`) that belongs to that one capture. Without the r
 ### Replace the embed link
 
 If an embed address was shared somewhere it should not be, click **Replace embed link** in the editor and confirm. SudoDocs makes a new key at once. Pages that already embed the capture stop showing it until you paste the new embed code, so copy it again and update those pages.
-
-### Captures in Team docs
-
-A capture in Team docs has no public address: it opens only for signed-in members of your organization. Inside a Team document it plays as an embed. See [Team docs](../team/index.md).
 
 ## AI Credit Costs
 

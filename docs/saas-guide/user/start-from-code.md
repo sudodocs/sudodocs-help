@@ -5,8 +5,6 @@ description: Generate public documentation from a code repository, one type at a
 
 # Write docs from scratch with Start from code
 
-*In Public docs.*
-
 **Start from code** reads a code repository and drafts public documentation for it. It is for the product that has code and no documentation yet. You choose what to write one **type** at a time. The drafts then open in [Author mode](author-mode.md), where you review, edit and invite reviewers like any other change, and open **one pull request**. Nothing is published until a person merges it.
 
 > **This is a first draft.** SudoDocs writes only from facts it finds in your code, and it checks every page, but it cannot prove that a description of behavior is right. Read each page before you merge.

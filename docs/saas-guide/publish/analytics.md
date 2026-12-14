@@ -5,8 +5,6 @@ description: See who reads your docs, what they search for and which pages fail 
 
 # Analytics
 
-*In Public docs.*
-
 :::note[On-premises]
 Site analytics are not in the on-premises package. See the [Deployment Guide](../../deployment-guide/index.md).
 :::

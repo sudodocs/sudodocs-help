@@ -4,8 +4,6 @@ sidebar_label: Review and Push Docflows
 
 # Review and Push Docflows
 
-*In Public docs.*
-
 Docflows allows technical writers to review, edit, and assign automated documentation suggestions generated directly from engineering activity - a Pull Request or a Jira ticket. See [Manage Docflows](doc-drift.md) for how a suggestion is generated and reviewed before it reaches this queue.
 
 ## Find the Docflows on a Release

@@ -2,9 +2,7 @@
 
 The `sudodocs` CLI and its underlying Headless API let you do everything in the [Admin Tasks](admin/index.md) and [User Tasks](user/index.md) sections of this guide from a terminal, a script, or a CI/CD pipeline instead of the dashboard. This page covers the setup that applies no matter which of those tasks you're scripting.
 
-*Both modes.* Public docs commands are under [Public Docs](admin/index.md); Team docs commands start with `sudodocs team` and are under [Team Docs](team/admin.md).
-
-**The CLI and the API come with every paid plan** (see [Plan and billing](../saas-guide/admin/plans.md)). Use them to force a repository sync right after a deploy, replace a token from a secrets-rotation job, invite a new hire from your HR system, keep your style guide in version control, or stop a release in CI while a Team document is outdated, without opening a browser.
+**The CLI and the API come with every paid plan** (see [Plan and billing](../saas-guide/admin/plans.md)). Use them to force a repository sync right after a deploy, replace a token from a secrets-rotation job, invite a new hire from your HR system, keep your style guide in version control without opening a browser.
 
 ## Install the CLI
 
@@ -20,7 +18,6 @@ sudodocs --help
 
 Already installed? Upgrade to get new commands. Version 1.5.0 or later is needed for:
 
-* Team docs ([User Tasks](team/user.md) and [Admin Tasks](team/admin.md), `sudodocs team ...`).
 * [Connections](admin/connect-repos.md) (`sudodocs admin connections ...`) and [Roles](admin/doc-team-roles.md) (`sudodocs admin roles ...`).
 * [Scheduled fixes for a site](user/health.md) (`sudodocs publish healing`), and AI-written introductions and descriptions in the [converter](user/converter.md) (`sudodocs convert --ai`).
 

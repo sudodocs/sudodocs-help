@@ -5,8 +5,6 @@ description: "The left menu, Home, quick jump and the user menu: where everythin
 
 # Find your way around
 
-*Both modes.*
-
 Everything in SudoDocs is reached from the **left menu**. What you see depends on your role and plan: a locked item shows a **Paid plan** tag, and Reviewers only see **Reviews**.
 
 ## The left menu
@@ -30,7 +28,7 @@ Everything in SudoDocs is reached from the **left menu**. What you see depends o
 | | **Site health** | Check any public docs site: [Site health](../publish/site-health.md). |
 | **Admin** | **Overview**, **AI provider**, **Connections**, **Knowledge Base**, **Single sign-on**, **Users**, **Roles**, **Site rules**, **Organization** | For administrators only: see [Admin tasks](../admin/index.md). |
 
-This is the menu in Public docs. In Team docs the menu has its own items: see [Team docs](../team/index.md).
+
 
 Small numbers next to an item (for example the Docflows waiting for you) show what needs attention. **Collapse** at the bottom of the menu shrinks it to icons, and on a phone the menu opens from the menu button.
 

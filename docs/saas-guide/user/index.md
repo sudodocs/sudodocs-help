@@ -1,7 +1,5 @@
 # User Tasks in Public docs
 
-*In Public docs.*
-
 Comprehensive instructions for technical writers, developers, and product managers using SudoDocs to automate documentation workflows.
 
 New here? Start with:

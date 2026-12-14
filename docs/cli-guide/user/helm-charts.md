@@ -6,8 +6,6 @@ description: Register, check, describe and publish Helm charts from the terminal
 
 # Helm charts in the CLI
 
-*In Public docs. Team docs: see [Team docs: User Tasks](../team/user.md).*
-
 CLI equivalent of [Helm charts](../../saas-guide/publish/helm-charts.md). Registering and publishing charts needs the **System Administrator** role (`sudodocs admin charts`); running checks is open to Writers (`sudodocs chart-scan`).
 
 ## Register and publish charts

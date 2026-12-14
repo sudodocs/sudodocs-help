@@ -1,6 +1,6 @@
 # Connections
 
-*In Public docs. For administrators. Team docs: see [Team docs commands](../team/admin.md#connections).*
+*For administrators.*
 
 CLI equivalents of [Connections](../../saas-guide/admin/connect-repos.md). All commands are admin-only, same as the page.
 

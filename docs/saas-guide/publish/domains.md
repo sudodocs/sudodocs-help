@@ -5,8 +5,6 @@ description: Serve your docs on your own domain, such as docs.company.com.
 
 # Custom domains
 
-*In Public docs.*
-
 :::note[On-premises]
 On an on-premises installation, sites are served at `name.<your sites domain>`; connecting a customer's own domain is not automated. See the [Deployment Guide](../../deployment-guide/index.md).
 :::
