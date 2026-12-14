@@ -28,7 +28,7 @@ A **change** is one work branch with any number of files. Most writing starts on
 
 The editor uses the whole window: one bar at the top, the file list, your page and its preview. The app's left menu and top bar are hidden; **More actions > Show app menu** brings them back.
 
-**The top bar**, left to right: back, **Files** (shows or hides the list), the change's name (opens its branch, pull request and preview links) and status, **Source | Split | Preview**, comments, **More actions**, **Save** and **Open pull request**. Reviewers get **Approve** and **Request changes**, and an approved change shows **Publish** or **Merge**.
+**The top bar**, left to right: back, **Files** (shows or hides the list), the change's name (opens its branch and preview links) and status, **Source | Split | Preview**, comments, **View pull request** (when a pull request is open), **More actions**, **Save** and **Open pull request**. Reviewers get **Approve** and **Request changes**, and an approved change shows **Publish** or **Merge**.
 
 - **More actions** holds **Commands**, **Problems**, **Tools**, **Self review**, the Start from code links, **Show app menu** and **Discard change**. The panel for Problems, Tools and Self review opens only when you choose one.
 - **File list** with folders, lock icons, a dot on changed files and arrow-key navigation. Drag a file onto a folder to move it; links and navigation are updated. The **+** button holds **New page**, **New folder** and **Upload pages**.
@@ -37,7 +37,7 @@ The editor uses the whole window: one bar at the top, the file list, your page a
 - **Tabs** for several files. Each keeps its unsaved text. **Save all** commits everything at once.
 - **Source** and **Visual** modes for Markdown and MDX (Source for reStructuredText and AsciiDoc), with **Insert**, **Assist** and the formatting bar above the page, and a **live preview** in your site's own skin. The preview follows your unsaved text, including your navigation and variables.
 - **Insert** holds the extras: **Upload an image...** and **Move or rename page...** are in its Page group.
-- The review panel opens by itself the first time a change has open comments, if the window is wide enough. Your choice to open or close it is remembered.
+- The review panel opens by itself the first time a change has open comments, if the window is wide enough. Your choice to open or close it is remembered. It includes a **Preview site** link.
 - **Command palette** (Cmd or Ctrl + Shift + P), **Go to file** (Cmd or Ctrl + P), **Search in files** (Cmd or Ctrl + Shift + F), and a **Keyboard shortcuts** list.
 
 ### Who else is here
