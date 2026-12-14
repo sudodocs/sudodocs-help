@@ -29,7 +29,22 @@ Each row shows:
 
 ## Review and Push Workflow
 
-Click **Review** on any item, then **Push** when you are done. Like a pull request on GitHub, you see exactly what each file will change before it reaches your docs repository:
+You can push a draft directly from its Docflows card by clicking **Push to docs**, or click **Review** to inspect and edit the draft first.
+
+### Push directly from a Docflows card
+
+To open a pull request without opening full review details or approving the draft into a release first:
+
+1. Click **Push to docs** on the Docflows card.
+2. If you have multiple documentation repositories connected, select your destination repository.
+3. If any files in the draft are already present in your documentation repository, SudoDocs lists them. Select **Push anyway** to include them in the pull request.
+4. Click **Push to docs**. If any files in the draft are not marked as reviewed, SudoDocs prompts you to confirm before opening the pull request.
+
+Nothing is published until the pull request in your documentation repository is merged.
+
+### Review and edit before pushing
+
+Click **Review** on any item to inspect and edit the draft before pushing. Like a pull request on GitHub, you see exactly what each file will change before it reaches your docs repository:
 
 * **Target Repo Integration**: choose the documentation repository to publish to.
 * **Files**: every file in the suggestion, with how many lines are added (green) and removed (red). Click a file in the list to jump to it. Images are marked **image**.
