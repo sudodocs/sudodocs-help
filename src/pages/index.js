@@ -7,9 +7,9 @@ import styles from './index.module.css';
 // Newest Changelog release, shown as a strip on the home page. Update it with
 // every new release in docs/changelog.md (see .claude/skills/changelog).
 const LATEST_UPDATE = {
-  date: 'December 8, 2026',
-  summary: 'New plans; one Connections page; and an on-premises Deployment Guide.',
-  anchor: '2026-12-08',
+  date: 'December 16, 2026',
+  summary: 'SudoDocs Public Beta: write docs from your code, keep them current and publish them.',
+  anchor: '2026-12-16',
 };
 
 // Outline icons (Lucide, ISC licence), drawn in the current text colour.
