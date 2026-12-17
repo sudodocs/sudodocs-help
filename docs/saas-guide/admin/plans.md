@@ -14,8 +14,8 @@ This page covers the tasks: starting, changing and ending a plan. What each plan
 | Plan | What it is for |
 |---|---|
 | **Basic** | Free and permanent. One seat. Uses SudoDocs' AI through monthly credits. |
-| **Public** | [Public docs](../publish/index.md): publish docs sites, Author mode, API specs and the Converter. |
-| **Professional** | Everything in Public, with more seats. |
+| **Product Docs** | [Publish docs sites](../publish/index.md), Author mode, API specs and the Converter. |
+| **Professional** | Everything in Product Docs, with more seats. |
 
 Every paid plan comes monthly or yearly, includes a number of seats, and can add more. Every paid plan uses your organization's [own AI provider](llm-provider.md) and includes single sign-on, SAML, SCIM, audit export, the CLI and the API.
 

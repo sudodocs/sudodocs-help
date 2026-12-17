@@ -4,7 +4,7 @@ Organizations on a paid plan can enforce authentication through identity provide
 
 ## Prerequisites
 
-* A paid plan (Public or Professional), or an on-premises installation.
+* A paid plan (Product Docs or Professional), or an on-premises installation.
 * System Administrator privileges.
 
 ## Configure your Identity Provider (IdP)

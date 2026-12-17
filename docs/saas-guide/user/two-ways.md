@@ -1,11 +1,11 @@
 ---
 title: Write from scratch or maintain existing docs
-description: In Public docs, start one of two ways. Write documentation from your code when you have none, or keep an existing documentation repository up to date.
+description: In Product Docs, start one of two ways. Write documentation from your code when you have none, or keep an existing documentation repository up to date.
 ---
 
 # Write from scratch or maintain existing docs
 
-In Public docs there are two ways to start. Pick the one that matches where your documentation is today. You can use both: write the first version from your code, then keep it current with the same tools your team already uses.
+In Product Docs there are two ways to start. Pick the one that matches where your documentation is today. You can use both: write the first version from your code, then keep it current with the same tools your team already uses.
 
 | | **Write docs from scratch** | **Maintain an existing docs repository** |
 |---|---|---|

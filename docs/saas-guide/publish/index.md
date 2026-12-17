@@ -37,4 +37,4 @@ You do not need to migrate. Publish reads the repository you already have (see [
 
 ## Plans
 
-Publish is part of every plan that includes Public docs (Basic, the trial, Public and Professional), with different limits. See [Plans](../admin/plans.md).
+Publish is part of every plan that includes Product Docs (Basic, the trial, Product Docs and Professional), with different limits. See [Plans](../admin/plans.md).

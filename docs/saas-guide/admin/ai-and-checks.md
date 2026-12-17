@@ -19,7 +19,7 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 
 ## Which AI runs
 
-* **Public and Professional plans, and on-premises installations**, run every AI feature on **your own provider and key**. If none is connected, the feature stops and asks you to connect one. It never falls back to a SudoDocs key. See [AI provider](llm-provider.md).
+* **Product Docs and Professional plans, and on-premises installations**, run every AI feature on **your own provider and key**. If none is connected, the feature stops and asks you to connect one. It never falls back to a SudoDocs key. See [AI provider](llm-provider.md).
 * **Basic and the trial** use SudoDocs' AI through [AI credits](plans.md#ai-credits-basic-and-the-trial-only).
 
 ## Features that need no AI
