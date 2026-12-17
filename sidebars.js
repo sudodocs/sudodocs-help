@@ -1,7 +1,7 @@
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 // One sidebar per navbar tab: Guides (saasSidebar) and CLI & API (cliSidebar).
 const sidebars = {
-  // Guides: shared sections first, then then Public Docs with its Admin and User tasks.
+  // Guides: shared sections first, then Product Docs with its Admin and User tasks.
   saasSidebar: [
     'saas-guide/overview',
     {
@@ -27,7 +27,7 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: 'Public Docs',
+      label: 'Product Docs',
       collapsed: false,
       items: [
         {
@@ -115,7 +115,7 @@ const sidebars = {
     'cli-guide/getting-started',
     {
       type: 'category',
-      label: 'Public Docs',
+      label: 'Product Docs',
       collapsed: false,
       items: [
         {

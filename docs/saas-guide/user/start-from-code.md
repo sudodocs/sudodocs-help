@@ -13,7 +13,7 @@ description: Generate public documentation from a code repository, one type at a
 
 - A **code repository** added as **Code**. See [Connections](../admin/connect-repos.md). It does not need to be synced: Start from code reads it by itself.
 - A new, **empty documentation repository** connected as **Documentation**. You can choose it later, when you click **Draft**; you do not need it to read the code or to plan. From [Guided setup](guided-setup.md) you do not need one at all: see [Docs held by SudoDocs](#docs-held-by-sudodocs). Keep the documentation in its own repository: SudoDocs never writes into your code repository. An empty repository has nothing to sync, so it shows no **Sync now** button.
-- A plan with Public docs. On Basic and the trial, enough [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only); SudoDocs shows the cost before it starts each step.
+- A plan with Product Docs. On Basic and the trial, enough [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only); SudoDocs shows the cost before it starts each step.
 - Write access for the SudoDocs GitHub App on the documentation repository.
 
 If you connected the code repository before it had the permissions to read and write code and pull requests, remove it and connect it again so SudoDocs can read it.

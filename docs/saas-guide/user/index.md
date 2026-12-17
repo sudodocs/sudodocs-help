@@ -1,4 +1,4 @@
-# User Tasks in Public docs
+# User Tasks in Product Docs
 
 Comprehensive instructions for technical writers, developers, and product managers using SudoDocs to automate documentation workflows.
 

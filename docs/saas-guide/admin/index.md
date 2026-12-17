@@ -1,15 +1,15 @@
-# Admin Tasks in Public docs
+# Admin Tasks in Product Docs
 
 *For administrators.*
 
-How a System Administrator sets up Public docs: the repositories, the knowledge base, the roles and the rules for published sites. The Admin pages appear in the left menu in this order.
+How a System Administrator sets up Product Docs: the repositories, the knowledge base, the roles and the rules for published sites. The Admin pages appear in the left menu in this order.
 
 * [Connections](connect-repos.md): Connect GitHub repositories (with **Connect GitHub** or a token) and public websites, and sync them.
 * [Knowledge Base](kb-config.md): Configure the knowledge base and style guide SudoDocs writes to.
 * [Roles](doc-team-roles.md): Customize what the Information Architect, Technical Writer and Editor each prioritize and check for, with sample instructions.
 * [Site rules](publish-admin.md): What Writers may change on published sites, and the publishing policy.
 
-Also for administrators in Public docs:
+Also for administrators in Product Docs:
 
 * [Connect Jira and Slack](integrations.md): Bring Jira tickets and Slack messages into the Changelog, and send notices to Slack.
 * [Configure the Docflows webhook](doc-drift.md): Connect GitHub so merged pull requests start Docflows suggestions.
