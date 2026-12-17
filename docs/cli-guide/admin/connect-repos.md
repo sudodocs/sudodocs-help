@@ -78,7 +78,7 @@ sudodocs admin jobs cancel <job_id>
 
 Same as clicking the **Stop Sync** button that appears next to an in-progress sync's progress bar on the dashboard. The job ID is printed by `sudodocs sync` while it's running (`Waiting for SudoDocs worker (Job: ...)`).
 
-## Keep in Sync and Docs Branch
+## Sync Settings and Docs Branch {#keep-in-sync-and-docs-branch}
 
 ```bash
 sudodocs admin integrations keep-in-sync 42 --mode on-change
@@ -88,7 +88,7 @@ sudodocs admin integrations keep-in-sync 42 --docs-branch develop
 sudodocs admin integrations keep-in-sync 42 --default-branch
 ```
 
-Sets when SudoDocs re-reads a repository (`on-change`, `schedule` every `--every` hours, default 24, or `manual`) and, for a documentation repository, the branch it reads, checks and opens pull requests into. See [Keep in Sync](../../saas-guide/admin/connect-repos.md#keep-in-sync) and [Docs Branch](../../saas-guide/admin/connect-repos.md#docs-branch). `sudodocs admin integrations list` shows each repository's sync status and setting. The older `sudodocs admin integrations sync-schedule 42 --hours 24` still works: with `--hours` it sets a schedule, without it **Only when I click Sync**.
+Sets when SudoDocs re-reads a repository (`on-change`, `schedule` every `--every` hours, default 24, or `manual`) and, for a documentation repository, the branch it reads, checks and opens pull requests into. See [Sync Settings](../../saas-guide/admin/connect-repos.md#keep-in-sync) and [Docs Branch](../../saas-guide/admin/connect-repos.md#docs-branch). `sudodocs admin integrations list` shows each repository's sync status and setting. The older `sudodocs admin integrations sync-schedule 42 --hours 24` still works: with `--hours` it sets a schedule, without it **Only when I click Sync**.
 
 API: `POST /api/v1/admin/integrations/<id>/keep-in-sync` with `sync_mode` (`on_change`, `schedule`, `manual`), `sync_frequency_hours` and `docs_branch` (`""` for the default branch). `GET /api/v1/admin/integrations` includes a `sync` summary for each repository; `GET /api/v1/admin/status` includes each repository's `sync` state.
 

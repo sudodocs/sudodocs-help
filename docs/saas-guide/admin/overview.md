@@ -27,7 +27,7 @@ Some steps are marked:
 
 * **Team seats**: members and reviewers against your plan's seats and reviewer allowance, and how many are free.
 * **AI credits**: credits used this period and when they reset. On a paid plan AI runs on your own provider and there are no credits.
-* **Repositories**: whether SudoDocs can still reach each connected repository. A repository with an invalid, expired or revoked token, or limited access, is listed with the reason. Repositories that need a sync (behind GitHub, or never synced) are listed too. The **Needs attention** card shows only when something needs doing. Click **Manage repositories** to fix it - see [Keep in Sync](connect-repos.md#keep-in-sync).
+* **Repositories**: whether SudoDocs can still reach each connected repository. A repository with an invalid, expired or revoked token, or limited access, is listed with the reason. Repositories that need a sync (behind GitHub, or never synced) are listed too. The **Needs attention** card shows only when something needs doing. Click **Manage repositories** to fix it - see [Sync Settings](connect-repos.md#keep-in-sync).
 
 To get the same overview from a terminal, see [CLI Admin Tasks → Admin Status](../../cli-guide/admin/index.md#admin-status).
 

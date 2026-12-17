@@ -142,7 +142,7 @@ sudodocs repos list
 sudodocs repos request-sync 7
 ```
 
-`repos list` shows each repository with **Up to date**, **Behind GitHub: N commits** or **Not synced yet**, when it was last synced, and its Keep in sync setting. `request-sync` is **Let admins know**: it emails your organization's admins that the repository needs a sync (once a day per repository). Anyone on the doc team can use both. See [When a Repository Needs a Sync](../../saas-guide/user/doc-drift.md#when-a-repository-needs-a-sync). API: `GET /api/v1/repos`, `POST /api/v1/repos/<id>/request-sync`.
+`repos list` shows each repository with **Up to date**, **Behind GitHub: N commits** or **Not synced yet**, when it was last synced, and its sync setting. `request-sync` is **Let admins know**: it emails your organization's admins that the repository needs a sync (once a day per repository). Anyone on the doc team can use both. See [When a Repository Needs a Sync](../../saas-guide/user/doc-drift.md#when-a-repository-needs-a-sync). API: `GET /api/v1/repos`, `POST /api/v1/repos/<id>/request-sync`.
 
 ## Headless API
 
