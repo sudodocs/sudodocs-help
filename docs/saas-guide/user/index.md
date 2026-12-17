@@ -1,4 +1,4 @@
-# User Tasks in Public docs
+# User Tasks
 
 Comprehensive instructions for technical writers, developers, and product managers using SudoDocs to automate documentation workflows.
 
@@ -7,6 +7,18 @@ New here? Start with:
 * [Find your way around](find-your-way.md): the left menu, Home, quick jump and the user menu.
 * [Sign In and Create an Account](sign-in.md): Sign in with a password, Google, or company SSO; create an organization; accept an invitation; reset a forgotten password.
 * [Profile and Security](profile-security.md): Change your password, turn on two-factor authentication, and see your recent sign-ins.
+
+## Access Control and Roles
+
+SudoDocs uses role-based access control (RBAC). Your assigned organization role determines your access permissions across all tools and resources:
+
+* **System Administrator**: Full administrative control, including user management, billing, SSO configuration, and content editing.
+* **Writer**: Full content creation and editing permissions for documentation, release notes, diagrams, and conversion workflows.
+* **Walkthrough Auditor**: Access to audit and review capture walkthroughs and documentation assets.
+* **Reviewer**: Read and review access, including adding comments and reviewing Docflows or release notes.
+* **Pending**: Initial account state while awaiting administrator approval.
+
+All permissions are controlled by your account role. Per-mode access levels (such as separate Team Docs or Public Docs access levels) are no longer used.
 
 * [Write from scratch or maintain existing docs](two-ways.md): the two ways to use SudoDocs, and when to use each.
 * [Write docs from scratch with Start from code](start-from-code.md): draft public documentation from a code repository, one type at a time.
