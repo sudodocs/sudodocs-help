@@ -24,7 +24,7 @@ Seat limits are determined by your active subscription plan.
 
 1. Open **Admin** in the left menu, then **Users**.
 2. Click **Invite User** (the **Invite New Member** dialog).
-3. Enter the user's email address, assign a role (Writer, Walkthrough Auditor, or System Administrator), and choose their level in **Public docs** (**Reviewer** or **Writer**).
+3. Enter the user's email address, and assign a role (Writer, Walkthrough Auditor, Reviewer, or System Administrator).
 4. Click **Invite**.
 
 The invitee gets an email with a link. They can join with **Continue with Google** or by creating a SudoDocs password - see [Accept an Invitation](../user/sign-in.md#accept-an-invitation).

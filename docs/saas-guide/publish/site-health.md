@@ -65,7 +65,7 @@ Organizations on a paid plan or the trial can check their sites on a schedule: *
 - **Pause** and **Resume** a monitor, turn **Alerts** on or off, or **Remove** it (this deletes its history).
 - An email goes to the monitor's owner (or, if there is none, to the organization's administrators) only when there is a **new** serious problem, or when a site that was fine can no longer be reached.
 
-For a weekly summary of both scores, turn on the health report in [Automations](../user/automations.md).
+For a weekly summary of both scores, select your own published site and turn on its [weekly health report](../user/automations.md).
 
 Publish's **Start here** list and the Admin **Overview** both have a step for checking your site's health.
 

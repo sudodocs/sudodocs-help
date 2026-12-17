@@ -71,7 +71,7 @@ SudoDocs' Technical Writer makes the change, following your [Roles](../admin/doc
 
 ## When a Repository Needs a Sync
 
-SudoDocs drafts suggestions from its own copy of your repositories. When your docs repository has changed since SudoDocs last read it, Docflows and the Release Dashboard show a notice such as **acme/docs is 12 commits behind GitHub**. Click **Let admins know** to email your organization's admins (once a day per repository), or **Hide** to hide it for the day. Admins see **Sync now** instead. See [Keep in Sync](../admin/connect-repos.md#keep-in-sync).
+SudoDocs drafts suggestions from its own copy of your repositories. When your docs repository has changed since SudoDocs last read it, Docflows and the Release Dashboard show a notice such as **acme/docs is 12 commits behind GitHub**. Click **Let admins know** to email your organization's admins (once a day per repository), or **Hide** to hide it for the day. Admins see **Sync now** instead. See [Sync Settings](../admin/connect-repos.md#keep-in-sync).
 
 ## Keeping Documentation Written With Start from Code Up to Date
 

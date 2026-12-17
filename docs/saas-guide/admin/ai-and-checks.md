@@ -64,7 +64,6 @@ If an AI review step cannot read its own answer, the work is shown as "not revie
 | Diagram generation from text or an image | Draws a diagram. | Mermaid's own parser reads the result. A syntax error is sent back once; a diagram that still fails is shown with a warning and costs no credits. Names in the diagram that are not in your description are listed as a warning. You edit it in the visual builder. |
 | Smart screenshots and walkthrough captions | Writes captions and finds personal data that patterns cannot. | Code reads the words on the screenshot first and marks emails, keys, card and phone numbers. A quoted label in a caption stays only if it is on the screen. Personal data is replaced with demo values before the shot. |
 | API Readiness: AI fix | Rewrites the parts of a spec that the linter flagged. | The fixed file must keep every key, value and reference of the original; only wording and missing operation ids may change, or the fix is thrown away after one retry. The fixed spec is linted again and the before and after counts are shown. |
-
 | Weekly reader feedback report | Groups written comments into themes and suggests a change for each. | A theme is kept only if it points at comments and pages that exist. Comments are treated as data. It never edits your docs. |
 | Match my existing docs (Guided setup) | Reads a few pages of your docs repository and describes their style. | Used only as style advice; your Knowledge Base rules come first, and drafts are still checked against the code. |
 
@@ -79,8 +78,8 @@ Search uses embeddings from your own provider to rank pages. It finds text; it d
 
 ## Counts
 
-* **26 of 47** feature areas need no AI.
-* **19** use AI with checks in code.
+* **19 of 37** feature areas need no AI.
+* **16** use AI with checks in code.
 * **2** are AI-led (Doc Assistant drafting, and the review roles).
 
 ## Why this is more than a chat with an AI

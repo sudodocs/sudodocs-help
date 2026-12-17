@@ -125,7 +125,7 @@ If a documentation repository hasn't been synced since people changed it, Docflo
 
 These don't depend on syncing - they read GitHub directly when you use them: Docflows' [Check against your docs](../user/doc-drift.md#is-a-suggestion-still-needed), pushing pull requests to your repositories, and where release notes go in your docs. Capture, Diagrams, API Specs and the Converter don't use synced repositories.
 
-How often SudoDocs refreshes its copy is up to you - see [Keep in Sync](#keep-in-sync).
+How often SudoDocs refreshes its copy is up to you - see [Sync Settings](#keep-in-sync).
 
 ### What SudoDocs Learns About a Docs Repository
 
@@ -144,27 +144,27 @@ To see it, look under **Docs layout** on the repository: for example **Docusauru
 
 If a sync is taking longer than expected or was started by mistake, click **Stop sync** while the repository is syncing on **Admin > Connections**, and confirm. Progress is saved. If a sync is stuck, for example after a worker stopped, open **Manage** and click **Reset sync** to release it, then start again. A failed sync does not keep the repository locked. This works for any in-progress job, not just syncs - see [CLI Tasks → Organization](../../cli-guide/admin/settings.md#cancel-a-running-job) for the command-line equivalent.
 
-## Keep in Sync
+## Sync Settings {#keep-in-sync}
 
-Each repository has a **Keep in sync** setting that decides when SudoDocs re-reads it. Click **Manage** > **Keep in sync** on the repository, then choose under **Sync**:
+Each repository has **Sync settings** that decide when SudoDocs re-reads it. Click **Manage** on the repository, choose from the **Sync settings** list, then click **Save**:
 
 * **When it changes** (the default for documentation repositories): SudoDocs syncs after a pull request is merged into the repository - including the docs pull requests SudoDocs opens - and, within the hour, after any other change, such as a commit pushed straight to the branch. Merges close together are grouped: at most one sync every 30 minutes.
-* **On a schedule** (the default for code repositories: daily): every day, week, month, or a number of hours you choose - and only when the repository has new commits.
+* **On a schedule** (the default for code repositories: daily): every number of hours you enter in **Every (hours)** (24 unless you change it) - and only when the repository has new commits.
 * **Only when I click Sync now**: nothing happens on its own.
 
 Websites can sync on a schedule or by hand.
 
-> **Note**: Keep in sync isn't shown for spec/OpenAPI repositories - API Readiness reads the spec directly, so they don't need syncing.
+> **Note**: Sync settings aren't shown for spec/OpenAPI repositories - API Readiness reads the spec directly, so they don't need syncing.
 
 ### Sync Status
 
-Under **Sync**, each repository shows whether SudoDocs' copy is current, checked every hour:
+Each repository shows whether SudoDocs' copy is current, checked every hour:
 
 * **Up to date**: nothing new since the last sync.
 * **Behind GitHub: 12 commits**: the repository has changed since SudoDocs last read it.
 * **Not synced yet**: click **Sync now** to read it for the first time.
 
-It also shows when the repository was last synced and its Keep in sync setting. **Admin > Overview** lists the repositories that need a sync.
+It also shows when the repository was last synced and its sync setting. **Admin > Overview** lists the repositories that need a sync.
 
 Writers see a notice on **Docflows** and the **Release Dashboard** when a documentation repository is behind (for a repository set to **When it changes**, only if it hasn't caught up within the hour) or hasn't been synced yet - or when a code repository has been behind for a week. They can click **Let admins know**, which emails your organization's System Administrators (at most once a day per repository). Admins see **Sync now** in the notice instead.
 
@@ -174,7 +174,7 @@ A sync only reads what changed since the last one. A sync with nothing new is fr
 
 ### Docs Branch
 
-By default SudoDocs works with a documentation repository's default branch on GitHub, usually `main`. If your team writes docs on another branch, set it in **Manage** > **Keep in sync** under **Docs branch**. SudoDocs then uses that branch for everything:
+By default SudoDocs works with a documentation repository's default branch on GitHub, usually `main`. If your team writes docs on another branch, open **Manage** on the repository, enter it under **Docs branch** and click **Save**. SudoDocs then uses that branch for everything:
 
 * syncing,
 * Docflows' [Check against your docs](../user/doc-drift.md#which-version-of-your-docs-is-checked),

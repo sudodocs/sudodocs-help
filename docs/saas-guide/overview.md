@@ -42,7 +42,7 @@ Draft, review, and ship documentation from **Home** and the left menu: see [Find
 - [Reviews](user/reviews.md): comments, @mentions and outside reviewers on every tool.
 - [Doc Assistant](user/chat.md): ask questions about your code and docs.
 - [Releases](user/releases.md) and the [Release Dashboard](user/dashboards.md): your work and your team's, release by release.
-- [Automations](user/automations.md): weekly health and reader feedback reports.
+- [Weekly reports](user/automations.md): site health and reader feedback, sent each week.
 - [Docflows](user/doc-drift.md): documentation suggestions from pull requests and Jira tickets.
 - [Changelog](user/release-composer.md): every release's notes, collected from Docflows, Slack and Jira, drafted for you and pushed to your docs.
 - [Helm charts](publish/helm-charts.md): check a chart and publish a Helm reference.
