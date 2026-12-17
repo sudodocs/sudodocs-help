@@ -20,7 +20,6 @@ Everything in SudoDocs is reached from the **left menu**. What you see depends o
 | | **Publish** | Your docs sites: [Publish your docs](../publish/index.md). |
 | **Tools** | **Doc Assistant** | Ask about your code and docs: [Doc Assistant](chat.md). |
 | | **Docflows** | Documentation suggestions drafted from pull requests and Jira tickets: [Manage Docflows](doc-drift.md). |
-| | **Automations** | What runs by itself, and the weekly reports: [Automations](automations.md). |
 | | **Guided setup** | For administrators and Writers: [Guided setup](guided-setup.md). |
 | | **Converter** | Convert between formats, or draft a reference from an API spec: [Converter](converter.md). |
 | | **Diagrams** | The library of diagrams: [Diagrams](diagrams.md). |

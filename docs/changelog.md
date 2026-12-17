@@ -50,7 +50,7 @@ SudoDocs is free during the beta. For plans and pricing, see [sudodocs.com](http
 - **Analytics.** See who reads your docs, what they search for and which pages fail them, without cookies. See [Analytics](saas-guide/publish/analytics.md).
 - **Private docs.** Protect a site, or some folders, with a password, single sign-on or your own login page. See [Protected docs](saas-guide/publish/protected-docs.md).
 - **Validate and site health.** Find broken links, missing descriptions and API problems before you publish, and check any public docs site for how well it works for people and AI agents. SudoDocs can prepare fixes as a pull request. See [Validate](saas-guide/publish/validate.md) and [Site health](saas-guide/publish/site-health.md).
-- **Automations.** Turn on a weekly docs health report and a weekly summary of reader feedback for each site. See [Automations](saas-guide/user/automations.md).
+- **Weekly reports.** Turn on a weekly docs health report and a weekly summary of reader feedback for each site. See [Weekly reports](saas-guide/user/automations.md).
 
 ### For administrators
 

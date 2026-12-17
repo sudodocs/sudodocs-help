@@ -47,34 +47,6 @@ Specs with the same name and group form one API; the newest is shown at `/api/<n
 
 Writers can edit the descriptions in OpenAPI files in [Author mode](../user/author-mode.md): a live preview of the reference beside the text, problems listed with their line, and a **Describe the API** form for the title, version, summaries, descriptions, tags and parameters. **Insert > API endpoints table** adds a table of endpoints to a page that is rebuilt from the spec every time.
 
-## User administration API
-
-Administrators can invite users and manage organization membership through the Admin API. Organization access is governed entirely by user roles (`System Administrator`, `Writer`, `Walkthrough Auditor`, `Reviewer`).
-
-### Invite user
-
-`POST /admin/users/invite`
-
-Invites a user to your organization or updates their role.
-
-#### Request body
-
-| Parameter | Type | Required | Description |
-|---|---|---|---|
-| `email` | string | Yes | Email address of the invited user. |
-| `role` | string | Yes | Assigned role (`System Administrator`, `Writer`, `Walkthrough Auditor`, `Reviewer`). |
-
-Example request:
-
-```json
-{
-  "email": "writer@example.com",
-  "role": "Writer"
-}
-```
-
-> **Note:** The `POST /admin/access` endpoint and per-mode access level parameters (`team_level`, `public_level`) are deprecated and removed. Account permissions are determined solely by the assigned role.
-
 ## For AI tools
 
 Every API page has a Markdown copy, is listed in `llms.txt` and is searchable through the MCP server: see [AI-ready docs](ai-ready.md).
