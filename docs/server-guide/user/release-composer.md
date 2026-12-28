@@ -49,7 +49,7 @@ Each item is one spec's changes in one pull request: a file several specs share 
 
 For each, pick the **Release** and click **Include**: it joins that release's queue under **Developer Release Notes** and its sub-heading, and is drafted like every other item. Or click **Not needed**; **Marked Not needed** lists those, with **Bring back**. Taking an included item out of the queue (**Remove**) sends it back to **Incoming API changes**.
 
-Only merges into the branch the spec is read from count. Changes arrive through the GitHub webhook of the spec's repository, or the SudoDocs GitHub App. Missed one - for example a merge from before you set up the spec? Click **Check merged PR**, pick the repository, enter the pull request number and check it.
+Only merges into the branch the spec is read from count. Changes arrive through the GitHub webhook of the spec's repository, or polling. Missed one - for example a merge from before you set up the spec? Click **Check merged PR**, pick the repository, enter the pull request number and check it.
 
 ## Add to the Queue
 
