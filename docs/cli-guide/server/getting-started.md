@@ -1,19 +1,19 @@
 # Getting Started
 
-The `sudodocs` CLI and its underlying Headless API let you do everything in the [Admin Tasks](admin/index.md) and [User Tasks](user/index.md) sections of this guide from a terminal, a script, or a CI/CD pipeline instead of the dashboard. This page covers the setup that applies no matter which of those tasks you're scripting.
+The `sudodocs-server` CLI and its underlying Headless API let you do everything in the [Admin Tasks](admin/index.md) and [User Tasks](user/index.md) sections of this guide from a terminal, a script, or a CI/CD pipeline instead of the dashboard. This page covers the setup that applies no matter which of those tasks you're scripting.
 
-**The CLI and the API come with every paid plan** (see [Plan and billing](../../cloud-guide/admin/plans.md)). Use them to force a repository sync right after a deploy, replace a token from a secrets-rotation job, invite a new hire from your HR system, keep your style guide in version control without opening a browser.
+Use the CLI to force a repository sync right after a deploy, replace a token from a secrets-rotation job, invite a new hire from your HR system, keep your style guide in version control without opening a browser.
 
 ## Install the CLI
 
 ```bash
-pip install sudodocs-cli
+pip install sudodocs-server-cli
 ```
 
 Verify it installed correctly:
 
 ```bash
-sudodocs --help
+sudodocs-server --help
 ```
 
 Already installed? Upgrade to get new commands. Version 1.5.0 or later is needed for:
