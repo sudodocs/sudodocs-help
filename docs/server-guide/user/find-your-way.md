@@ -5,7 +5,7 @@ description: "The left menu, Home, quick jump and the user menu: where everythin
 
 # Find your way around
 
-Everything in SudoDocs is reached from the **left menu**. What you see depends on your role and plan: a locked item shows a **Paid plan** tag, and Reviewers only see **Reviews**.
+Everything in SudoDocs is reached from the **left menu**. What you see depends on your role: Reviewers only see **Reviews**.
 
 ## The left menu
 
