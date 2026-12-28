@@ -9,7 +9,7 @@ Keep a site, or part of one, private. Open **Publish**, choose the site, then **
 
 | Method | Plans | Good for |
 |---|---|---|
-| **A password** | Trial and paid plans | A few outside readers who share one password. |
+| **A password** | Trial and includeds | A few outside readers who share one password. |
 | **Single sign-on** (your identity provider) | Paid plans | Employees, and partner domains you choose, signing in with their company login. |
 | **Your own login page** | Paid plans | Readers who already sign in to your product or customer portal. |
 
@@ -148,4 +148,4 @@ sudodocs publish protection SITE
 sudodocs publish unprotect SITE
 ```
 
-See [Publish commands](../../cli-guide/cloud/user/publish.md#protect-a-site).
+See [Publish commands](../../cli-guide/desktop/user/publish.md#protect-a-site).

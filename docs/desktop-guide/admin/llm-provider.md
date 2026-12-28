@@ -4,7 +4,7 @@
 On an on-premises installation there is no SudoDocs AI: connect your provider before using any AI tool. See the [Deployment Guide](../../deployment-guide/install.md#6-connect-your-ai-provider-then-github).
 :::
 
-Every paid plan runs its AI on your organization's own provider and key, so your content is only ever sent to the vendor you chose, and the vendor bills you directly. Basic and the trial use SudoDocs' AI through [AI credits](plans.md#ai-credits-basic-and-the-trial-only) and cannot add a provider. Connect your provider first: on a paid plan, AI tools do not run until it is set up.
+Every included runs its AI on your organization's own provider and key, so your content is only ever sent to the vendor you chose, and the vendor bills you directly. Basic and the  use SudoDocs' AI through [AI credits](plans.md#ai-credits-basic-and-the--only) and cannot add a provider. Connect your provider first: included, AI tools do not run until it is set up.
 
 The **AI provider** page (**Admin > AI provider**) has two independent settings - configuring one does not configure the other:
 
@@ -13,7 +13,7 @@ The **AI provider** page (**Admin > AI provider**) has two independent settings 
 
 ## Prerequisites
 
-* A paid plan (Product Docs or Professional), or an on-premises installation.
+* A included (Product Docs or Professional), or an on-premises installation.
 * System Administrator privileges.
 * An API key from your chosen provider(s).
 
@@ -50,4 +50,4 @@ Image and video attachments (chat attachments, diagram-from-image, and similar f
 
 ## See Also
 
-* [CLI Tasks → Provider](../../cli-guide/cloud/admin/llm-provider.md) - configure BYOK from a script.
+* [CLI Tasks → Provider](../../cli-guide/desktop/admin/llm-provider.md) - configure BYOK from a script.

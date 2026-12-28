@@ -40,7 +40,7 @@ The AI fixes each file that has a problem (and, with the content audit, each fil
 
 When the AI fix writes or changes descriptions, summaries or titles, SudoDocs' Technical Writer writes them following your [Roles](../admin/doc-team-roles.md) instructions (when your API Specs settings apply your style guide), and its Editor reviews just that text against the original - for example, a description that promises something the spec doesn't state. If the Editor finds a blocking issue, the Writer rewrites only the flagged fields, once. The summary then shows **Descriptions reviewed by SudoDocs' Editor**, or **The Editor still has open issues with the descriptions this fix wrote** with what's left.
 
-**Credits.** The checks are free. On Basic and the trial, the AI fix and the content audit use [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only), in proportion to the size of the files. If there aren't enough credits, that spec gets the free checks only and its log says so; the other specs still run.
+**Credits.** The checks are free. On Basic and the , the AI fix and the content audit use [AI credits](../admin/plans.md#ai-credits-basic-and-the--only), in proportion to the size of the files. If there aren't enough credits, that spec gets the free checks only and its log says so; the other specs still run.
 
 ## Scan History
 

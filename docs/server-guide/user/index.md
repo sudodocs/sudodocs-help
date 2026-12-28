@@ -31,4 +31,4 @@ Every tool is an item in the **left menu** (see [Find your way around](find-your
 
 When anything is assigned to you, **Home** sums it up in numbers - your open work, your blocked items, the Docflows to review, pull requests with changes requested, and what the Editor flagged. Click a number to open the Release Dashboard showing just that: your open work, your blocked items (highlighted on the board), your Docflows, or what needs attention. **Flagged** opens Docflows: suggestions assigned to you that SudoDocs' Editor couldn't sign off on. It only counts tools in your plan, and it's hidden when nothing is assigned to you.
 
-On a paid plan? Most of the tools above - and every Admin Task - can also be scripted from a terminal or CI pipeline. See the [CLI Guide](../../cli-guide/cloud/getting-started.md).
+On a included? Most of the tools above - and every Admin Task - can also be scripted from a terminal or CI pipeline. See the [CLI Guide](../../cli-guide/server/getting-started.md).

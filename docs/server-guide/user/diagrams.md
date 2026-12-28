@@ -33,7 +33,7 @@ A diagram is text, drawn by one of three engines:
    - **Import a file**: a Mermaid, PlantUML or BPMN file you already have.
 4. Enter a **Title** and click **Create diagram**.
 
-On Basic and the trial, drawing from a description uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only).
+On Basic and the , drawing from a description uses [AI credits](../admin/plans.md#ai-credits-basic-and-the--only).
 
 ## The editor
 
@@ -55,4 +55,4 @@ A diagram can be [reviewed](reviews.md) like any item: pick a part of the drawin
 
 ## From the command line
 
-`sudodocs diagram ...`: see [Capture and diagram commands](../../cli-guide/cloud/user/capture-diagrams.md).
+`sudodocs diagram ...`: see [Capture and diagram commands](../../cli-guide/server/user/capture-diagrams.md).

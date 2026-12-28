@@ -26,7 +26,7 @@ Compares specs with each other, within the same docs version, and against your o
 For many findings SudoDocs prepares a change:
 
 - **Deterministic fixes** (a title, a link or anchor, an operation id, a tag style, shared `info` copied when specs agree).
-- **AI proposals** (a description or summary), checked against the spec before they are offered. On Basic and the trial a proposal uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only), and only when it is valid.
+- **AI proposals** (a description or summary), checked against the spec before they are offered. On Basic and the  a proposal uses [AI credits](../admin/plans.md#ai-credits-basic-and-the--only), and only when it is valid.
 
 Nothing is changed until you choose: **Open pull request** opens one pull request per repository.
 
@@ -40,4 +40,4 @@ Pick the branch or version to check. Versions made from branches and tags are ch
 sudodocs publish validate SITE
 ```
 
-See [Publish commands](../../cli-guide/cloud/user/publish.md).
+See [Publish commands](../../cli-guide/desktop/user/publish.md).

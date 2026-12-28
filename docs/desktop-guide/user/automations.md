@@ -10,7 +10,7 @@ Each site can have two weekly reports. Both are off until an administrator turns
 | Report | Where it is | What you get | Cost |
 |---|---|---|---|
 | **Docs health report** | **Site health**, with your site selected | The two [health scores](../publish/site-health.md) with their change since last week, new problems, how many were fixed, and five to do first. | No credits. |
-| **Triage reader feedback** | **Publish** > your site > **Readers** | The week's written comments grouped into themes, with the pages they are about and one suggested change for each. | 2 credits a run on Basic and the trial, at most 200 a month. |
+| **Triage reader feedback** | **Publish** > your site > **Readers** | The week's written comments grouped into themes, with the pages they are about and one suggested change for each. | 2 credits a run on Basic and the , at most 200 a month. |
 
 ### Turn one on
 

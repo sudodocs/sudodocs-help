@@ -83,4 +83,4 @@ sudodocs publish home acme-docs --file home.json  # publish a changed page
 sudodocs publish home acme-docs --off
 ```
 
-See [Publish commands](../../cli-guide/cloud/user/publish.md).
+See [Publish commands](../../cli-guide/desktop/user/publish.md).

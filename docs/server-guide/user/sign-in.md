@@ -1,10 +1,10 @@
 # Sign In and Create an Account
 
-SudoDocs offers three ways to sign in, all from the same page at [app.sudodocs.com/login](https://app.sudodocs.com/login):
+SudoDocs offers three ways to sign in:
 
 * **Email and password**: a SudoDocs password.
 * **Continue with Google**: your Google account.
-* **Sign in with company SSO**: your company's identity provider, on a paid plan where an administrator has [set up SSO](../admin/sso-setup.md).
+* **Sign in with company SSO**: your company's identity provider, included where an administrator has [set up SSO](../admin/sso-setup.md).
 
 Your organization's administrators choose which of these members can use - see [Sign-in Policy](../admin/users.md#set-the-sign-in-policy). After you sign in, System Administrators land on **Admin**, Walkthrough Auditors on [Capture](capture.md), Reviewers on **Reviews**, and everyone else on **Home**.
 
@@ -19,7 +19,7 @@ To start a new organization:
 
 You can't use SudoDocs until you confirm your email. The link works for 24 hours; if it expires, try to sign in and click **Send a new link**.
 
-When you confirm, SudoDocs creates your organization on a 14-day free trial and makes you its System Administrator.
+When you confirm, SudoDocs creates your organization on a 14-day free  and makes you its System Administrator.
 
 > **Note**: If a teammate has already invited your email, leave **Organization name** blank. Confirming your email joins you to their organization instead of creating a new one.
 

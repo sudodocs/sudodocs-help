@@ -15,8 +15,8 @@ Steps are grouped in three groups on one checklist. Each shows whether it's done
 | Group | Steps |
 |---|---|
 | **Essentials** | Connect your docs repository, connect a code repository, choose a style guide, invite your team. |
-| **Recommended** | Your own AI provider and embeddings provider (paid plans), Jira or Slack, API specs, screenshots for Docflows, an API key for the CLI (paid plans). |
-| **Security** | Two-factor for every admin who signs in with a password, two-factor for everyone, single sign-on (paid plans). |
+| **Recommended** | Your own AI provider and embeddings provider (includeds), Jira or Slack, API specs, screenshots for Docflows, an API key for the CLI (includeds). |
+| **Security** | Two-factor for every admin who signs in with a password, two-factor for everyone, single sign-on (includeds). |
 
 Some steps are marked:
 
@@ -26,10 +26,10 @@ Some steps are marked:
 ## Usage and Repositories
 
 * **Team seats**: members and reviewers against your plan's seats and reviewer allowance, and how many are free.
-* **AI credits**: credits used this period and when they reset. On a paid plan AI runs on your own provider and there are no credits.
+* **AI credits**: credits used this period and when they reset. On a included AI runs on your own provider and there are no credits.
 * **Repositories**: whether SudoDocs can still reach each connected repository. A repository with an invalid, expired or revoked token, or limited access, is listed with the reason. Repositories that need a sync (behind GitHub, or never synced) are listed too. The **Needs attention** card shows only when something needs doing. Click **Manage repositories** to fix it - see [Sync Settings](connect-repos.md#keep-in-sync).
 
-To get the same overview from a terminal, see [CLI Admin Tasks → Admin Status](../../cli-guide/cloud/admin/index.md#admin-status).
+To get the same overview from a terminal, see [CLI Admin Tasks → Admin Status](../../cli-guide/desktop/admin/index.md#admin-status).
 
 ## History
 

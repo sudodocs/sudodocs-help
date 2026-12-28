@@ -27,7 +27,7 @@ Before your first import, it's worth checking two optional settings that shape h
 3. **CSV Column Mappings**: map your tracker's CSV export headers (Jira, Linear, Asana, or anything else) to the fields SudoDocs looks for - Ticket ID/Key, Summary, and Description. Each of the three is independent and optional; leave any of them blank to fall back to common default header names (e.g. "Key"/"Issue key" for the ticket ID).
 4. Click **Save**.
 
-These settings are shared across every release's release notes for your org, not just the one you're currently viewing - see [CLI Tasks → Compose Release Notes](../../cli-guide/cloud/user/release-composer.md) to manage them from a script instead. Looking for Product Categories? Those are a Knowledge Base setting, shared with other AI features - see [Configure the Knowledge Base](../admin/kb-config.md#product-categories).
+These settings are shared across every release's release notes for your org, not just the one you're currently viewing - see [CLI Tasks → Compose Release Notes](../../cli-guide/desktop/user/release-composer.md) to manage them from a script instead. Looking for Product Categories? Those are a Knowledge Base setting, shared with other AI features - see [Configure the Knowledge Base](../admin/kb-config.md#product-categories).
 
 ## The Release Notes Queue
 
@@ -148,7 +148,7 @@ SudoDocs checks pull requests every 15 minutes, so allow a little time after the
 * **Release notes**: **A file with every release** - pick an existing file from the list (the ones that look like release notes come first) or type a new path to create it - or **A folder with one file per release** - pick or type the folder.
 * **Developer Release Notes (API changes)**: **Same file as the release notes** (the default), **Its own file with every release**, or **A folder with one file per release**. With its own file or folder, the draft's **Developer Release Notes** section goes there and the rest goes to the release notes file, in the same pull request. Use this when your API changelog lives apart from your product release notes, for example `docs/api/changelog.md`.
 
-Leave **Remember for this repository** on to use the same places for every later push to that repository, by anyone on your team. A file you pick or create must be a `.md`, `.mdx`, `.rst` or `.adoc` page. To set or reset these from a script, see [CLI Tasks → Compose Release Notes](../../cli-guide/cloud/user/release-composer.md#choose-where-release-notes-go).
+Leave **Remember for this repository** on to use the same places for every later push to that repository, by anyone on your team. A file you pick or create must be a `.md`, `.mdx`, `.rst` or `.adoc` page. To set or reset these from a script, see [CLI Tasks → Compose Release Notes](../../cli-guide/desktop/user/release-composer.md#choose-where-release-notes-go).
 
 ## The First Release of Docs Written From Scratch
 
@@ -158,4 +158,4 @@ Leave **Remember for this repository** on to use the same places for every later
 
 To always use the same page for a site, set it once. Open **Publish**, choose the site, then **Content** > **Navigation** and use the **Changelog page** card: type a path such as `docs/changelog.md` (the list suggests the pages of the live site) and click **Save**. Leave it empty and SudoDocs finds your changelog, or starts a `changelog` page. The page can be `.md`, `.mdx`, `.rst` or `.adoc`.
 
-This is a site setting, so it is for administrators - or Writers, when your organization lets them manage site settings. It takes effect at the next push; nothing is rebuilt. To set it from a script, see [CLI Tasks → Publish](../../cli-guide/cloud/user/publish.md).
+This is a site setting, so it is for administrators - or Writers, when your organization lets them manage site settings. It takes effect at the next push; nothing is rebuilt. To set it from a script, see [CLI Tasks → Publish](../../cli-guide/desktop/user/publish.md).

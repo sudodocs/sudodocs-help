@@ -2,7 +2,7 @@
 
 *For administrators.*
 
-Configure how the SudoDocs AI understands your product terminology, tone, and structure. Open **Admin > Knowledge Base**: it is four numbered cards - **Learn from your docs** (Auto-Learn), **Start from a style guide**, **Your own rules** and **Screenshot style** - and the **Product categories** list. See [CLI Tasks → Knowledge Base](../../cli-guide/cloud/admin/kb-config.md) for the command-line equivalent of everything on this page.
+Configure how the SudoDocs AI understands your product terminology, tone, and structure. Open **Admin > Knowledge Base**: it is four numbered cards - **Learn from your docs** (Auto-Learn), **Start from a style guide**, **Your own rules** and **Screenshot style** - and the **Product categories** list. See [CLI Tasks → Knowledge Base](../../cli-guide/server/admin/kb-config.md) for the command-line equivalent of everything on this page.
 
 ## Set Base Frameworks
 
@@ -31,7 +31,7 @@ List your product areas (one per line) to help the AI sort and place content. Th
 Define absolute laws for the AI regarding your brand: product ontology and taxonomy, tone and terminology rules, and structural writing instructions - as one free-form Markdown document. This is the mechanism for customizing your style guide on top of whichever Base Framework you selected above.
 
 1. On **Admin > Knowledge Base**, in **Your own rules**, click **Open setup** (the **Neural style overrides** page).
-2. Paste your content under **Your rules** - typically the combined contents of a product overview, a style guide, and writing instructions, each as its own `.md` file you already maintain elsewhere. (Scripting this instead? [CLI Tasks → Knowledge Base](../../cli-guide/cloud/admin/kb-config.md#neural-style-guide-overrides) uploads a local file directly.)
+2. Paste your content under **Your rules** - typically the combined contents of a product overview, a style guide, and writing instructions, each as its own `.md` file you already maintain elsewhere. (Scripting this instead? [CLI Tasks → Knowledge Base](../../cli-guide/server/admin/kb-config.md#neural-style-guide-overrides) uploads a local file directly.)
 3. Click **Save**.
 
 Auto-Learn (below) appends an **Auto-Learned Rules** section to this same box rather than overwriting it, so anything you've written by hand is preserved.

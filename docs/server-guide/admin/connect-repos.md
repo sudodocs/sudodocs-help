@@ -141,7 +141,7 @@ To see it, look under **Docs layout** on the repository: for example **Docusauru
 
 ## Cancel a Running Sync
 
-If a sync is taking longer than expected or was started by mistake, click **Stop sync** while the repository is syncing on **Admin > Connections**, and confirm. Progress is saved. If a sync is stuck, for example after a worker stopped, open **Manage** and click **Reset sync** to release it, then start again. A failed sync does not keep the repository locked. This works for any in-progress job, not just syncs - see [CLI Tasks → Organization](../../cli-guide/cloud/admin/settings.md#cancel-a-running-job) for the command-line equivalent.
+If a sync is taking longer than expected or was started by mistake, click **Stop sync** while the repository is syncing on **Admin > Connections**, and confirm. Progress is saved. If a sync is stuck, for example after a worker stopped, open **Manage** and click **Reset sync** to release it, then start again. A failed sync does not keep the repository locked. This works for any in-progress job, not just syncs - see [CLI Tasks → Organization](../../cli-guide/server/admin/settings.md#cancel-a-running-job) for the command-line equivalent.
 
 ## Sync Settings {#keep-in-sync}
 
@@ -169,7 +169,7 @@ Writers see a notice on **Docflows** and the **Release Dashboard** when a docume
 
 ### What a Sync Costs
 
-A sync only reads what changed since the last one. A sync with nothing new is free. On Basic and the trial, a sync uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only) in proportion to the files it reads, with a cap; a first sync, a change of branch and a website read everything. The sync's result says what it read and what it cost.
+A sync only reads what changed since the last one. A sync with nothing new is free. On Basic and the , a sync uses [AI credits](../admin/plans.md#ai-credits-basic-and-the--only) in proportion to the files it reads, with a cap; a first sync, a change of branch and a website read everything. The sync's result says what it read and what it cost.
 
 ### Docs Branch
 
@@ -187,7 +187,7 @@ Click **Manage** > **Remove** on the repository and confirm. SudoDocs deletes it
 
 ## See Also
 
-* [CLI Tasks → Connections](../../cli-guide/cloud/admin/connect-repos.md) - script every action on this page.
+* [CLI Tasks → Connections](../../cli-guide/server/admin/connect-repos.md) - script every action on this page.
 * [Configure Webhooks and Screenshot Settings for Docflows](doc-drift.md) - the other repository-level configuration, for automated documentation suggestions rather than search/RAG.
 
 ## Track Pull Request Reviews

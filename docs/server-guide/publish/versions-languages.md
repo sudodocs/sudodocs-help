@@ -15,11 +15,11 @@ SudoDocs finds versions in three ways:
 - **Branches and tags**: **Publish** > your site > **Sources** > **Versions** adds a version from a branch or a tag of the repository.
 - **`versions` in `sudodocs.json`**, which also lets you list tags for MkDocs sites that use `mike`.
 
-You can **rename** any version (for example "v3 (current)"). Older versions point their canonical address at the latest page so search engines do not index every copy. The trial and the paid plans keep up to 5 versions; Basic has one.
+You can **rename** any version (for example "v3 (current)"). Older versions point their canonical address at the latest page so search engines do not index every copy. The  and the includeds keep up to 5 versions; Basic has one.
 
 ## Languages
 
-Translations work for Docusaurus, MkDocs, Mintlify and `sudodocs.json`. The default language is served at the root and the others under `/<code>/`. A language menu appears in the header, search covers each language separately, and right-to-left languages (Arabic, Hebrew, Persian, Urdu) are marked as such (the Docs, Midnight and Editorial skins lay the page out right to left). The sitemap lists each page with its language alternates. The trial and the paid plans include 3 languages; Basic has one.
+Translations work for Docusaurus, MkDocs, Mintlify and `sudodocs.json`. The default language is served at the root and the others under `/<code>/`. A language menu appears in the header, search covers each language separately, and right-to-left languages (Arabic, Hebrew, Persian, Urdu) are marked as such (the Docs, Midnight and Editorial skins lay the page out right to left). The sitemap lists each page with its language alternates. The  and the includeds include 3 languages; Basic has one.
 
 Translations follow the latest version. Older versions are not translated.
 

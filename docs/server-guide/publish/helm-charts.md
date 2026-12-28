@@ -41,7 +41,7 @@ SudoDocs reads the files only; it does not run `helm`. A value read through a te
 
 ## Descriptions with AI
 
-On a result, **Suggest descriptions** writes one sentence for each value that has none (up to 25). It uses only the chart's own files: the value's name, type, default and the template lines that read it. A sentence that adds a number or a name that is not in those files is dropped. On Basic and the trial it uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only) for each value that gets a description.
+On a result, **Suggest descriptions** writes one sentence for each value that has none (up to 25). It uses only the chart's own files: the value's name, type, default and the template lines that read it. A sentence that adds a number or a name that is not in those files is dropped. On Basic and the  it uses [AI credits](../admin/plans.md#ai-credits-basic-and-the--only) for each value that gets a description.
 
 You choose which sentences to keep, see the difference, and then **Open pull request**, which adds only `# -- ...` comment lines to `values.yaml`, or download the file.
 
@@ -52,7 +52,7 @@ You choose which sentences to keep, see the difference, and then **Open pull req
 
 Each published chart gets a page with its version, its dependencies and one table per top-level key (value, type, default, description), with a link to every value and the default `values.yaml`. The pages are in the site's search, `llms.txt`, Markdown copies, the MCP server and Ask AI like any other page.
 
-If a chart breaks later, the earlier good page stays and the build says so. A chart with errors is never published. Plans: one chart on Basic, ten on the trial and the paid plans.
+If a chart breaks later, the earlier good page stays and the build says so. A chart with errors is never published. Plans: one chart on Basic, ten on the  and the includeds.
 
 ## Write the descriptions in Author mode
 
@@ -64,4 +64,4 @@ A check can be [reviewed](../user/reviews.md) like other items: comment on a fin
 
 ## From the command line
 
-See [Helm charts commands](../../cli-guide/cloud/user/helm-charts.md).
+See [Helm charts commands](../../cli-guide/server/user/helm-charts.md).

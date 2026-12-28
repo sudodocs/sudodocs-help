@@ -24,8 +24,7 @@ These Admin pages are under **Your organization** in the menu on the left.
 * [Single sign-on](sso-setup.md): Sign in to SudoDocs with OpenID Connect, or with [SAML and SCIM](sso-saml-scim.md).
 * [Users](users.md): Invite and remove members, assign roles, manage members' sign-in and two-factor, and set the sign-in policy.
 * [Organization](settings.md): Your plan, API keys, and deleting the organization.
-* [Plan and billing](plans.md): Start a trial, choose or change a plan, add seats, cancel.
 
 Your own password and two-factor settings are on [Profile and security](../user/profile-security.md), not in Admin.
 
-Every task above, and most [User Tasks](../user/index.md) too, has a scriptable equivalent on a paid plan: see the [CLI Guide](../../cli-guide/cloud/getting-started.md) to automate them from the command line or CI/CD pipelines instead of the dashboard.
+Every task above, and most [User Tasks](../user/index.md) too, has a scriptable equivalent included: see the [CLI Guide](../../cli-guide/server/getting-started.md) to automate them from the command line or CI/CD pipelines instead of the dashboard.

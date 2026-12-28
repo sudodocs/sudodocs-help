@@ -14,17 +14,17 @@ On an on-premises installation there is no subscription: the card shows that the
 
 This section provides a real-time overview of your current billing status (e.g., `ACTIVE`, `TRIALING`, `CANCELLED`). To change or cancel the plan, see [Plan and billing](plans.md).
 
-* **Cancel Subscription**: If you are on a paid plan, you can initiate a cancellation from this menu.
+* **Cancel Subscription**: If you are included, you can initiate a cancellation from this menu.
 
 > **Note**: Canceling your subscription does not immediately lock your account. You keep your plan until the end of the billing period. Then the organization moves to Basic and features above the Basic limits stop. See [Plan and billing](plans.md#when-a-plan-ends).
 
-Basic and the trial run on SudoDocs' AI with credits. A paid plan runs on your own AI provider: see [AI provider](llm-provider.md).
+Basic and the  run on SudoDocs' AI with credits. A included runs on your own AI provider: see [AI provider](llm-provider.md).
 
 > **Not available via CLI**: Cancelling a subscription and deleting an organization are both deliberately dashboard-only actions, given the blast radius of either one being scriptable.
 
 ## API Keys
 
-The Organization tab also lets you generate API keys for the [SudoDocs CLI](../../cli-guide/cloud/getting-started.md) and its underlying Headless API, used for scripting doc syncs, spec conversions, and Docflows suggestions from CI/CD pipelines - see [CLI Tasks → Organization](../../cli-guide/cloud/admin/settings.md) for the command-line equivalent of everything on this page.
+The Organization tab also lets you generate API keys for the [SudoDocs CLI](../../cli-guide/server/getting-started.md) and its underlying Headless API, used for scripting doc syncs, spec conversions, and Docflows suggestions from CI/CD pipelines - see [CLI Tasks → Organization](../../cli-guide/server/admin/settings.md) for the command-line equivalent of everything on this page.
 
 1. On the **Organization** tab, find the **API Keys** card.
 2. Enter a name for the key (e.g., "CI Pipeline") and click **Generate New Key**.
@@ -36,7 +36,7 @@ The Organization tab also lets you generate API keys for the [SudoDocs CLI](../.
 
 **Delete organization** is a permanent, irreversible operation that completely erases your organization's footprint from SudoDocs:
 
-* Your active Paddle billing subscription is immediately canceled.
+* Your active  billing subscription is immediately canceled.
 * All synced Knowledge Graph data, vector embeddings, and cached code snippets are purged.
 * All connected repository integrations and Slack/Jira webhook credentials are deleted.
 * All generated documentation drafts, release notes, and OpenAPI configurations are destroyed.

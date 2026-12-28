@@ -9,7 +9,7 @@ The look of a site is set in the [Studio](studio.md) (the site's **Studio** tab,
 
 ## Skins
 
-A skin is the layout and typography of the whole site. In **Skin** mode, pick one of the cards; the preview next to them shows your own pages in that skin once the site is published, or a sample site before that. The trial and the paid plans can use all seven; Basic uses **Manual**.
+A skin is the layout and typography of the whole site. In **Skin** mode, pick one of the cards; the preview next to them shows your own pages in that skin once the site is published, or a sample site before that. The  and the includeds can use all seven; Basic uses **Manual**.
 
 | Skin | Feel |
 |---|---|
@@ -27,7 +27,7 @@ Press **Apply** to put the skin on the live site. It changes within a minute and
 
 ## Colours and type
 
-Under **Colours and type**, pick an **Accent colour** and one for dark mode (**Accent in dark mode**). On the trial and the paid plans you can also set the **Corner radius** and name your own **Body font** and **Heading font**. A font you name yourself must be installed on the reader's device (a system font). Fonts copied from your website in [Guided setup](../user/guided-setup.md#your-website) are served by your site itself; sites load no fonts from other servers. **Reset colours** goes back to the skin's own.
+Under **Colours and type**, pick an **Accent colour** and one for dark mode (**Accent in dark mode**). On the  and the includeds you can also set the **Corner radius** and name your own **Body font** and **Heading font**. A font you name yourself must be installed on the reader's device (a system font). Fonts copied from your website in [Guided setup](../user/guided-setup.md#your-website) are served by your site itself; sites load no fonts from other servers. **Reset colours** goes back to the skin's own.
 
 ## Start from a template
 
@@ -100,8 +100,8 @@ Open **Publish**, choose the site, then **Readers**. Changes here apply to the l
 
 ### The "Built with SudoDocs" badge
 
-The footer shows a "Built with SudoDocs" badge. Hide it on the trial and the paid plans with **Hide the SudoDocs badge** in **Skin** mode.
+The footer shows a "Built with SudoDocs" badge. Hide it on the  and the includeds with **Hide the SudoDocs badge** in **Skin** mode.
 
 ### Your own visitor analytics
 
-Sites on a paid plan can also load Plausible or Google Analytics 4. See [Analytics](analytics.md#your-own-analytics-tool).
+Sites included can also load Plausible or Google Analytics 4. See [Analytics](analytics.md#your-own-analytics-tool).

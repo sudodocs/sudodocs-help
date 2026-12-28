@@ -96,7 +96,7 @@ Suggestions can wait a while, and in the meantime your docs move on - a writer m
 
 The result lists each file, with when it was checked.
 
-Comparing the text is free. When your docs changed since the suggestion was written, the lines no longer match exactly, so SudoDocs also reads both versions to see whether your docs already say the same thing in other words - the file is then marked **already in your docs (in other words)**, with the reason, and the suggestion is **probably** in your docs. On Basic and the trial this uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only) for each suggestion that needs it, and is skipped (text check only) when credits run out.
+Comparing the text is free. When your docs changed since the suggestion was written, the lines no longer match exactly, so SudoDocs also reads both versions to see whether your docs already say the same thing in other words - the file is then marked **already in your docs (in other words)**, with the reason, and the suggestion is **probably** in your docs. On Basic and the  this uses [AI credits](../admin/plans.md#ai-credits-basic-and-the--only) for each suggestion that needs it, and is skipped (text check only) when credits run out.
 
 When you push a suggestion, files the check found already in your docs are left out - the push dialog lists them, and **Push them anyway** includes them.
 
@@ -123,7 +123,7 @@ When your administrator has set up [screenshots for Docflows](../admin/doc-drift
 * If an existing screenshot in your docs is now out of date, the list says **Replaces** that image - the new screenshot updates it in place, so every page that uses it gets the new one.
 * To take more, tick pages in the list, or type or pick any page of your app in **Add a page**, then click **Take selected screenshots**.
 
-A screenshot taken after the draft was written isn't used in any file yet. In the review, choose the file under the image and click **Insert into file** - SudoDocs adds the image with the right syntax and path for that page. On Basic and the trial, planning a pull request's screenshots and each screenshot's personal-data check use [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only).
+A screenshot taken after the draft was written isn't used in any file yet. In the review, choose the file under the image and click **Insert into file** - SudoDocs adds the image with the right syntax and path for that page. On Basic and the , planning a pull request's screenshots and each screenshot's personal-data check use [AI credits](../admin/plans.md#ai-credits-basic-and-the--only).
 
 ## Sync and Push Updates
 

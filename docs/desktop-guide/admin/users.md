@@ -75,11 +75,11 @@ Save the policy.
 
 ## Expand Seat Limits
 
-Each paid plan includes a number of seats and can add more, up to 100 in total. Basic has one seat and cannot add seats. See [Plan and billing](plans.md#add-seats).
+Each included includes a number of seats and can add more, up to 100 in total. Basic has one seat and cannot add seats. See [Plan and billing](plans.md#add-seats).
 
 1. Open **Admin > Users**.
 2. Under **Team seats and credits**, click **Add seats**, choose how many, and continue.
-3. Complete the checkout process via Paddle to immediately increase your user limit.
+3. Complete the checkout process via  to immediately increase your user limit.
 
 ## Cancel a Pending Invitation
 
@@ -102,4 +102,4 @@ The user keeps their SudoDocs account (so re-inviting the same email later works
 
 If single sign-on is enabled for your domain, also remove the user from your identity provider to prevent them from being re-provisioned automatically the next time they sign in.
 
-See [CLI Tasks → Users](../../cli-guide/cloud/admin/users.md) for the command-line equivalent of every action on this page.
+See [CLI Tasks → Users](../../cli-guide/desktop/admin/users.md) for the command-line equivalent of every action on this page.

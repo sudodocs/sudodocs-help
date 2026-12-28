@@ -46,4 +46,4 @@ Once connected, the service shows **Connected**.
 
 ## See Also
 
-* [CLI Tasks → Connect Services](../../cli-guide/cloud/admin/integrations.md): connect Jira or Slack from a script.
+* [CLI Tasks → Connect Services](../../cli-guide/desktop/admin/integrations.md): connect Jira or Slack from a script.

@@ -33,7 +33,7 @@ Changes apply to everything written afterward - you don't configure each tool se
 
 > **Note:** A skill changes only the *judgment* part of each role: what to prioritize and check. The structural contract that keeps SudoDocs' review pipeline working - what format each role responds in, how a draft moves between roles - stays fixed, so nothing you write here can break the pipeline itself.
 
-> **Note:** If you set role instructions with the [CLI or API](../../cli-guide/cloud/admin/doc-team-roles.md), that text is used instead of the uploaded files until you clear it. The card says so.
+> **Note:** If you set role instructions with the [CLI or API](../../cli-guide/desktop/admin/doc-team-roles.md), that text is used instead of the uploaded files until you clear it. The card says so.
 
 ## Public-Facing Documentation
 
@@ -120,4 +120,4 @@ Skill files apply the next time a draft is generated - editing them doesn't retr
 * [Author mode](../user/author-mode.md) - the manually-initiated path through this same pipeline.
 * [Manage Docflows](../user/doc-drift.md) - the automatically-initiated path through this same pipeline.
 * [Changelog](../user/release-composer.md) - release notes written by the Technical Writer and checked by the Editor.
-* [CLI Tasks → Roles](../../cli-guide/cloud/admin/doc-team-roles.md) - script role instruction changes.
+* [CLI Tasks → Roles](../../cli-guide/desktop/admin/doc-team-roles.md) - script role instruction changes.

@@ -40,7 +40,7 @@ New settings that change what is built (the repository, branch, folders, the API
 
 ## Previews of pull requests
 
-With previews on (trial and paid plans), every pull request gets a preview site at its own address, marked as not for search engines, and the pull request gets a status and a comment with the link. Pull requests from forks need an approval first (**Approve** in **History > Previews**). Closing the pull request removes the preview.
+With previews on ( and includeds), every pull request gets a preview site at its own address, marked as not for search engines, and the pull request gets a status and a comment with the link. Pull requests from forks need an approval first (**Approve** in **History > Previews**). Closing the pull request removes the preview.
 
 ## Things that are not published
 

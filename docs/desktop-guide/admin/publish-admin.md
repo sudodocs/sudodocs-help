@@ -62,4 +62,4 @@ sudodocs admin review-ai on|off
 sudodocs admin review-notices show|set
 ```
 
-See [Publishing policy commands](../../cli-guide/cloud/admin/publish-admin.md).
+See [Publishing policy commands](../../cli-guide/desktop/admin/publish-admin.md).
