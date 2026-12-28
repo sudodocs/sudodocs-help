@@ -114,7 +114,9 @@ const config = {
         items: [
           // Top-level tabs: each opens its own sidebar and stays highlighted
           // while you're anywhere inside it.
-          {type: 'docSidebar', sidebarId: 'saasSidebar', label: 'Guides', position: 'left'},
+          {type: 'docSidebar', sidebarId: 'saasSidebar', label: 'Cloud', position: 'left'},
+          {type: 'docSidebar', sidebarId: 'serverSidebar', label: 'Server', position: 'left'},
+          {type: 'docSidebar', sidebarId: 'desktopSidebar', label: 'Desktop', position: 'left'},
           {type: 'docSidebar', sidebarId: 'cliSidebar', label: 'CLI & API', position: 'left'},
           {type: 'docSidebar', sidebarId: 'deploySidebar', label: 'Deployment Guide', position: 'left'},
           {type: 'doc', docId: 'changelog', label: 'Changelog', position: 'left'},
