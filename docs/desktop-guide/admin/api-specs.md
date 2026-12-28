@@ -23,7 +23,7 @@ A spec is one root file. SudoDocs follows its `$ref`s to find every other file i
 1. Click **Add a spec**.
 2. Fill in:
     * **Name**: for example `Billing API`. Scans, release notes and pull requests use it.
-    * **Repository**: one from [Admin > Connections](connect-repos.md), so SudoDocs uses its saved GitHub token or GitHub App access. **A public repository (enter its URL)** also works, but SudoDocs can't open pull requests there.
+    * **Repository**: one from [Admin > Connections](connect-repos.md), so SudoDocs uses its saved GitHub token. **A public repository (enter its URL)** also works, but SudoDocs can't open pull requests there.
     * **Branch**: defaults to `main`. If the repository has no `main` branch, SudoDocs reads its default branch and says so in the scan log.
     * **Spec file (root)**: the path to the spec in the repository, for example `billing/openapi.yaml`. It must be a `.yaml`, `.yml` or `.json` file.
     * **This spec is** (with **A combined spec plus independent specs**): **An independent spec** or **The combined spec**.

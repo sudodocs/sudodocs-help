@@ -21,7 +21,6 @@ These Admin pages are under **Your organization** in the menu on the left.
 
 * [Overview](overview.md): How much of SudoDocs is set up, the next step, seats and AI credits, and repository health. Opens first.
 * [AI provider](llm-provider.md): Connect your own AI provider for text and for embeddings.
-* [Single sign-on](sso-setup.md): Sign in to SudoDocs with OpenID Connect, or with [SAML and SCIM](sso-saml-scim.md).
 * [Users](users.md): Invite and remove members, assign roles, manage members' sign-in and two-factor, and set the sign-in policy.
 * [Organization](settings.md): Your plan, API keys, and deleting the organization.
 

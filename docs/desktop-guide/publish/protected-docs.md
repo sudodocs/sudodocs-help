@@ -29,7 +29,7 @@ Changing only the folders does not sign anyone out.
 
 ## Single sign-on
 
-First set up your identity provider: [Single sign-on](../admin/sso-setup.md) (OpenID Connect) or [SAML and SCIM](../admin/sso-saml-scim.md). Then choose **Single sign-on** on the site.
+Single sign-on is not available on Desktop.
 
 **Who may read.** A person needs to pass one of these:
 
