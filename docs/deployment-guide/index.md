@@ -5,11 +5,11 @@ description: Run SudoDocs on your own Kubernetes cluster - what the on-premises 
 
 # Deployment Guide
 
-*On-premises installations. For using SudoDocs, the [Guides](../saas-guide/overview.md) apply to SudoDocs Cloud and on-premises alike.*
+*On-premises installations. For using SudoDocs, the [Guides](../cloud-guide/overview.md) apply to SudoDocs Cloud and on-premises alike.*
 
 SudoDocs on-premises runs the full product on your own Kubernetes cluster, under a signed licence from SudoDocs. Your documents, code and AI calls stay inside your network and the services you connect.
 
-This guide covers installing and running the package. How to use each feature is in the [Guides](../saas-guide/overview.md); where on-premises differs, the page says so.
+This guide covers installing and running the package. How to use each feature is in the [Guides](../cloud-guide/overview.md); where on-premises differs, the page says so.
 
 ## What is different from SudoDocs Cloud
 
