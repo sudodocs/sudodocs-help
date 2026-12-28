@@ -1,10 +1,9 @@
 # Sign In and Create an Account
 
-SudoDocs offers three ways to sign in, all from the same page at [app.sudodocs.com/login](https://app.sudodocs.com/login):
+SudoDocs offers two ways to sign in:
 
 * **Email and password**: a SudoDocs password.
 * **Continue with Google**: your Google account.
-* **Sign in with company SSO**: your company's identity provider, on a paid plan where an administrator has [set up SSO](../admin/sso-setup.md).
 
 Your organization's administrators choose which of these members can use - see [Sign-in Policy](../admin/users.md#set-the-sign-in-policy). After you sign in, System Administrators land on **Admin**, Walkthrough Auditors on [Capture](capture.md), Reviewers on **Reviews**, and everyone else on **Home**.
 
@@ -19,7 +18,7 @@ To start a new organization:
 
 You can't use SudoDocs until you confirm your email. The link works for 24 hours; if it expires, try to sign in and click **Send a new link**.
 
-When you confirm, SudoDocs creates your organization on a 14-day free trial and makes you its System Administrator.
+When you confirm, SudoDocs creates your organization on a 14-day free  and makes you its System Administrator.
 
 > **Note**: If a teammate has already invited your email, leave **Organization name** blank. Confirming your email joins you to their organization instead of creating a new one.
 
@@ -58,7 +57,7 @@ Google sign-in and a password are two ways into the **same** account, not two ac
 
 If two-factor authentication is on for your account, a password sign-in asks for a 6-digit code from your authenticator app after your password. If you can't use your app, enter one of your recovery codes in the same box. Each code works once.
 
-Google and company SSO sign-ins don't ask for a SudoDocs code - your Google account or identity provider handles that step.
+Google sign-ins don't ask for a SudoDocs code - your Google account handles that step.
 
 System Administrators must use two-factor authentication for password sign-ins. If yours isn't set up yet, SudoDocs takes you to set it up right after you sign in. See [Two-Factor Authentication](profile-security.md#two-factor-authentication).
 

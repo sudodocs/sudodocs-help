@@ -9,7 +9,7 @@ A site that scores **80 or more on both** [Site health](site-health.md) scores c
 
 ## Earn it
 
-1. Check your docs site at [**Docs health check**](https://app.sudodocs.com/health).
+1. Check your docs site at [**Docs health check**](your server URL/health).
 2. If both the **Human readers** and the **AI agents** score are 80 or more, the report has a **Show your score** card.
 3. Copy the HTML, the Markdown or the image address from the card. Choose the size (normal or compact) and whether your page background is light or dark first, and the snippets change with your choice.
 
@@ -47,13 +47,13 @@ A site published with SudoDocs shows its own badge in the footer by itself while
 HTML:
 
 ```html
-<a href="https://app.sudodocs.com/health/badge/docs.example.com"><img src="https://app.sudodocs.com/badge/docs.example.com.svg" alt="SudoDocs score" height="32"></a>
+<a href="your server URL/health/badge/docs.example.com"><img src="your server URL/badge/docs.example.com.svg" alt="SudoDocs score" height="32"></a>
 ```
 
 Markdown:
 
 ```markdown
-[![SudoDocs score](https://app.sudodocs.com/badge/docs.example.com.svg)](https://app.sudodocs.com/health/badge/docs.example.com)
+[![SudoDocs score](your server URL/badge/docs.example.com.svg)](your server URL/health/badge/docs.example.com)
 ```
 
 Replace `docs.example.com` with your own address. Add `?size=sm` for the compact badge and `?theme=dark` for dark pages (`?size=sm&theme=dark` for both).

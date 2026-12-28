@@ -85,4 +85,4 @@ After a pull request is open in your docs repository, a reviewer can ask SudoDoc
 * SudoDocs' Technical Writer revises every documentation file in the pull request that the comment concerns, following your [Roles](../admin/doc-team-roles.md) instructions and style guide. Its Editor reviews the result.
 * If the Editor approves, SudoDocs pushes the change to the pull request's branch and replies with the files it updated. If the Editor still has blocking issues, nothing is pushed; SudoDocs replies with the issues so you can comment again with more detail.
 * Only the repository's owners, organization members and collaborators can ask; comments from anyone else are ignored.
-* A repository accepts up to 10 requests an hour. On Basic and the trial each request uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only).
+* A repository accepts up to 10 requests an hour. On Basic and the  each request uses [AI credits](../admin/plans.md#ai-credits-basic-and-the--only).

@@ -53,7 +53,7 @@ Writers can invite people outside SudoDocs to review a single item. They get an 
 
 Writers and administrators can call the three [Roles](../admin/doc-team-roles.md) inside a comment by typing **@Editor**, **@Writer** or **@IA** (the Information Architect, offered on Docflows). The answer is posted as a reply in the same thread, labelled **SudoDocs Editor (AI)** and so on.
 
-- On Basic and the trial, a role uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only); the cost is shown **before you post**, and grows with the length of the text the role reads.
+- On Basic and the , a role uses [AI credits](../admin/plans.md#ai-credits-basic-and-the--only); the cost is shown **before you post**, and grows with the length of the text the role reads.
 - The Writer may propose replacement text, shown as copyable text; **nothing is ever applied for you**, and a role never approves, resolves or changes anything.
 - A role's reply never calls another role.
 - Reviewers and outside invitees cannot call roles; their @Editor is plain text. If your organization is out of credits, the comment is still posted.
@@ -65,4 +65,4 @@ Administrators can send review events to a Slack channel or as a comment on the 
 
 ## From the command line
 
-`sudodocs review ...` does all of the above for any item: see [Review commands](../../cli-guide/cloud/user/reviews.md).
+`sudodocs review ...` does all of the above for any item: see [Review commands](../../cli-guide/desktop/user/reviews.md).

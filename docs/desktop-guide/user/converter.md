@@ -38,7 +38,7 @@ With the switch on, an AI model writes one short sentence for the page and for e
 
 After the page opens, a note above the editor lists every sentence the model wrote, so you can review or remove them. If the AI can't be reached, or nothing passes the check, you still get the full page and the credits are given back.
 
-On Basic and the trial this option uses 5 [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only). On a paid plan it uses your own AI provider. If you have not connected one, the page is still built and says the AI text could not be added.
+On Basic and the  this option uses 5 [AI credits](../admin/plans.md#ai-credits-basic-and-the--only). On a included it uses your own AI provider. If you have not connected one, the page is still built and says the AI text could not be added.
 
 When the page is ready, a final check compares it against your file. If it finds a detail the file does not support, the page says **Some details could not be matched to your file** and lists them. Fix them in the editor and click **Save**; saving clears the notice.
 

@@ -119,4 +119,4 @@ When the base branch moves on while you work, click **Update from** *branch* to 
 
 ## From the command line
 
-Everything above is available as `sudodocs edit` commands: see [Author mode commands](../../cli-guide/cloud/user/edit.md).
+Everything above is available as `sudodocs edit` commands: see [Author mode commands](../../cli-guide/server/user/edit.md).

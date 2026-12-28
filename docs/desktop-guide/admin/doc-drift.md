@@ -117,7 +117,7 @@ Every screenshot follows your organization's [Screenshot Style](kb-config.md#scr
 3. **Checked after the shot**: AI writes the image's alt text and looks for anything personal still showing, such as names. Anything it finds is covered with a solid box, and the image is flagged **Check for personal data**.
 4. **Pointed out to match the text**: when the draft's steps name controls in bold - "Click **Refund**, then **Save changes**" - SudoDocs draws a box around each of them in the screenshot that follows (numbered 1, 2, … when the steps are a numbered list, per your [Screenshot Style](kb-config.md#screenshot-style)) and crops to that part of the page with some space around it. Writers can adjust or remove this with **Edit** in the review. This step uses no AI and no credits.
 
-On Basic and the trial each screenshot uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only). Pages skipped or not captured aren't charged.
+On Basic and the  each screenshot uses [AI credits](../admin/plans.md#ai-credits-basic-and-the--only). Pages skipped or not captured aren't charged.
 
 ### When Your UI Changes
 
@@ -140,4 +140,4 @@ If SudoDocs fails to capture screenshots for a Docflow suggestion, a warning ban
 
 ## See Also
 
-* [CLI Tasks → Docflows](../../cli-guide/cloud/admin/doc-drift.md) - script webhook lookups, Screenshot Settings, and triggering a suggestion directly from CI.
+* [CLI Tasks → Docflows](../../cli-guide/desktop/admin/doc-drift.md) - script webhook lookups, Screenshot Settings, and triggering a suggestion directly from CI.

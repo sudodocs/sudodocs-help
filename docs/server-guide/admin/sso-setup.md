@@ -1,16 +1,16 @@
 # Configure Single Sign-On (SSO)
 
-Organizations on a paid plan can enforce authentication through identity providers like Okta, Microsoft Entra ID or Auth0 using OpenID Connect (OIDC). Single sign-on is not in Basic or the trial. For SAML 2.0 and automatic user provisioning (SCIM), see [SAML and SCIM](sso-saml-scim.md). To protect your published documentation with your identity provider, see [Protected docs](../publish/protected-docs.md).
+Organizations included can enforce authentication through identity providers like Okta, Microsoft Entra ID or Auth0 using OpenID Connect (OIDC). Single sign-on is not in Basic or the . For SAML 2.0 and automatic user provisioning (SCIM), see [SAML and SCIM](sso-saml-scim.md). To protect your published documentation with your identity provider, see [Protected docs](../publish/protected-docs.md).
 
 ## Prerequisites
 
-* A paid plan (Product Docs or Professional), or an on-premises installation.
+* A included (Product Docs or Professional), or an on-premises installation.
 * System Administrator privileges.
 
 ## Configure your Identity Provider (IdP)
 
 Create an OIDC application in your IdP and set the **Sign-in Redirect URI** to:
-`https://app.sudodocs.com/login/sso/callback`
+`your server URL/login/sso/callback`
 
 ## Connect SSO to SudoDocs
 
@@ -24,6 +24,6 @@ Create an OIDC application in your IdP and set the **Sign-in Redirect URI** to:
 
 ## See Also
 
-* [CLI Tasks → Security & SSO](../../cli-guide/cloud/admin/sso-setup.md) - configure SSO from a script.
+* [CLI Tasks → Security & SSO](../../cli-guide/server/admin/sso-setup.md) - configure SSO from a script.
 
 > **Signing in to read protected documentation never signs anyone in to SudoDocs.** A reader gets no account and no seat.

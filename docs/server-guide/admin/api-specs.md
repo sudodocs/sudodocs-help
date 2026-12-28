@@ -82,4 +82,4 @@ Click **Save**. The next check uses them.
 
 If you set up API Specs before it had a list, your **Main spec path** and **Other spec files** are now specs on the list, named after their files, and **Folders with referenced files** became **Also watch folders**. Rename them and add dependency locations as you like. A token saved with the old settings is still used for specs read from a repository URL; you can remove it under **API base URL domain**.
 
-See [CLI Tasks → API Specs](../../cli-guide/cloud/admin/api-specs.md) to do all of this from the command line.
+See [CLI Tasks → API Specs](../../cli-guide/server/admin/api-specs.md) to do all of this from the command line.

@@ -88,4 +88,4 @@ Deleting a release doesn't delete any work. Everything tagged with it stays in i
 
 Releases used to be called projects. Old links that contain `/project/` still work and open the same page under `/release/`.
 
-To manage releases and tags from a terminal or CI pipeline, see [CLI Tasks → Manage Releases](../../cli-guide/cloud/user/releases.md) and [CLI Tasks → Tool Items and Tags](../../cli-guide/cloud/user/items.md).
+To manage releases and tags from a terminal or CI pipeline, see [CLI Tasks → Manage Releases](../../cli-guide/server/user/releases.md) and [CLI Tasks → Tool Items and Tags](../../cli-guide/server/user/items.md).

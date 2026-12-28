@@ -20,7 +20,7 @@ Select a mode to define the AI's behavior:
 
 In **Author**, **Rewrite** and **Release Note**, the draft follows your [Roles](../admin/doc-team-roles.md) Technical Writer instructions, and SudoDocs' Editor checks it against your request and the documentation the Assistant found. A blocking issue gets one Writer revision. The reply ends with **Reviewed by SudoDocs' Editor**, or with **The Editor still has open issues with this draft** and a list of them.
 
-On Basic and the trial, questions and drafts use [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only); a draft (**Author**, **Rewrite**, **Release Note**) uses more than a question, because SudoDocs writes it and then checks it.
+On Basic and the , questions and drafts use [AI credits](../admin/plans.md#ai-credits-basic-and-the--only); a draft (**Author**, **Rewrite**, **Release Note**) uses more than a question, because SudoDocs writes it and then checks it.
 
 ## Multimodal Analysis
 

@@ -30,7 +30,7 @@ Open a card and every kind of capture opens in the same editor: a **Library** li
 
 With extension version 1.2.0 or later, the popup shows icons for each mode, and microphone and tab audio are recorded as separate tracks. Update from the Chrome Web Store to get it; older versions keep working.
 
-You can manage captures from a terminal: see [Capture commands](../../cli-guide/cloud/user/capture-diagrams.md).
+You can manage captures from a terminal: see [Capture commands](../../cli-guide/server/user/capture-diagrams.md).
 
 ## Install and Connect the Extension
 
@@ -103,7 +103,7 @@ Choose how it works for the whole capture with **Zoom on clicks** next to the em
 
 To change one step, use its **Zoom** setting: **Walkthrough setting**, **Zoom in on the hotspot**, or **Show the whole screen**. Steps without a hotspot always show the whole screen.
 
-The exported video zooms the same way. To override the setting on one embed, add `zoom=auto`, `zoom=always` or `zoom=off` to the embed URL, for example `/embed/capture/42?k=<key>&zoom=off`. From the CLI or API, see [Zoom on Clicks for a Capture](../../cli-guide/cloud/user/items.md#zoom-on-clicks-for-a-capture).
+The exported video zooms the same way. To override the setting on one embed, add `zoom=auto`, `zoom=always` or `zoom=off` to the embed URL, for example `/embed/capture/42?k=<key>&zoom=off`. From the CLI or API, see [Zoom on Clicks for a Capture](../../cli-guide/server/user/items.md#zoom-on-clicks-for-a-capture).
 
 ## Recording: Narrated Screen Recordings
 
@@ -113,7 +113,7 @@ The exported video zooms the same way. To override the setting on one embed, add
 4. Click **Record**, narrate and act normally (if you granted mic access). **Pause**/**Resume** are available throughout.
 5. Click **Stop**. The video uploads directly and is shareable the moment the upload finishes.
 
-Recording length is capped by your plan: **5 minutes** on Basic, **10 minutes** on the trial and the paid plans. A recording longer than your plan's limit is rejected at upload. Uploaded recordings also have a flat 300MB file size cap.
+Recording length is capped by your plan: **5 minutes** on Basic, **10 minutes** on the  and the includeds. A recording longer than your plan's limit is rejected at upload. Uploaded recordings also have a flat 300MB file size cap.
 
 ## Audio: Voice Recordings
 
@@ -177,7 +177,7 @@ A click inside an `<iframe>` embedded in the page you're capturing is handled ba
 Every capture, shareable the moment it finishes for every mode, gets the same **Copy embed code** button, producing:
 
 ```html
-<iframe src="https://app.sudodocs.com/embed/capture/<id>?k=<key>" width="800" height="600" frameborder="0"></iframe>
+<iframe src="your server URL/embed/capture/<id>?k=<key>" width="800" height="600" frameborder="0"></iframe>
 ```
 
 Paste this into any page that allows iframes. The embed needs no sign-in, and renders the right player automatically (the interactive click-through player for Interactive mode, a plain video player for Recording, a plain image for Screenshot). Use **Preview embed** to see exactly what that snippet renders before copying it anywhere.
@@ -190,8 +190,8 @@ If an embed address was shared somewhere it should not be, click **Replace embed
 
 ## AI Credit Costs
 
-On Basic and the trial, AI work in Capture (captions and the personal-data check for each step, voiceovers, exported videos, recordings and their edits, screenshots) uses [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only). The cost is shown before it runs. Exports for a video editor (FCPXML, Kdenlive) are free. On a paid plan, AI runs on your own provider and uses no credits.
+On Basic and the , AI work in Capture (captions and the personal-data check for each step, voiceovers, exported videos, recordings and their edits, screenshots) uses [AI credits](../admin/plans.md#ai-credits-basic-and-the--only). The cost is shown before it runs. Exports for a video editor (FCPXML, Kdenlive) are free. AI runs on your own provider and uses no credits.
 
 ## Availability
 
-Capture is available on every plan, including Basic. Recording is browser-first by design (a Chrome extension plus a review dashboard) - a screen recording or an annotated screenshot has no terminal equivalent. A few things can be done from the CLI: list, rename, tag or delete captures (`sudodocs items ... captures`) and set an interactive capture's zoom (`sudodocs capture zoom`) - see [CLI Tasks](../../cli-guide/cloud/user/items.md).
+Capture is available on every plan, including Basic. Recording is browser-first by design (a Chrome extension plus a review dashboard) - a screen recording or an annotated screenshot has no terminal equivalent. A few things can be done from the CLI: list, rename, tag or delete captures (`sudodocs items ... captures`) and set an interactive capture's zoom (`sudodocs capture zoom`) - see [CLI Tasks](../../cli-guide/server/user/items.md).

@@ -13,7 +13,7 @@ A health check reads a public docs site the way a reader and an AI agent would, 
 
 ## Run a check
 
-Open the public [**Docs health check**](https://app.sudodocs.com/health) page, enter the address of the docs site and press **Check**. Up to about 40 pages are read, starting from the home page, its links and the sitemap. While it runs you see eight steps, and for each one what is checked for people and what is checked for AI agents. When it is done, the report stays available at its own unlisted link for 30 days, and you can download it as a CSV file.
+Open the public [**Docs health check**](your server URL/health) page, enter the address of the docs site and press **Check**. Up to about 40 pages are read, starting from the home page, its links and the sitemap. While it runs you see eight steps, and for each one what is checked for people and what is checked for AI agents. When it is done, the report stays available at its own unlisted link for 30 days, and you can download it as a CSV file.
 
 SudoDocs only reads public pages, follows the site's `robots.txt` (a site that tells us not to scan it is not scanned), and never reads private network addresses.
 
@@ -55,7 +55,7 @@ When both scores are 80 or more, the report offers the [SudoDocs score badge](he
 
 ## Monitor your sites
 
-Organizations on a paid plan or the trial can check their sites on a schedule: **Site health** in the left menu.
+Organizations included or the  can check their sites on a schedule: **Site health** in the left menu.
 
 - **Add** a site (a duplicate site address is refused), and **Check now** whenever you like.
 - Up to **3** sites are monitored, **weekly**.
@@ -78,4 +78,4 @@ sudodocs health show ID
 sudodocs health run ID
 ```
 
-See [Site health commands](../../cli-guide/cloud/user/health.md).
+See [Site health commands](../../cli-guide/desktop/user/health.md).

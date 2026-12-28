@@ -15,7 +15,7 @@ A health check tells you what is wrong. When SudoDocs can read the docs source o
 | **Links** | A link that says "here" or "read more" gets the title of the page it points to. A broken link with one clear match is pointed at that page. | No |
 | **Code blocks and images** | A code block without a language gets one when it is clearly JSON, shell, Python, JavaScript, SQL, YAML, XML or HTML. An image without alternative text gets a short description. | Only for alt text |
 
-Fixes that need no AI are free. On Basic and the trial, AI fixes use [AI credits](../admin/plans.md#ai-credits-basic-and-the-trial-only), only for the ones that are kept. Each site can use **25 AI fixes a month**. A description or alt text is written only from the words already on the page: if the text does not say what an image shows, SudoDocs leaves the image alone and charges nothing. A fix that adds a name or a number that is not on the page is dropped.
+Fixes that need no AI are free. On Basic and the , AI fixes use [AI credits](../admin/plans.md#ai-credits-basic-and-the--only), only for the ones that are kept. Each site can use **25 AI fixes a month**. A description or alt text is written only from the words already on the page: if the text does not say what an image shows, SudoDocs leaves the image alone and charges nothing. A fix that adds a name or a number that is not on the page is dropped.
 
 Some findings are not fixed automatically: long sentences, walls of text, and anything that needs a decision. They stay in the report as suggestions.
 
@@ -53,4 +53,4 @@ sudodocs publish healing SITE --no-auto
 sudodocs publish healing SITE --ai --kinds structure,links
 ```
 
-See [Site health commands](../../cli-guide/cloud/user/health.md#healing).
+See [Site health commands](../../cli-guide/server/user/health.md#healing).
