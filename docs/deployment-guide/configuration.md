@@ -66,3 +66,17 @@ Changes to Google OAuth take effect after a web restart.
 | Default | Otherwise (built-in safe defaults) |
 
 Environment variables remain the bootstrap source; saved settings override them at runtime. Web and worker processes pick up a saved change within about 10 seconds.
+
+## Chrome extension (SudoDocs Capture)
+
+The SudoDocs Capture Chrome extension works with on-premises installations. By default it connects to `https://app.sudodocs.com` (the SaaS instance). To point it at your on-prem server:
+
+1. Install the extension from the Chrome Web Store (or load the unpacked folder).
+2. Click the SudoDocs Capture icon in the toolbar, then click **Options** at the bottom of the popup.
+3. In the **API origin** field, enter your server's URL (e.g. `https://docs.example.com`).
+4. Click **Save**.
+5. Return to the popup and click **Connect to SudoDocs** to authenticate against your on-prem instance.
+
+All captured walkthroughs, screenshots, and recordings are then uploaded to your own server. No data leaves your network.
+
+The extension is available as a separate repository: https://github.com/sudodocs/sudodocs-capture
