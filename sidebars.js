@@ -244,6 +244,19 @@ const sidebars = {
         },
       ],
     },
+    {
+      type: 'category',
+      label: 'Internal Docs',
+      collapsed: true,
+      items: [
+        'internal-docs/index',
+        'internal-docs/document-types',
+        'internal-docs/delivery-roles',
+        'internal-docs/plans',
+        'internal-docs/verification',
+        'internal-docs/review',
+      ],
+    },
   ],
 
   // Desktop guide: same structure as cloud, content adapted for desktop.
@@ -336,6 +349,19 @@ const sidebars = {
             'desktop-guide/publish/health-badge',
           ],
         },
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Internal Docs',
+      collapsed: true,
+      items: [
+        'internal-docs/index',
+        'internal-docs/document-types',
+        'internal-docs/delivery-roles',
+        'internal-docs/plans',
+        'internal-docs/verification',
+        'internal-docs/review',
       ],
     },
   ],
