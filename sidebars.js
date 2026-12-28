@@ -113,12 +113,12 @@ const sidebars = {
   ],
 
   cliSidebar: [
-    'cli-guide/cloud/getting-started',
     {
       type: 'category',
-      label: 'Product Docs',
+      label: 'Cloud CLI',
       collapsed: false,
       items: [
+        'cli-guide/cloud/getting-started',
         {
           type: 'category',
           label: 'Admin Tasks',
@@ -147,7 +147,26 @@ const sidebars = {
         },
       ],
     },
+    {
+      type: 'category',
+      label: 'Server CLI',
+      collapsed: true,
+      link: {type: 'doc', id: 'cli-guide/server/getting-started'},
+      items: [
+        'cli-guide/server/getting-started',
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Desktop CLI',
+      collapsed: true,
+      link: {type: 'doc', id: 'cli-guide/desktop/getting-started'},
+      items: [
+        'cli-guide/desktop/getting-started',
+      ],
+    },
   ],
+
 
   // Server Edition (on-prem) guide: same structure as cloud, content adapted for on-prem.
   serverSidebar: [
