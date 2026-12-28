@@ -97,11 +97,11 @@ Until a licence is loaded, the installation is read-only.
 
 Sign in as the administrator:
 
-1. **Admin > AI provider**: connect your provider for text and for embeddings. See [AI provider](../saas-guide/admin/llm-provider.md). The on-premises package has no SudoDocs AI.
-2. **Admin > Connections**: connect GitHub. See [Connections](../saas-guide/admin/connect-repos.md). A site build needs a GitHub connection, even for a public repository.
-3. Invite your team: [Users](../saas-guide/admin/users.md). The licence sets how many seats there are.
+1. **Admin > AI provider**: connect your provider for text and for embeddings. See [AI provider](../cloud-guide/admin/llm-provider.md). The on-premises package has no SudoDocs AI.
+2. **Admin > Connections**: connect GitHub. See [Connections](../cloud-guide/admin/connect-repos.md). A site build needs a GitHub connection, even for a public repository.
+3. Invite your team: [Users](../cloud-guide/admin/users.md). The licence sets how many seats there are.
 
-From here, the [Guides](../saas-guide/overview.md) apply as they are.
+From here, the [Guides](../cloud-guide/overview.md) apply as they are.
 
 ## 7. Back up the secrets
 
@@ -189,4 +189,4 @@ Sign in as the administrator:
 2. **Admin > Connections**: connect GitHub (see the SudoDocs Cloud help). A site build needs a GitHub connection, even for a public repository.
 3. Invite your team: Users (see the SudoDocs Cloud help). The licence sets how many seats there are.
 
-From here, the [SudoDocs Cloud feature guides](https://docs.sudodocs.com/docs/saas-guide/overview.md) apply as they are.
+From here, the [SudoDocs Cloud feature guides](https://docs.sudodocs.com/docs/cloud-guide/overview.md) apply as they are.

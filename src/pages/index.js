@@ -36,19 +36,19 @@ const ICONS = {
 };
 
 const GUIDES = [
-  {to: '/docs/saas-guide/overview', icon: 'book', title: 'Guides',
+  {to: '/docs/cloud-guide/overview', icon: 'book', title: 'Guides',
    text: 'Set up and use SudoDocs in the web app: repositories, style guide, users and every writing tool.'},
-  {to: '/docs/cli-guide/getting-started', icon: 'terminal', title: 'CLI & API',
+  {to: '/docs/cli-guide/cloud/getting-started', icon: 'terminal', title: 'CLI & API',
    text: 'Automate SudoDocs from a terminal or CI/CD pipeline with the sudodocs CLI and Headless API.'},
 ];
 
 const TASKS = [
-  {to: '/docs/saas-guide/user/sign-in', icon: 'key', title: 'Sign in or create an account'},
-  {to: '/docs/saas-guide/admin/connect-repos', icon: 'git', title: 'Connect a GitHub repository'},
-  {to: '/docs/saas-guide/admin/users', icon: 'users', title: 'Invite your team'},
-  {to: '/docs/saas-guide/user/profile-security', icon: 'shield', title: 'Turn on two-factor authentication'},
-  {to: '/docs/saas-guide/admin/kb-config', icon: 'pen', title: 'Set up your style guide'},
-  {to: '/docs/cli-guide/getting-started', icon: 'download', title: 'Install the CLI'},
+  {to: '/docs/cloud-guide/user/sign-in', icon: 'key', title: 'Sign in or create an account'},
+  {to: '/docs/cloud-guide/admin/connect-repos', icon: 'git', title: 'Connect a GitHub repository'},
+  {to: '/docs/cloud-guide/admin/users', icon: 'users', title: 'Invite your team'},
+  {to: '/docs/cloud-guide/user/profile-security', icon: 'shield', title: 'Turn on two-factor authentication'},
+  {to: '/docs/cloud-guide/admin/kb-config', icon: 'pen', title: 'Set up your style guide'},
+  {to: '/docs/cli-guide/cloud/getting-started', icon: 'download', title: 'Install the CLI'},
 ];
 
 export default function Home() {

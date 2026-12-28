@@ -73,16 +73,17 @@ const config = {
     [
       '@docusaurus/plugin-client-redirects',
       {
-        // The old /saas-guide and /cli-guide landing pages are now tabs; the
+        // The old /cloud-guide and /cli-guide landing pages are now tabs; the
         // CLI's README and PyPI page still link to /cli-guide.
         redirects: [
-          {from: '/saas-guide', to: '/docs/saas-guide/overview'},
-          {from: '/cli-guide', to: '/docs/cli-guide/getting-started'},
+          {from: '/cloud-guide', to: '/docs/cloud-guide/overview'},
+          {from: '/cli-guide', to: '/docs/cli-guide/cloud/getting-started'},
+          {from: '/docs/cli-guide/cloud/getting-started', to: '/docs/cli-guide/cloud/getting-started'},
           {from: '/docs/whats-new', to: '/docs/changelog'},
           // Pages retired in December 2026: the tools they described moved or were renamed.
-          {from: '/docs/saas-guide/user/feature-author', to: '/docs/saas-guide/user/author-mode'},
-          {from: '/docs/saas-guide/user/feature-author-vs-docflows', to: '/docs/saas-guide/user/doc-drift'},
-          {from: '/docs/saas-guide/user/diagram-gen', to: '/docs/saas-guide/user/diagrams'},
+          {from: '/docs/cloud-guide/user/feature-author', to: '/docs/cloud-guide/user/author-mode'},
+          {from: '/docs/cloud-guide/user/feature-author-vs-docflows', to: '/docs/cloud-guide/user/doc-drift'},
+          {from: '/docs/cloud-guide/user/diagram-gen', to: '/docs/cloud-guide/user/diagrams'},
         ],
       },
     ],
@@ -127,8 +128,8 @@ const config = {
           {
             title: 'Docs',
             items: [
-              {label: 'Guides', to: '/docs/saas-guide/overview'},
-              {label: 'CLI & API', to: '/docs/cli-guide/getting-started'},
+              {label: 'Guides', to: '/docs/cloud-guide/overview'},
+              {label: 'CLI & API', to: '/docs/cli-guide/cloud/getting-started'},
               {label: 'Changelog', to: '/docs/changelog'},
               {label: 'llms.txt', href: 'https://docs.sudodocs.com/llms.txt'},
             ],
