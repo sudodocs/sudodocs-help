@@ -1,6 +1,6 @@
 ---
 title: Connections
-description: Connect GitHub once, with the SudoDocs GitHub App or a token, then pick the repositories SudoDocs works with. Jira and Slack, expiry reminders and Reconnect.
+description: Connect GitHub with a personal access token, then pick the repositories SudoDocs works with. Jira and Slack, expiry reminders and Reconnect.
 ---
 
 # Connections
@@ -17,21 +17,20 @@ The page has three parts:
 
 You connect an account once, then add as many of its repositories as you need. A repository holds no token of its own: it uses its connection's.
 
-## Connect GitHub (recommended)
+## Connect GitHub (personal access token)
 
-The SudoDocs GitHub App is the quickest way. There is nothing to copy, and its access does not expire.
+On-prem installations use a personal access token (PAT) instead of the GitHub App.
 
-1. On **Admin > Connections**, under **GitHub**, click **Connect GitHub**.
-2. On GitHub, choose the account or organization, select which repositories SudoDocs can access, and install the app.
-3. Back in SudoDocs, **Choose repositories** opens: see [Add repositories](#add-repositories).
+1. Create a GitHub personal access token with `repo` scope.
+2. On **Admin > Connections**, under **GitHub**, click **Add token**.
+3. Paste the token and give the connection a name. SudoDocs verifies it and lists the repositories.
+4. Tick the repositories SudoDocs should use, then click **Add selected**.
 
-If the app is already installed on your account, GitHub asks you to authorize it, and the connection is made.
-
-To give SudoDocs access to more repositories later, change the installation's repository list on GitHub, then click **Connect GitHub** again.
+To give SudoDocs access to more repositories later, update the token's permissions on GitHub, then replace the token in SudoDocs.
 
 ## Add a GitHub token
 
-If you can't install the GitHub App, connect with a token instead:
+Connect with a token:
 
 1. Under **GitHub**, click **Add token**.
 2. Enter a **Name** you will recognize (for example "Docs bot").
