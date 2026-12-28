@@ -54,6 +54,8 @@ env:
   SMTP_FROM_EMAIL: sudodocs@example.com
 ```
 
+Redis is optional: omit `redis` (and `redis.external`) entirely to run jobs in-process instead of through Redis. When Redis is enabled, `REDIS_URL` is read from your Secret (see [Operate](operate.md#what-the-chart-creates)).
+
 For a trial, leave `postgres` and `redis` out: the chart then runs its own. The other settings are described in [Storage and databases](storage-and-databases.md), [Mail and network](mail-and-network.md) and [Operate](operate.md#what-the-chart-creates).
 
 ## 2. Install the chart

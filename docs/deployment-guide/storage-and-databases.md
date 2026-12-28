@@ -1,6 +1,6 @@
 ---
 title: Storage and databases
-description: Use your own PostgreSQL with separate owner and runtime roles, your own Redis, and an S3-compatible object store instead of a shared volume.
+description: Use your own PostgreSQL with separate owner and runtime roles, optionally Redis, and an S3-compatible object store instead of a shared volume.
 ---
 
 # Storage and databases
@@ -37,9 +37,9 @@ At start-up the web app's log says that row-level security is enforced for the r
 
 To keep passwords out of the values file, put the connection strings in a Secret you manage: set `existingSecret` (with `DATABASE_URL`) and, for the owner role, `ownerInExistingSecret: true` with `DATABASE_OWNER_URL` in the same Secret. See [Operate](operate.md#what-the-chart-creates).
 
-## Your own Redis
+## Your own Redis (optional)
 
-Redis 7 or newer:
+Redis 7 or newer, only when you use background jobs beyond the app's in-process worker:
 
 ```yaml
 redis:
@@ -47,6 +47,8 @@ redis:
   external:
     url: redis://redis.example.com:6379/0
 ```
+
+Without Redis the worker still runs site builds, diagrams and conversions inside the app process itself; Redis is needed only when jobs are queued through a separate worker process. Enable or disable it in `values.yaml` under `redis.bundled` / `redis.external`.
 
 ## Files: a shared volume or object storage
 

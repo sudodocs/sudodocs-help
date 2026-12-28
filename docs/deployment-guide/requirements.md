@@ -16,7 +16,7 @@ description: What your Kubernetes cluster, databases, DNS, TLS and network need 
 
 ## Databases
 
-- **PostgreSQL 15 or newer** with the **pgvector** extension available, and **Redis 7 or newer**.
+- **PostgreSQL 15 or newer** with the **pgvector** extension available. Redis 7 or newer is optional - only when jobs run through a separate worker process instead of in-process.
 - Or the bundled PostgreSQL and Redis, for a trial. For production use your own: see [Storage and databases](storage-and-databases.md).
 
 ## Names and certificates
