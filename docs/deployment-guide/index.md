@@ -34,7 +34,8 @@ Pages use system fonts and load nothing from other servers. Help links inside th
 1. [Requirements](requirements.md): what your cluster and network need.
 2. [Install](install.md): the values file, Helm, the first organization and the licence.
 3. [Storage and databases](storage-and-databases.md): your own PostgreSQL and Redis, and object storage instead of a shared volume.
-4. [Mail and network](mail-and-network.md): sending mail, TLS, DNS and what SudoDocs connects to.
-5. [Licence and the installation console](licence.md): licence states, reminders, renewal, the usage report and the support bundle.
-6. [Operate](operate.md): back up, restore, upgrade and roll back.
-7. [Troubleshooting](troubleshooting.md): known limits and common problems.
+4. [Configuration guide](configuration.md): server-wide settings (SMTP, hosting provider, Redis, Google OAuth) in Admin > Organization > Server.
+5. [Mail and network](mail-and-network.md): sending mail, TLS, DNS and what SudoDocs connects to.
+6. [Licence and the installation console](licence.md): licence states, reminders, renewal, the usage report and the support bundle.
+7. [Operate](operate.md): back up, restore, upgrade and roll back.
+8. [Troubleshooting](troubleshooting.md): known limits and common problems.

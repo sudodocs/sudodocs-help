@@ -104,6 +104,7 @@ const sidebars = {
     'deployment-guide/index',
     'deployment-guide/requirements',
     'deployment-guide/install',
+    'deployment-guide/configuration',
     'deployment-guide/storage-and-databases',
     'deployment-guide/mail-and-network',
     'deployment-guide/licence',
