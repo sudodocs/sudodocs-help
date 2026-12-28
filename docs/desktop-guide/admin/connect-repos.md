@@ -17,17 +17,18 @@ The page has three parts:
 
 You connect an account once, then add as many of its repositories as you need. A repository holds no token of its own: it uses its connection's.
 
-## Connect GitHub (recommended)
+## Connect a local code folder
 
-The SudoDocs GitHub App is the quickest way. There is nothing to copy, and its access does not expire.
+Desktop can read code from a local folder on your computer. Put your project in the `workspace` folder (or set `SUDODOCS_LOCAL_ROOTS`) and add it under **Admin > Connections**.
 
-1. On **Admin > Connections**, under **GitHub**, click **Connect GitHub**.
-2. On GitHub, choose the account or organization, select which repositories SudoDocs can access, and install the app.
-3. Back in SudoDocs, **Choose repositories** opens: see [Add repositories](#add-repositories).
+## Connect GitHub (personal access token)
 
-If the app is already installed on your account, GitHub asks you to authorize it, and the connection is made.
+Desktop can also connect to GitHub with a personal access token.
 
-To give SudoDocs access to more repositories later, change the installation's repository list on GitHub, then click **Connect GitHub** again.
+1. Create a GitHub personal access token with `repo` scope.
+2. On **Admin > Connections**, under **GitHub**, click **Add token**.
+3. Paste the token and give the connection a name. SudoDocs verifies it and lists the repositories.
+4. Tick the repositories SudoDocs should use, then click **Add selected**.
 
 ## Add a GitHub token
 

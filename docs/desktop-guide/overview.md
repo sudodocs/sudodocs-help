@@ -5,7 +5,7 @@ description: Everything you can do in the SudoDocs web app, split by who's doing
 
 # SudoDocs Guides
 
-Everything you can do in the SudoDocs web app at [app.sudodocs.com](https://app.sudodocs.com), split by who's doing it.
+Everything you can do in SudoDocs Desktop on your own computer, split by who's doing it.
 
 ## Get started
 
@@ -14,6 +14,9 @@ Everything you can do in the SudoDocs web app at [app.sudodocs.com](https://app.
 - [Profile & Security](user/profile-security.md): change your password and turn on two-factor authentication.
 
 ## Two ways to start
+
+SudoDocs Desktop runs on your own machine. It uses a local SQLite database — no PostgreSQL or Redis required. No billing, no multi-org, no operator console. Export your docs as Markdown, HTML, or Word.
+
 
 - **Write docs from scratch.** Have code and no documentation? [Start from code](user/start-from-code.md) drafts public documentation, one type at a time: a user guide, an admin guide, a command-line reference and an API reference.
 - **Maintain an existing docs repository.** Keep a documentation repository current with Docflows, Author mode, Validate, the Changelog and Publish.
@@ -24,7 +27,7 @@ Not sure which? See [Write from scratch or maintain existing docs](user/two-ways
 
 Set up SudoDocs for your organization from **Admin** in the left menu.
 
-- [Connections](admin/connect-repos.md) with **Connect GitHub** or a token.
+- [Connections](admin/connect-repos.md) with a local code folder or a GitHub token.
 - [Configure the Knowledge Base](admin/kb-config.md) so every draft follows your style guide.
 - [Invite and manage users](admin/users.md), and set your organization's sign-in policy.
 - [See all admin tasks](admin/index.md)
@@ -51,4 +54,4 @@ Draft, review, and ship documentation from **Home** and the left menu: see [Find
 
 ## Automating with the CLI?
 
-On a paid plan, every admin task and most user tasks can also run from a terminal or CI/CD pipeline. See [CLI & API](../cli-guide/cloud/getting-started.md).
+Every admin task and most user tasks can also run from a terminal with the `sudodocs-desktop` CLI. See [CLI & API](../cli-guide/desktop/getting-started.md).
