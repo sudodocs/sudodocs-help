@@ -22,7 +22,7 @@ description: What the SudoDocs Helm chart creates, backing up and restoring, upg
 
 The Secret and the files volume are kept when the release is removed. Every pod runs as a non-root user with every capability dropped.
 
-To manage the Secret yourself, set `existingSecret` to a Secret with the keys `SECRET_KEY`, `ENCRYPTION_KEY` (a Fernet key), `CRON_SECRET`, `DATABASE_URL` and `REDIS_URL`, and optionally `DATABASE_OWNER_URL`, `S3_ACCESS_KEY_ID` and `S3_SECRET_ACCESS_KEY`.
+To manage the Secret yourself, set `existingSecret` to a Secret with the keys `SECRET_KEY`, `ENCRYPTION_KEY` (a Fernet key), `CRON_SECRET`, `DATABASE_URL`, and `REDIS_URL` only when Redis is enabled, and optionally `DATABASE_OWNER_URL`, `S3_ACCESS_KEY_ID` and `S3_SECRET_ACCESS_KEY`.
 
 Change the number of pods under `replicas:` and their memory under `resources:` in `values.yaml`. The diagram and conversion tools run a headless browser without its own sandbox (`chromiumNoSandbox: true`), because most clusters do not allow it; the container stays non-root with no extra privileges. Leave it on unless you know your cluster supports the browser's sandbox.
 
