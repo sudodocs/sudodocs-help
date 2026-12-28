@@ -36,8 +36,12 @@ const ICONS = {
 };
 
 const GUIDES = [
-  {to: '/docs/cloud-guide/overview', icon: 'book', title: 'Guides',
-   text: 'Set up and use SudoDocs in the web app: repositories, style guide, users and every writing tool.'},
+  {to: '/docs/cloud-guide/overview', icon: 'book', title: 'Cloud (SaaS)',
+   text: 'SudoDocs in the cloud: write and publish product documentation from your code. Multi-org, billing, and operator console included.'},
+  {to: '/docs/server-guide/overview', icon: 'book', title: 'Server Edition',
+   text: 'On-premises SudoDocs: all features on your own infrastructure. Single-tenant, PAT-based GitHub connections, licence-managed.'},
+  {to: '/docs/desktop-guide/overview', icon: 'book', title: 'Desktop',
+   text: 'SudoDocs on your own computer: 69 document types, local SQLite, no PostgreSQL or Redis. Export as Markdown, HTML, or Word.'},
   {to: '/docs/cli-guide/cloud/getting-started', icon: 'terminal', title: 'CLI & API',
    text: 'Automate SudoDocs from a terminal or CI/CD pipeline with the sudodocs CLI and Headless API.'},
 ];
@@ -58,7 +62,7 @@ export default function Home() {
         <div className={styles.heroBg}><div className={styles.heroGlow} /></div>
         <div className={styles.heroInner}>
           <h1 className={styles.title}>How can we help?</h1>
-          <p className={styles.subtitle}>Guides for the SudoDocs web app, CLI and API.</p>
+          <p className={styles.subtitle}>Guides for SudoDocs Cloud, Server Edition, and Desktop — the AI documentation platform for technical writers.</p>
           <div className={styles.search}><SearchBar /></div>
         </div>
       </header>
