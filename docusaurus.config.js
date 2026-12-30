@@ -107,7 +107,7 @@ const config = {
         title: 'SudoDocs',
         logo: {
           alt: 'SudoDocs Logo',
-          src: 'img/logo.webp',
+          src: 'img/logo.svg',
           width: 32,
           height: 32,
         },
