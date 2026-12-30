@@ -106,10 +106,13 @@ const config = {
       navbar: {
         title: '',
         logo: {
-          alt: 'SudoDocs',
-          src: 'img/wordmark.png',
+          alt: 'SudoDocs Logo',
+          src: 'img/logo.svg',
+          width: 32,
+          height: 32,
         },
         items: [
+          {type: 'html', position: 'left', value: '<img src="/img/wordmark.png" alt="SudoDocs" class="navbar__wordmark" />'},
           // Top-level tabs: each opens its own sidebar and stays highlighted
           // while you're anywhere inside it.
           {type: 'docSidebar', sidebarId: 'saasSidebar', label: 'Cloud', position: 'left'},

@@ -82,11 +82,19 @@ html[data-theme='dark'] {
   box-shadow: none;
 }
 
-/* Navbar wordmark logo: constrain height, let width scale */
+/* Navbar logo icon */
 .navbar__logo img {
   height: 2rem;
   width: auto;
   display: block;
+}
+
+/* Navbar wordmark beside the logo icon */
+.navbar__wordmark {
+  height: 2rem;
+  width: auto;
+  display: block;
+  margin-right: 0.5rem;
 }
 
 /* Pill-shaped nav links */
