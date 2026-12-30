@@ -104,12 +104,10 @@ const config = {
     ({
       image: 'img/sudodocs-social-card.png',
       navbar: {
-        title: 'SudoDocs',
+        title: '',
         logo: {
-          alt: 'SudoDocs Logo',
-          src: 'img/logo.svg',
-          width: 32,
-          height: 32,
+          alt: 'SudoDocs',
+          src: 'img/wordmark.png',
         },
         items: [
           // Top-level tabs: each opens its own sidebar and stays highlighted
